@@ -4,6 +4,8 @@ An Android mobile digital bookstore and offline reader for Polytechnic departmen
 
 ---
 
+
+ 
 ## 1. Tech Stack
 
 | Layer | Technology | Purpose |
