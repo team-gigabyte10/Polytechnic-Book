@@ -11,8 +11,12 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.unit.sp
+import com.example.ui.theme.MonoFontFamily
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Image
@@ -202,6 +206,8 @@ ${'$'}${'$'} P = V \times I ${'$'}${'$'}
                     value = fullMarkdown,
                     onValueChange = { fullMarkdown = it },
                     label = { Text("Markdown Content (.md)") },
+                    textStyle = TextStyle(fontFamily = MonoFontFamily, fontSize = 13.sp),
+                    shape = RoundedCornerShape(14.dp),
                     minLines = 6,
                     maxLines = 10,
                     modifier = Modifier.fillMaxWidth()
