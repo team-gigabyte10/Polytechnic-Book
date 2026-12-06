@@ -1,9 +1,13 @@
 package com.example.ui.screens
 
+import android.app.Activity
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -11,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -18,18 +23,21 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.FormatListBulleted
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkAdd
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.TextFields
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -45,6 +53,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
@@ -54,10 +63,15 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.core.view.WindowCompat
 import com.example.data.local.entity.BookEntity
 import com.example.data.local.entity.BookmarkEntity
 import com.example.domain.model.ReaderSettings
@@ -66,12 +80,14 @@ import com.example.ui.components.LockedContentPaywallCard
 import com.example.ui.components.MarkdownBlock
 import com.example.ui.components.MarkdownBlockItem
 import com.example.ui.components.MarkdownParser
+import com.example.ui.theme.DisplayFontFamily
 import com.example.ui.theme.ReaderNightBg
 import com.example.ui.theme.ReaderNightText
 import com.example.ui.theme.ReaderPaperBg
 import com.example.ui.theme.ReaderPaperText
 import com.example.ui.theme.ReaderSepiaBg
 import com.example.ui.theme.ReaderSepiaText
+import com.example.ui.theme.polyColors
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -92,6 +108,7 @@ fun ReaderScreen(
     onUpdateReaderTheme: (ReaderTheme) -> Unit,
     onUnlockBook: () -> Unit
 ) {
+    val poly = MaterialTheme.polyColors
     val hasFullAccess = isPurchased || isAdmin
     val activeMarkdown = if (hasFullAccess) book.fullMarkdown else book.previewMarkdown
     val blocks = remember(activeMarkdown) { MarkdownParser.parse(activeMarkdown) }
@@ -135,11 +152,28 @@ fun ReaderScreen(
         }
     }
 
-    val (bgColor, textColor) = when (readerSettings.readerTheme) {
+    // Match system status bar icons to the active Paper / Sepia / Night reader surface
+    val view = LocalView.current
+    val appIsDark = poly.isDark
+    DisposableEffect(readerSettings.readerTheme, appIsDark) {
+        val window = (view.context as? Activity)?.window
+        val controller = window?.let { WindowCompat.getInsetsController(it, view) }
+        val isLightReader = readerSettings.readerTheme != ReaderTheme.NIGHT
+        controller?.isAppearanceLightStatusBars = isLightReader
+        controller?.isAppearanceLightNavigationBars = isLightReader
+        onDispose {
+            controller?.isAppearanceLightStatusBars = !appIsDark
+            controller?.isAppearanceLightNavigationBars = !appIsDark
+        }
+    }
+
+    val (targetBg, targetText) = when (readerSettings.readerTheme) {
         ReaderTheme.PAPER -> ReaderPaperBg to ReaderPaperText
         ReaderTheme.SEPIA -> ReaderSepiaBg to ReaderSepiaText
         ReaderTheme.NIGHT -> ReaderNightBg to ReaderNightText
     }
+    val bgColor by animateColorAsState(targetValue = targetBg, animationSpec = tween(220), label = "reader_bg")
+    val textColor by animateColorAsState(targetValue = targetText, animationSpec = tween(220), label = "reader_text")
 
     Scaffold(
         containerColor = bgColor,
@@ -280,24 +314,58 @@ fun ReaderScreen(
     }
 
     if (showSettingsSheet) {
-        ModalBottomSheet(onDismissRequest = { showSettingsSheet = false }) {
+        ModalBottomSheet(
+            onDismissRequest = { showSettingsSheet = false },
+            containerColor = MaterialTheme.colorScheme.surface
+        ) {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
+                    .navigationBarsPadding()
                     .padding(horizontal = 20.dp, vertical = 12.dp),
-                verticalArrangement = Arrangement.spacedBy(14.dp)
+                verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
                 Text(
                     text = "Reading Experience",
-                    style = MaterialTheme.typography.titleLarge
+                    style = MaterialTheme.typography.titleLarge,
+                    color = MaterialTheme.colorScheme.onSurface
                 )
+
+                // Live Typography Preview Box
+                Surface(
+                    shape = RoundedCornerShape(16.dp),
+                    color = bgColor,
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(
+                        text = "Ohm's Law states that current through a conductor is directly proportional to the voltage across it.",
+                        fontSize = readerSettings.fontSizeSp.sp,
+                        lineHeight = (readerSettings.fontSizeSp * 1.55f).sp,
+                        color = textColor,
+                        modifier = Modifier.padding(14.dp)
+                    )
+                }
+
                 Column {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
                         Text("Font Size", style = MaterialTheme.typography.titleSmall)
-                        Text("${readerSettings.fontSizeSp} sp", style = MaterialTheme.typography.labelLarge)
+                        Surface(
+                            color = MaterialTheme.colorScheme.primaryContainer,
+                            shape = RoundedCornerShape(8.dp)
+                        ) {
+                            Text(
+                                text = "${readerSettings.fontSizeSp} sp",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                fontWeight = FontWeight.Bold,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                            )
+                        }
                     }
                     Slider(
                         value = readerSettings.fontSizeSp.toFloat(),
@@ -306,37 +374,97 @@ fun ReaderScreen(
                         steps = 10
                     )
                 }
+
                 Column {
                     Text("Page Theme", style = MaterialTheme.typography.titleSmall)
-                    Spacer(modifier = Modifier.height(8.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Spacer(modifier = Modifier.height(10.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
                         ReaderTheme.entries.forEach { theme ->
-                            FilterChip(
-                                selected = readerSettings.readerTheme == theme,
-                                onClick = { onUpdateReaderTheme(theme) },
-                                label = { Text(theme.label) }
-                            )
+                            val isSelected = readerSettings.readerTheme == theme
+                            val (swatchBg, swatchInk) = when (theme) {
+                                ReaderTheme.PAPER -> ReaderPaperBg to ReaderPaperText
+                                ReaderTheme.SEPIA -> ReaderSepiaBg to ReaderSepiaText
+                                ReaderTheme.NIGHT -> ReaderNightBg to ReaderNightText
+                            }
+                            Surface(
+                                shape = RoundedCornerShape(16.dp),
+                                color = swatchBg,
+                                border = BorderStroke(
+                                    width = if (isSelected) 2.dp else 1.dp,
+                                    color = if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant
+                                ),
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .clickable { onUpdateReaderTheme(theme) }
+                            ) {
+                                Box(modifier = Modifier.padding(12.dp)) {
+                                    if (isSelected) {
+                                        Box(
+                                            modifier = Modifier
+                                                .align(Alignment.TopEnd)
+                                                .size(18.dp)
+                                                .clip(CircleShape)
+                                                .background(MaterialTheme.colorScheme.primary),
+                                            contentAlignment = Alignment.Center
+                                        ) {
+                                            Icon(
+                                                imageVector = Icons.Filled.Check,
+                                                contentDescription = null,
+                                                tint = MaterialTheme.colorScheme.onPrimary,
+                                                modifier = Modifier.size(12.dp)
+                                            )
+                                        }
+                                    }
+                                    Column(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalAlignment = Alignment.CenterHorizontally
+                                    ) {
+                                        Text(
+                                            text = "Aa",
+                                            fontFamily = DisplayFontFamily,
+                                            fontWeight = FontWeight.Bold,
+                                            fontSize = 20.sp,
+                                            color = swatchInk
+                                        )
+                                        Spacer(modifier = Modifier.height(2.dp))
+                                        Text(
+                                            text = theme.label,
+                                            style = MaterialTheme.typography.labelMedium,
+                                            color = swatchInk.copy(alpha = 0.85f)
+                                        )
+                                    }
+                                }
+                            }
                         }
                     }
                 }
-                Spacer(modifier = Modifier.height(20.dp))
+                Spacer(modifier = Modifier.height(12.dp))
             }
         }
     }
 
     if (showTocBookmarksSheet) {
-        ModalBottomSheet(onDismissRequest = { showTocBookmarksSheet = false }) {
+        ModalBottomSheet(
+            onDismissRequest = { showTocBookmarksSheet = false },
+            containerColor = MaterialTheme.colorScheme.surface
+        ) {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .navigationBarsPadding()
                     .padding(horizontal = 20.dp, vertical = 10.dp),
                 verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 Text("Table of Contents", style = MaterialTheme.typography.titleMedium)
                 headings.forEach { (idx, title) ->
                     Surface(
-                        shape = RoundedCornerShape(10.dp),
+                        shape = RoundedCornerShape(12.dp),
                         color = MaterialTheme.colorScheme.surfaceContainerLow,
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                         modifier = Modifier
                             .fillMaxWidth()
                             .clickable {
@@ -347,12 +475,16 @@ fun ReaderScreen(
                         Text(
                             text = title,
                             style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
                             modifier = Modifier.padding(12.dp)
                         )
                     }
                 }
 
-                HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
+                HorizontalDivider(
+                    modifier = Modifier.padding(vertical = 4.dp),
+                    color = MaterialTheme.colorScheme.outlineVariant
+                )
                 Text("Saved Bookmarks (${bookmarks.size})", style = MaterialTheme.typography.titleMedium)
                 if (bookmarks.isEmpty()) {
                     Text(
@@ -363,7 +495,8 @@ fun ReaderScreen(
                 } else {
                     bookmarks.forEach { bm ->
                         Surface(
-                            shape = RoundedCornerShape(12.dp),
+                            shape = RoundedCornerShape(14.dp),
+                            color = MaterialTheme.colorScheme.surfaceContainerLow,
                             border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -406,7 +539,7 @@ fun ReaderScreen(
                         }
                     }
                 }
-                Spacer(modifier = Modifier.height(24.dp))
+                Spacer(modifier = Modifier.height(20.dp))
             }
         }
     }
@@ -427,6 +560,7 @@ fun ReaderScreen(
                         onValueChange = { bookmarkNote = it },
                         label = { Text("Optional Study Note") },
                         placeholder = { Text("e.g., Important for Mid-Term") },
+                        shape = RoundedCornerShape(14.dp),
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
