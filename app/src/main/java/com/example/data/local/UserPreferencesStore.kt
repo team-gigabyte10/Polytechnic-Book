@@ -7,6 +7,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.example.domain.model.AppThemeMode
 import com.example.domain.model.ReaderSettings
 import com.example.domain.model.ReaderTheme
 import kotlinx.coroutines.flow.Flow
@@ -22,10 +23,16 @@ class UserPreferencesStore(private val context: Context) {
         val ACTIVE_USER_ID = stringPreferencesKey("active_user_id")
         val READER_FONT_SIZE = intPreferencesKey("reader_font_size")
         val READER_THEME = stringPreferencesKey("reader_theme")
+        val APP_THEME_MODE = stringPreferencesKey("app_theme_mode")
     }
 
     val activeUserIdFlow: Flow<String?> = context.polyBookDataStore.data.map { prefs ->
         prefs[Keys.ACTIVE_USER_ID]?.takeIf { it.isNotBlank() }
+    }
+
+    val appThemeModeFlow: Flow<AppThemeMode> = context.polyBookDataStore.data.map { prefs ->
+        val modeName = prefs[Keys.APP_THEME_MODE] ?: AppThemeMode.SYSTEM.name
+        AppThemeMode.entries.firstOrNull { it.name == modeName } ?: AppThemeMode.SYSTEM
     }
 
     val readerSettingsFlow: Flow<ReaderSettings> = context.polyBookDataStore.data.map { prefs ->
@@ -54,6 +61,12 @@ class UserPreferencesStore(private val context: Context) {
     suspend fun updateReaderTheme(theme: ReaderTheme) {
         context.polyBookDataStore.edit { prefs ->
             prefs[Keys.READER_THEME] = theme.name
+        }
+    }
+
+    suspend fun updateAppThemeMode(mode: AppThemeMode) {
+        context.polyBookDataStore.edit { prefs ->
+            prefs[Keys.APP_THEME_MODE] = mode.name
         }
     }
 }

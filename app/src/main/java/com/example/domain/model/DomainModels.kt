@@ -48,6 +48,12 @@ enum class OrderStatus(val label: String) {
     REJECTED("Rejected")
 }
 
+enum class AppThemeMode(val label: String) {
+    SYSTEM("System"),
+    LIGHT("Light"),
+    DARK("Dark")
+}
+
 enum class ReaderTheme(val label: String) {
     PAPER("Paper"),
     SEPIA("Sepia"),

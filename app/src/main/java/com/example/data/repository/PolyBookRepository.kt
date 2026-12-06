@@ -13,6 +13,7 @@ import com.example.data.local.entity.PurchasedBookEntity
 import com.example.data.local.entity.ReadingProgressEntity
 import com.example.data.local.entity.UserEntity
 import com.example.data.remote.PaymentVerificationService
+import com.example.domain.model.AppThemeMode
 import com.example.domain.model.CheckoutRequest
 import com.example.domain.model.OrderStatus
 import com.example.domain.model.ReaderSettings
@@ -36,6 +37,7 @@ class PolyBookRepository(
 
     val activeUserIdFlow: Flow<String?> = prefs.activeUserIdFlow
     val readerSettingsFlow: Flow<ReaderSettings> = prefs.readerSettingsFlow
+    val appThemeModeFlow: Flow<AppThemeMode> = prefs.appThemeModeFlow
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     val currentUserFlow: Flow<UserEntity?> = activeUserIdFlow.flatMapLatest { uid ->
@@ -278,6 +280,8 @@ class PolyBookRepository(
     suspend fun updateReaderFontSize(sizeSp: Int) = prefs.updateReaderFontSize(sizeSp)
 
     suspend fun updateReaderTheme(theme: ReaderTheme) = prefs.updateReaderTheme(theme)
+
+    suspend fun updateAppThemeMode(mode: AppThemeMode) = prefs.updateAppThemeMode(mode)
 
     // Admin Operations (role-checked)
     suspend fun adminUpsertBook(caller: UserEntity, book: BookEntity): Result<Unit> {

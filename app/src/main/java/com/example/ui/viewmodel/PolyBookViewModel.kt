@@ -11,6 +11,7 @@ import com.example.data.local.entity.ReadingProgressEntity
 import com.example.data.local.entity.UserEntity
 import com.example.data.repository.PolyBookRepository
 import com.example.domain.model.AdminAnalyticsSummary
+import com.example.domain.model.AppThemeMode
 import com.example.domain.model.CheckoutRequest
 import com.example.domain.model.GatewaySalesStat
 import com.example.domain.model.OrderStatus
@@ -47,6 +48,7 @@ data class PolyBookUiState(
     val readingProgressMap: Map<String, ReadingProgressEntity> = emptyMap(),
     val bookmarks: List<BookmarkEntity> = emptyList(),
     val readerSettings: ReaderSettings = ReaderSettings(),
+    val appThemeMode: AppThemeMode = AppThemeMode.SYSTEM,
     val allOrders: List<OrderEntity> = emptyList(),
     val allStudents: List<UserEntity> = emptyList(),
     val purchasedCountsByStudent: Map<String, Int> = emptyMap(),
@@ -118,13 +120,15 @@ class PolyBookViewModel(
         repository.userOrdersFlow,
         repository.readingProgressFlow,
         repository.bookmarksFlow,
-        repository.readerSettingsFlow
-    ) { userOrders, progress, bookmarks, settings ->
+        repository.readerSettingsFlow,
+        repository.appThemeModeFlow
+    ) { userOrders, progress, bookmarks, settings, themeMode ->
         ReaderOrdersBundle(
             userOrders = userOrders,
             progressMap = progress.associateBy { it.bookId },
             bookmarks = bookmarks,
-            readerSettings = settings
+            readerSettings = settings,
+            appThemeMode = themeMode
         )
     }
 
@@ -192,6 +196,7 @@ class PolyBookViewModel(
             readingProgressMap = reader.progressMap,
             bookmarks = reader.bookmarks,
             readerSettings = reader.readerSettings,
+            appThemeMode = reader.appThemeMode,
             allOrders = admin.allOrders,
             allStudents = admin.allStudents,
             purchasedCountsByStudent = admin.purchasedCountsByStudent,
@@ -447,6 +452,15 @@ class PolyBookViewModel(
         viewModelScope.launch { repository.updateReaderTheme(theme) }
     }
 
+    fun updateAppThemeMode(mode: AppThemeMode) {
+        viewModelScope.launch { repository.updateAppThemeMode(mode) }
+    }
+
+    fun toggleQuickTheme(isCurrentlyDark: Boolean) {
+        val next = if (isCurrentlyDark) AppThemeMode.LIGHT else AppThemeMode.DARK
+        updateAppThemeMode(next)
+    }
+
     // Admin Actions
     fun adminSaveBook(book: BookEntity) {
         val caller = uiState.value.currentUser ?: return
@@ -560,7 +574,8 @@ class PolyBookViewModel(
         val userOrders: List<OrderEntity>,
         val progressMap: Map<String, ReadingProgressEntity>,
         val bookmarks: List<BookmarkEntity>,
-        val readerSettings: ReaderSettings
+        val readerSettings: ReaderSettings,
+        val appThemeMode: AppThemeMode
     )
 
     private data class AdminBundle(
