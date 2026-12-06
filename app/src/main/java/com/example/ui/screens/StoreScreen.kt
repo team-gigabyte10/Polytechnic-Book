@@ -1,5 +1,10 @@
 package com.example.ui.screens
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -25,8 +30,11 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.FilterList
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
@@ -39,7 +47,10 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -56,13 +67,16 @@ import com.example.data.local.entity.BookEntity
 import com.example.ui.components.BookCatalogCard
 import com.example.ui.components.BookCoverArtwork
 import com.example.ui.components.EmptyStateCard
-import com.example.ui.theme.PolyBlueDark
-import com.example.ui.theme.PolyBluePrimary
+import com.example.ui.components.ThemeQuickToggleButton
+import com.example.ui.theme.polyColors
 import com.example.ui.viewmodel.PolyBookUiState
+import java.util.Locale
 
 @Composable
 fun StoreScreen(
     uiState: PolyBookUiState,
+    isDarkTheme: Boolean = false,
+    onToggleTheme: () -> Unit = {},
     onSearchChange: (String) -> Unit,
     onSelectDepartment: (String?) -> Unit,
     onSelectTechnology: (String?) -> Unit,
@@ -71,7 +85,10 @@ fun StoreScreen(
     onClearFilters: () -> Unit,
     onBookClick: (String) -> Unit
 ) {
+    val poly = MaterialTheme.polyColors
     val filter = uiState.filter
+    var filtersExpanded by remember { mutableStateOf(false) }
+
     val departments = remember(uiState.taxonomy, uiState.books) {
         (uiState.taxonomy.map { it.department } + uiState.books.map { it.department }).distinct().sorted()
     }
@@ -100,83 +117,146 @@ fun StoreScreen(
 
     val featuredBooks = remember(uiState.books) { uiState.books.filter { it.isFeatured } }
     val filteredBooks = uiState.filteredBooks
-    val hasActiveFilters = filter.selectedDepartment != null ||
-        filter.selectedTechnology != null ||
-        filter.selectedSemester != null ||
-        filter.selectedSubject != null ||
-        filter.searchQuery.isNotBlank()
+    val activeFilterCount = listOfNotNull(
+        filter.selectedDepartment,
+        filter.selectedTechnology,
+        filter.selectedSemester,
+        filter.selectedSubject
+    ).size
+    val hasActiveFilters = activeFilterCount > 0 || filter.searchQuery.isNotBlank()
 
     LazyVerticalGrid(
         columns = GridCells.Adaptive(minSize = 164.dp),
-        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
         modifier = Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
+        // Branded Top Greeting Bar + Theme Switcher
+        item(span = { GridItemSpan(maxLineSpan) }) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(vertical = 2.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier.weight(1f)
+                ) {
+                    Image(
+                        painter = painterResource(id = R.drawable.ic_polybook_mark_1796293466585),
+                        contentDescription = "PolyBook",
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier
+                            .size(40.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                    )
+                    Spacer(modifier = Modifier.width(10.dp))
+                    Column {
+                        Text(
+                            text = "PolyBook Store",
+                            style = MaterialTheme.typography.titleLarge,
+                            color = MaterialTheme.colorScheme.onBackground,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text = buildString {
+                                val firstName = uiState.currentUser?.fullName?.substringBefore(" ") ?: "Student"
+                                append(firstName)
+                                uiState.currentUser?.semester?.takeIf { it.isNotBlank() }?.let {
+                                    append(" • ")
+                                    append(it)
+                                }
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                }
+                ThemeQuickToggleButton(
+                    isDarkTheme = isDarkTheme,
+                    onToggle = onToggleTheme,
+                    onHeroSurface = false
+                )
+            }
+        }
+
         // Editorial Hero Banner + Search
         item(span = { GridItemSpan(maxLineSpan) }) {
             Column {
-                Box(
+                Surface(
+                    shape = RoundedCornerShape(22.dp),
+                    border = BorderStroke(1.dp, poly.cardBorderHighlight),
+                    shadowElevation = if (poly.isDark) 0.dp else 3.dp,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(176.dp)
-                        .clip(RoundedCornerShape(22.dp))
+                        .height(168.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = R.drawable.img_hero_bookstore_1796293469718),
-                        contentDescription = "PolyBook Academic Digital Bookstore Banner",
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier.fillMaxSize()
-                    )
-                    Box(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .background(
-                                Brush.horizontalGradient(
-                                    colors = listOf(
-                                        PolyBlueDark.copy(alpha = 0.92f),
-                                        PolyBluePrimary.copy(alpha = 0.72f),
-                                        Color.Transparent
+                    Box(modifier = Modifier.fillMaxSize()) {
+                        Image(
+                            painter = painterResource(id = R.drawable.img_hero_bookstore_1796293469718),
+                            contentDescription = "PolyBook Academic Digital Bookstore Banner",
+                            contentScale = ContentScale.Crop,
+                            modifier = Modifier.fillMaxSize()
+                        )
+                        Box(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .background(
+                                    Brush.horizontalGradient(
+                                        colors = listOf(
+                                            poly.heroGradientStart.copy(alpha = if (poly.isDark) 0.96f else 0.93f),
+                                            poly.heroGradientMid.copy(alpha = if (poly.isDark) 0.84f else 0.76f),
+                                            poly.heroGradientEnd.copy(alpha = if (poly.isDark) 0.36f else 0.14f)
+                                        )
                                     )
                                 )
-                            )
-                    )
-                    Column(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .padding(18.dp),
-                        verticalArrangement = Arrangement.SpaceBetween
-                    ) {
-                        Surface(
-                            color = Color.White.copy(alpha = 0.18f),
-                            shape = RoundedCornerShape(999.dp)
+                        )
+                        Column(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(18.dp),
+                            verticalArrangement = Arrangement.SpaceBetween
                         ) {
-                            Text(
-                                text = uiState.currentUser?.polytechnicName ?: "BTEB Digital Catalog",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = Color.White,
-                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
-                            )
-                        }
-                        Column {
-                            Text(
-                                text = "Academic Textbooks,\nBuilt for Polytechnics",
-                                style = MaterialTheme.typography.headlineSmall,
-                                color = Color.White
-                            )
-                            Spacer(modifier = Modifier.height(4.dp))
-                            Text(
-                                text = "Interactive Markdown • Formulas • Diagrams • Code",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = Color(0xFFDCEBFF)
-                            )
+                            Surface(
+                                color = Color.White.copy(alpha = 0.18f),
+                                shape = RoundedCornerShape(999.dp),
+                                border = BorderStroke(0.75.dp, Color.White.copy(alpha = 0.28f))
+                            ) {
+                                Text(
+                                    text = uiState.currentUser?.polytechnicName ?: "BTEB Digital Catalog",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = Color.White,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                                )
+                            }
+                            Column {
+                                Text(
+                                    text = "Academic Textbooks,\nBuilt for Polytechnics",
+                                    style = MaterialTheme.typography.headlineSmall,
+                                    color = Color.White
+                                )
+                                Spacer(modifier = Modifier.height(4.dp))
+                                Text(
+                                    text = "Interactive Markdown • Formulas • Diagrams • Code",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = Color(0xFFDCEBFF)
+                                )
+                            }
                         }
                     }
                 }
 
-                Spacer(modifier = Modifier.height(14.dp))
+                Spacer(modifier = Modifier.height(12.dp))
 
                 OutlinedTextField(
                     value = filter.searchQuery,
@@ -197,10 +277,12 @@ fun StoreScreen(
                         }
                     },
                     singleLine = true,
-                    shape = RoundedCornerShape(14.dp),
+                    shape = RoundedCornerShape(16.dp),
                     colors = OutlinedTextFieldDefaults.colors(
                         focusedContainerColor = MaterialTheme.colorScheme.surface,
-                        unfocusedContainerColor = MaterialTheme.colorScheme.surface
+                        unfocusedContainerColor = MaterialTheme.colorScheme.surface,
+                        unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant,
+                        focusedBorderColor = MaterialTheme.colorScheme.primary
                     ),
                     modifier = Modifier
                         .fillMaxWidth()
@@ -209,16 +291,18 @@ fun StoreScreen(
             }
         }
 
-        // Hierarchical Filter Bar: Department -> Technology -> Semester -> Subject
+        // Collapsible Hierarchical Filter Bar (Quick Semester Strip + Full Hierarchy)
         item(span = { GridItemSpan(maxLineSpan) }) {
             Surface(
                 shape = RoundedCornerShape(18.dp),
                 color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                border = BorderStroke(1.dp, poly.cardBorderHighlight)
             ) {
-                Column(modifier = Modifier.padding(14.dp)) {
+                Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp)) {
                     Row(
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { filtersExpanded = !filtersExpanded },
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
@@ -229,39 +313,47 @@ fun StoreScreen(
                                 tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.size(18.dp)
                             )
-                            Spacer(modifier = Modifier.width(6.dp))
+                            Spacer(modifier = Modifier.width(8.dp))
                             Text(
                                 text = "Browse Hierarchy",
-                                style = MaterialTheme.typography.titleSmall
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurface
                             )
-                        }
-                        if (hasActiveFilters) {
-                            TextButton(
-                                onClick = onClearFilters,
-                                modifier = Modifier.testTag("clear_filters_button")
-                            ) {
-                                Text("Reset All")
+                            if (activeFilterCount > 0) {
+                                Spacer(modifier = Modifier.width(8.dp))
+                                Surface(
+                                    color = MaterialTheme.colorScheme.primaryContainer,
+                                    shape = RoundedCornerShape(999.dp)
+                                ) {
+                                    Text(
+                                        text = "$activeFilterCount active",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                    )
+                                }
                             }
+                        }
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            if (hasActiveFilters) {
+                                TextButton(
+                                    onClick = onClearFilters,
+                                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 0.dp),
+                                    modifier = Modifier.testTag("clear_filters_button")
+                                ) {
+                                    Text("Reset", style = MaterialTheme.typography.labelMedium)
+                                }
+                            }
+                            Icon(
+                                imageVector = if (filtersExpanded) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
+                                contentDescription = if (filtersExpanded) "Collapse filters" else "Expand filters",
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
                         }
                     }
 
-                    // 1. Department
-                    FilterRow(
-                        label = "Department",
-                        items = departments,
-                        selected = filter.selectedDepartment,
-                        onSelect = { onSelectDepartment(if (it == filter.selectedDepartment) null else it) }
-                    )
-
-                    // 2. Technology
-                    FilterRow(
-                        label = "Technology",
-                        items = technologies,
-                        selected = filter.selectedTechnology,
-                        onSelect = { onSelectTechnology(if (it == filter.selectedTechnology) null else it) }
-                    )
-
-                    // 3. Semester
+                    // Always-accessible Semester quick filter pills
                     if (semesters.isNotEmpty()) {
                         FilterRow(
                             label = "Semester",
@@ -271,14 +363,33 @@ fun StoreScreen(
                         )
                     }
 
-                    // 4. Subject (shows once technology or semester narrowed)
-                    if (subjects.isNotEmpty() && (filter.selectedTechnology != null || filter.selectedSemester != null)) {
-                        FilterRow(
-                            label = "Subject",
-                            items = subjects,
-                            selected = filter.selectedSubject,
-                            onSelect = { onSelectSubject(if (it == filter.selectedSubject) null else it) }
-                        )
+                    AnimatedVisibility(
+                        visible = filtersExpanded || filter.selectedDepartment != null || filter.selectedTechnology != null,
+                        enter = expandVertically() + fadeIn(),
+                        exit = shrinkVertically() + fadeOut()
+                    ) {
+                        Column {
+                            FilterRow(
+                                label = "Department",
+                                items = departments,
+                                selected = filter.selectedDepartment,
+                                onSelect = { onSelectDepartment(if (it == filter.selectedDepartment) null else it) }
+                            )
+                            FilterRow(
+                                label = "Technology",
+                                items = technologies,
+                                selected = filter.selectedTechnology,
+                                onSelect = { onSelectTechnology(if (it == filter.selectedTechnology) null else it) }
+                            )
+                            if (subjects.isNotEmpty() && (filter.selectedTechnology != null || filter.selectedSemester != null)) {
+                                FilterRow(
+                                    label = "Subject",
+                                    items = subjects,
+                                    selected = filter.selectedSubject,
+                                    onSelect = { onSelectSubject(if (it == filter.selectedSubject) null else it) }
+                                )
+                            }
+                        }
                     }
                 }
             }
@@ -295,13 +406,21 @@ fun StoreScreen(
                     ) {
                         Text(
                             text = "Featured BTEB Editions",
-                            style = MaterialTheme.typography.titleMedium
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onBackground
                         )
-                        Text(
-                            text = "${featuredBooks.size} picks",
-                            style = MaterialTheme.typography.labelMedium,
-                            color = MaterialTheme.colorScheme.primary
-                        )
+                        Surface(
+                            color = MaterialTheme.colorScheme.primaryContainer,
+                            shape = RoundedCornerShape(999.dp)
+                        ) {
+                            Text(
+                                text = "${featuredBooks.size} picks",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                fontWeight = FontWeight.Bold,
+                                modifier = Modifier.padding(horizontal = 9.dp, vertical = 3.dp)
+                            )
+                        }
                     }
                     Spacer(modifier = Modifier.height(10.dp))
                     LazyRow(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -336,7 +455,8 @@ fun StoreScreen(
                     Spacer(modifier = Modifier.width(6.dp))
                     Text(
                         text = if (hasActiveFilters) "Filtered Books (${filteredBooks.size})" else "All Polytechnic Books",
-                        style = MaterialTheme.typography.titleMedium
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onBackground
                     )
                 }
             }
@@ -387,9 +507,18 @@ private fun FilterRow(
                     selected = isSelected,
                     onClick = { onSelect(item) },
                     label = { Text(item, maxLines = 1) },
+                    shape = RoundedCornerShape(10.dp),
                     colors = FilterChipDefaults.filterChipColors(
+                        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+                        labelColor = MaterialTheme.colorScheme.onSurfaceVariant,
                         selectedContainerColor = MaterialTheme.colorScheme.primary,
                         selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+                    ),
+                    border = FilterChipDefaults.filterChipBorder(
+                        enabled = true,
+                        selected = isSelected,
+                        borderColor = MaterialTheme.colorScheme.outlineVariant,
+                        selectedBorderColor = MaterialTheme.colorScheme.primary
                     )
                 )
             }
@@ -403,12 +532,14 @@ private fun FeaturedBookBannerCard(
     isPurchased: Boolean,
     onClick: () -> Unit
 ) {
+    val poly = MaterialTheme.polyColors
     Surface(
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(20.dp),
         color = MaterialTheme.colorScheme.surface,
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        border = BorderStroke(1.dp, poly.cardBorderHighlight),
+        shadowElevation = if (poly.isDark) 0.dp else 2.dp,
         modifier = Modifier
-            .width(276.dp)
+            .width(284.dp)
             .clickable(onClick = onClick)
     ) {
         Row(
@@ -420,7 +551,7 @@ private fun FeaturedBookBannerCard(
                 showCodeOverlay = false,
                 modifier = Modifier
                     .width(74.dp)
-                    .height(100.dp)
+                    .height(102.dp)
             )
             Spacer(modifier = Modifier.width(12.dp))
             Column(modifier = Modifier.weight(1f)) {
@@ -433,6 +564,7 @@ private fun FeaturedBookBannerCard(
                 Text(
                     text = book.title,
                     style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -445,12 +577,32 @@ private fun FeaturedBookBannerCard(
                     overflow = TextOverflow.Ellipsis
                 )
                 Spacer(modifier = Modifier.height(8.dp))
-                Text(
-                    text = if (isPurchased) "Unlocked • Read Now" else "৳${book.priceBdt} BDT",
-                    style = MaterialTheme.typography.labelLarge,
-                    color = MaterialTheme.colorScheme.primary,
-                    fontWeight = FontWeight.Bold
-                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = if (isPurchased) "Unlocked" else "৳${book.priceBdt} BDT",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = if (isPurchased) poly.success else MaterialTheme.colorScheme.primary,
+                        fontWeight = FontWeight.Bold
+                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Filled.Star,
+                            contentDescription = null,
+                            tint = poly.starGold,
+                            modifier = Modifier.size(13.dp)
+                        )
+                        Spacer(modifier = Modifier.width(3.dp))
+                        Text(
+                            text = String.format(Locale.US, "%.1f", book.rating),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
             }
         }
     }
