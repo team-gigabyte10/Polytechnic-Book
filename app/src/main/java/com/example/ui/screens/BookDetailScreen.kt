@@ -2,9 +2,12 @@ package com.example.ui.screens
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -30,6 +33,7 @@ import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.TableChart
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -43,7 +47,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -54,11 +58,10 @@ import com.example.ui.components.BookCoverArtwork
 import com.example.ui.components.MarkdownBlockItem
 import com.example.ui.components.MarkdownParser
 import com.example.ui.theme.MonoFontFamily
-import com.example.ui.theme.VerifiedGreen
-import com.example.ui.theme.VerifiedGreenContainer
+import com.example.ui.theme.polyColors
 import java.util.Locale
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun BookDetailScreen(
     book: BookEntity,
@@ -66,23 +69,27 @@ fun BookDetailScreen(
     isAdmin: Boolean,
     isInCart: Boolean,
     readingProgressPercent: Int,
+    isDarkTheme: Boolean = isSystemInDarkTheme(),
     onBack: () -> Unit,
     onOpenReader: () -> Unit,
     onAddToCart: () -> Unit,
     onGoToCart: () -> Unit
 ) {
+    val poly = MaterialTheme.polyColors
     val hasFullAccess = isPurchased || isAdmin
     val previewBlocks = remember(book.previewMarkdown) {
         MarkdownParser.parse(book.previewMarkdown).take(4)
     }
 
     Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
         topBar = {
             TopAppBar(
                 title = {
                     Text(
                         text = "Subject ${book.subjectCode}",
-                        style = MaterialTheme.typography.titleMedium
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onBackground
                     )
                 },
                 navigationIcon = {
@@ -102,78 +109,81 @@ fun BookDetailScreen(
             )
         },
         bottomBar = {
-            Surface(
-                color = MaterialTheme.colorScheme.surface,
-                shadowElevation = 6.dp,
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
-            ) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .navigationBarsPadding()
-                        .padding(horizontal = 16.dp, vertical = 12.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+            Column {
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                Surface(
+                    color = MaterialTheme.colorScheme.surface,
+                    shadowElevation = if (poly.isDark) 0.dp else 6.dp
                 ) {
-                    if (hasFullAccess) {
-                        Button(
-                            onClick = onOpenReader,
-                            shape = RoundedCornerShape(14.dp),
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(50.dp)
-                                .testTag("read_full_book_button")
-                        ) {
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Filled.MenuBook,
-                                contentDescription = null,
-                                modifier = Modifier.size(20.dp)
-                            )
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text(
-                                text = if (readingProgressPercent > 0) {
-                                    "Continue Reading ($readingProgressPercent%)"
-                                } else {
-                                    "Read Full Book"
-                                },
-                                style = MaterialTheme.typography.labelLarge
-                            )
-                        }
-                    } else {
-                        OutlinedButton(
-                            onClick = onOpenReader,
-                            shape = RoundedCornerShape(14.dp),
-                            modifier = Modifier
-                                .weight(0.95f)
-                                .height(50.dp)
-                                .testTag("preview_book_button")
-                        ) {
-                            Icon(
-                                imageVector = Icons.Filled.Preview,
-                                contentDescription = null,
-                                modifier = Modifier.size(18.dp)
-                            )
-                            Spacer(modifier = Modifier.width(6.dp))
-                            Text("Preview")
-                        }
-                        Button(
-                            onClick = if (isInCart) onGoToCart else onAddToCart,
-                            shape = RoundedCornerShape(14.dp),
-                            modifier = Modifier
-                                .weight(1.35f)
-                                .height(50.dp)
-                                .testTag("add_to_cart_button")
-                        ) {
-                            Icon(
-                                imageVector = Icons.Filled.ShoppingCart,
-                                contentDescription = null,
-                                modifier = Modifier.size(18.dp)
-                            )
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text(
-                                text = if (isInCart) "Go to Cart • ৳${book.priceBdt}" else "Add to Cart • ৳${book.priceBdt}",
-                                style = MaterialTheme.typography.labelLarge
-                            )
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .navigationBarsPadding()
+                            .padding(horizontal = 16.dp, vertical = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        if (hasFullAccess) {
+                            Button(
+                                onClick = onOpenReader,
+                                shape = RoundedCornerShape(14.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(52.dp)
+                                    .testTag("read_full_book_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Filled.MenuBook,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(20.dp)
+                                )
+                                Spacer(modifier = Modifier.width(8.dp))
+                                Text(
+                                    text = if (readingProgressPercent > 0) {
+                                        "Continue Reading ($readingProgressPercent%)"
+                                    } else {
+                                        "Read Full Book"
+                                    },
+                                    style = MaterialTheme.typography.labelLarge
+                                )
+                            }
+                        } else {
+                            OutlinedButton(
+                                onClick = onOpenReader,
+                                shape = RoundedCornerShape(14.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
+                                modifier = Modifier
+                                    .weight(0.95f)
+                                    .height(52.dp)
+                                    .testTag("preview_book_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Filled.Preview,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Spacer(modifier = Modifier.width(6.dp))
+                                Text("Preview")
+                            }
+                            Button(
+                                onClick = if (isInCart) onGoToCart else onAddToCart,
+                                shape = RoundedCornerShape(14.dp),
+                                modifier = Modifier
+                                    .weight(1.35f)
+                                    .height(52.dp)
+                                    .testTag("add_to_cart_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Filled.ShoppingCart,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Spacer(modifier = Modifier.width(8.dp))
+                                Text(
+                                    text = if (isInCart) "Go to Cart • ৳${book.priceBdt}" else "Add to Cart • ৳${book.priceBdt}",
+                                    style = MaterialTheme.typography.labelLarge
+                                )
+                            }
                         }
                     }
                 }
@@ -189,131 +199,166 @@ fun BookDetailScreen(
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // Book Hero Card
+            // Book Hero Card with subtle tonal gradient backdrop
             Surface(
-                shape = RoundedCornerShape(22.dp),
+                shape = RoundedCornerShape(24.dp),
                 color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                border = BorderStroke(1.dp, poly.cardBorderHighlight),
+                shadowElevation = if (poly.isDark) 0.dp else 2.dp
             ) {
-                Row(
+                Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(16.dp),
-                    horizontalArrangement = Arrangement.spacedBy(16.dp)
+                        .background(
+                            Brush.verticalGradient(
+                                colors = listOf(
+                                    MaterialTheme.colorScheme.primaryContainer.copy(alpha = if (poly.isDark) 0.24f else 0.32f),
+                                    MaterialTheme.colorScheme.surface
+                                )
+                            )
+                        )
                 ) {
-                    BookCoverArtwork(
-                        book = book,
-                        showCodeOverlay = false,
+                    Row(
                         modifier = Modifier
-                            .width(114.dp)
-                            .height(156.dp)
-                    )
-                    Column(
-                        modifier = Modifier.weight(1f),
-                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        horizontalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
-                        Surface(
-                            color = MaterialTheme.colorScheme.primaryContainer,
-                            shape = RoundedCornerShape(8.dp)
-                        ) {
-                            Text(
-                                text = "${book.subjectCode} • ${book.semester}",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    fontFamily = MonoFontFamily,
-                                    fontWeight = FontWeight.Bold
-                                ),
-                                color = MaterialTheme.colorScheme.primary,
-                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                            )
-                        }
-                        Text(
-                            text = book.title,
-                            style = MaterialTheme.typography.titleLarge,
-                            color = MaterialTheme.colorScheme.onSurface
+                        BookCoverArtwork(
+                            book = book,
+                            showCodeOverlay = false,
+                            modifier = Modifier
+                                .width(114.dp)
+                                .height(158.dp)
                         )
-                        Text(
-                            text = "By ${book.author}",
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        Column(
+                            modifier = Modifier.weight(1f),
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Icon(
-                                    imageVector = Icons.Filled.Star,
-                                    contentDescription = null,
-                                    tint = Color(0xFFF59E0B),
-                                    modifier = Modifier.size(16.dp)
-                                )
-                                Spacer(modifier = Modifier.width(3.dp))
-                                Text(
-                                    text = String.format(Locale.US, "%.1f", book.rating),
-                                    style = MaterialTheme.typography.labelLarge
-                                )
-                            }
-                            Text(
-                                text = "${book.pageCount} pages",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-
-                        if (hasFullAccess) {
                             Surface(
-                                color = VerifiedGreenContainer,
+                                color = MaterialTheme.colorScheme.primaryContainer,
                                 shape = RoundedCornerShape(8.dp)
                             ) {
-                                Row(
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-                                    verticalAlignment = Alignment.CenterVertically
-                                ) {
-                                    Icon(
-                                        imageVector = if (isAdmin && !isPurchased) Icons.Filled.LockOpen else Icons.Filled.CheckCircle,
-                                        contentDescription = null,
-                                        tint = VerifiedGreen,
-                                        modifier = Modifier.size(14.dp)
-                                    )
-                                    Spacer(modifier = Modifier.width(5.dp))
-                                    Text(
-                                        text = if (isPurchased) "Purchased & Unlocked" else "Admin Preview Access",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = VerifiedGreen,
+                                Text(
+                                    text = "${book.subjectCode} • ${book.semester}",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        fontFamily = MonoFontFamily,
                                         fontWeight = FontWeight.Bold
+                                    ),
+                                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                                )
+                            }
+                            Text(
+                                text = book.title,
+                                style = MaterialTheme.typography.titleLarge,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                            Text(
+                                text = "By ${book.author}",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(12.dp)
+                            ) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Icon(
+                                        imageVector = Icons.Filled.Star,
+                                        contentDescription = null,
+                                        tint = poly.starGold,
+                                        modifier = Modifier.size(16.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(3.dp))
+                                    Text(
+                                        text = String.format(Locale.US, "%.1f", book.rating),
+                                        style = MaterialTheme.typography.labelLarge,
+                                        color = MaterialTheme.colorScheme.onSurface
                                     )
                                 }
+                                Text(
+                                    text = "${book.pageCount} pages",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
                             }
-                        } else {
-                            Text(
-                                text = "৳${book.priceBdt} BDT",
-                                style = MaterialTheme.typography.headlineSmall,
-                                color = MaterialTheme.colorScheme.primary,
-                                fontWeight = FontWeight.Bold
-                            )
+
+                            if (hasFullAccess) {
+                                Surface(
+                                    color = poly.successContainer,
+                                    shape = RoundedCornerShape(8.dp),
+                                    border = BorderStroke(0.75.dp, poly.success.copy(alpha = 0.28f))
+                                ) {
+                                    Row(
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        Icon(
+                                            imageVector = if (isAdmin && !isPurchased) Icons.Filled.LockOpen else Icons.Filled.CheckCircle,
+                                            contentDescription = null,
+                                            tint = poly.success,
+                                            modifier = Modifier.size(14.dp)
+                                        )
+                                        Spacer(modifier = Modifier.width(5.dp))
+                                        Text(
+                                            text = if (isPurchased) "Purchased & Unlocked" else "Admin Preview Access",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = poly.onSuccessContainer,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                    }
+                                }
+                            } else {
+                                Text(
+                                    text = "৳${book.priceBdt} BDT",
+                                    style = MaterialTheme.typography.headlineSmall,
+                                    color = MaterialTheme.colorScheme.primary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                            }
                         }
                     }
                 }
             }
 
-            // Academic Taxonomy Breadcrumb
+            // Academic Taxonomy Classification Chips
             Surface(
-                shape = RoundedCornerShape(16.dp),
+                shape = RoundedCornerShape(18.dp),
                 color = MaterialTheme.colorScheme.surfaceContainerLow,
                 border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
             ) {
-                Column(modifier = Modifier.padding(14.dp)) {
+                Column(modifier = Modifier.fillMaxWidth().padding(14.dp)) {
                     Text(
                         text = "Academic Classification",
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.primary
                     )
-                    Spacer(modifier = Modifier.height(4.dp))
-                    Text(
-                        text = "${book.department}  ›  ${book.technology}  ›  ${book.semester}  ›  ${book.subjectName}",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurface
-                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        listOf(
+                            book.department,
+                            book.technology,
+                            book.semester,
+                            book.subjectName
+                        ).filter { it.isNotBlank() }.forEach { tag ->
+                            Surface(
+                                shape = RoundedCornerShape(8.dp),
+                                color = MaterialTheme.colorScheme.surface,
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                            ) {
+                                Text(
+                                    text = tag,
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                                )
+                            }
+                        }
+                    }
                 }
             }
 
@@ -324,14 +369,15 @@ fun BookDetailScreen(
             ) {
                 FeatureBadge(Icons.Filled.Functions, "Formulas", Modifier.weight(1f))
                 FeatureBadge(Icons.Filled.TableChart, "Tables", Modifier.weight(1f))
-                FeatureBadge(Icons.Filled.Code, "Code & Diagrams", Modifier.weight(1.2f))
+                FeatureBadge(Icons.Filled.Code, "Code & Diagrams", Modifier.weight(1.25f))
             }
 
             // Description
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(
                     text = "About This Edition",
-                    style = MaterialTheme.typography.titleMedium
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onBackground
                 )
                 Text(
                     text = book.description,
@@ -340,11 +386,11 @@ fun BookDetailScreen(
                 )
             }
 
-            // Live Markdown Preview Excerpt
+            // Live Markdown Preview Excerpt (Dark-mode aware!)
             Surface(
-                shape = RoundedCornerShape(18.dp),
+                shape = RoundedCornerShape(20.dp),
                 color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                border = BorderStroke(1.dp, poly.cardBorderHighlight)
             ) {
                 Column(modifier = Modifier.padding(16.dp)) {
                     Row(
@@ -357,19 +403,26 @@ fun BookDetailScreen(
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.primary
                         )
-                        Text(
-                            text = "Markdown (.md)",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
+                        Surface(
+                            color = MaterialTheme.colorScheme.surfaceContainerLow,
+                            shape = RoundedCornerShape(8.dp)
+                        ) {
+                            Text(
+                                text = "Markdown (.md)",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                            )
+                        }
                     }
                     Spacer(modifier = Modifier.height(8.dp))
+                    val previewTheme = if (isDarkTheme) ReaderTheme.NIGHT else ReaderTheme.PAPER
                     previewBlocks.forEach { block ->
                         MarkdownBlockItem(
                             block = block,
                             fontSizeSp = 14,
                             textColor = MaterialTheme.colorScheme.onSurface,
-                            readerTheme = ReaderTheme.PAPER
+                            readerTheme = previewTheme
                         )
                     }
                 }
