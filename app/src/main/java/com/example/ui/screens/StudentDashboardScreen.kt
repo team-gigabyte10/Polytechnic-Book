@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -25,6 +26,7 @@ import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.ReceiptLong
 import androidx.compose.material3.Button
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -32,6 +34,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ScrollableTabRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
+import androidx.compose.material3.TabRowDefaults
+import androidx.compose.material3.TabRowDefaults.tabIndicatorOffset
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -40,8 +44,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -50,19 +55,22 @@ import com.example.data.local.entity.BookEntity
 import com.example.data.local.entity.BookmarkEntity
 import com.example.data.local.entity.OrderEntity
 import com.example.data.local.entity.ReadingProgressEntity
+import com.example.ui.components.BlueprintHeroBox
 import com.example.ui.components.BookCoverArtwork
 import com.example.ui.components.EmptyStateCard
 import com.example.ui.components.GatewayPill
 import com.example.ui.components.OrderStatusBadge
+import com.example.ui.components.ThemeQuickToggleButton
 import com.example.ui.components.formatTimestamp
 import com.example.ui.theme.MonoFontFamily
-import com.example.ui.theme.PolyBlueDark
-import com.example.ui.theme.PolyBluePrimary
+import com.example.ui.theme.polyColors
 import com.example.ui.viewmodel.PolyBookUiState
 
 @Composable
 fun StudentDashboardScreen(
     uiState: PolyBookUiState,
+    isDarkTheme: Boolean = false,
+    onToggleTheme: () -> Unit = {},
     onOpenReader: (bookId: String, scrollIndex: Int) -> Unit,
     onDeleteBookmark: (Long) -> Unit,
     onExploreStore: () -> Unit
@@ -88,26 +96,40 @@ fun StudentDashboardScreen(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
-        Box(
+        BlueprintHeroBox(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(Brush.linearGradient(listOf(PolyBlueDark, PolyBluePrimary)))
+                .statusBarsPadding()
                 .padding(horizontal = 18.dp, vertical = 18.dp)
         ) {
             Column {
-                Text(
-                    text = "Student Library",
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = Color.White
-                )
-                Spacer(modifier = Modifier.height(3.dp))
-                Text(
-                    text = "${user?.polytechnicName ?: "Polytechnic"} • ${user?.technology ?: ""} • ${user?.semester ?: ""}",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = Color(0xFFDCEBFF),
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Student Library",
+                            style = MaterialTheme.typography.headlineSmall,
+                            color = Color.White
+                        )
+                        Spacer(modifier = Modifier.height(3.dp))
+                        Text(
+                            text = "${user?.polytechnicName ?: "Polytechnic"} • ${user?.technology ?: ""} • ${user?.semester ?: ""}",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = Color(0xFFDCEBFF),
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(8.dp))
+                    ThemeQuickToggleButton(
+                        isDarkTheme = isDarkTheme,
+                        onToggle = onToggleTheme,
+                        onHeroSurface = true
+                    )
+                }
                 Spacer(modifier = Modifier.height(14.dp))
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -123,13 +145,33 @@ fun StudentDashboardScreen(
         ScrollableTabRow(
             selectedTabIndex = selectedTab,
             edgePadding = 12.dp,
-            containerColor = MaterialTheme.colorScheme.surface
+            containerColor = MaterialTheme.colorScheme.surface,
+            contentColor = MaterialTheme.colorScheme.primary,
+            indicator = { tabPositions ->
+                if (selectedTab < tabPositions.size) {
+                    TabRowDefaults.SecondaryIndicator(
+                        modifier = Modifier
+                            .tabIndicatorOffset(tabPositions[selectedTab])
+                            .clip(RoundedCornerShape(topStart = 4.dp, topEnd = 4.dp)),
+                        height = 3.dp,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
+            },
+            divider = { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant) }
         ) {
             tabs.forEachIndexed { idx, label ->
                 Tab(
                     selected = selectedTab == idx,
                     onClick = { selectedTab = idx },
-                    text = { Text(label) },
+                    selectedContentColor = MaterialTheme.colorScheme.primary,
+                    unselectedContentColor = MaterialTheme.colorScheme.onSurfaceVariant,
+                    text = {
+                        Text(
+                            text = label,
+                            fontWeight = if (selectedTab == idx) FontWeight.Bold else FontWeight.Medium
+                        )
+                    },
                     modifier = Modifier.testTag("library_tab_$idx")
                 )
             }
@@ -149,7 +191,8 @@ private fun DashboardStatPill(label: String, value: String, modifier: Modifier =
     Surface(
         modifier = modifier,
         shape = RoundedCornerShape(14.dp),
-        color = Color.White.copy(alpha = 0.14f)
+        color = Color.White.copy(alpha = 0.14f),
+        border = BorderStroke(0.75.dp, Color.White.copy(alpha = 0.22f))
     ) {
         Column(modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
             Text(
@@ -190,7 +233,7 @@ private fun PurchasedBooksTab(
                 shape = RoundedCornerShape(14.dp),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(48.dp)
+                    .height(50.dp)
             ) {
                 Text("Explore Bookstore")
             }
@@ -236,7 +279,7 @@ private fun SemesterCollectionTab(
                 shape = RoundedCornerShape(14.dp),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(48.dp)
+                    .height(50.dp)
             ) {
                 Text("Browse Books by Semester")
             }
@@ -249,12 +292,29 @@ private fun SemesterCollectionTab(
         ) {
             booksBySemester.forEach { (semester, books) ->
                 item(key = "header_$semester") {
-                    Text(
-                        text = "$semester (${books.size} book${if (books.size == 1) "" else "s"})",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.padding(top = 6.dp)
-                    )
+                    Row(
+                        modifier = Modifier.padding(top = 6.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Text(
+                            text = semester,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onBackground
+                        )
+                        Surface(
+                            color = MaterialTheme.colorScheme.primaryContainer,
+                            shape = RoundedCornerShape(999.dp)
+                        ) {
+                            Text(
+                                text = "${books.size} book${if (books.size == 1) "" else "s"}",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                fontWeight = FontWeight.Bold,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                            )
+                        }
+                    }
                 }
                 items(books, key = { "sem_${it.id}" }) { book ->
                     val prog = progressMap[book.id]
@@ -275,10 +335,12 @@ private fun OwnedBookLibraryCard(
     progressPercent: Int,
     onClick: () -> Unit
 ) {
+    val poly = MaterialTheme.polyColors
     Surface(
         shape = RoundedCornerShape(18.dp),
         color = MaterialTheme.colorScheme.surface,
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        border = BorderStroke(1.dp, poly.cardBorderHighlight),
+        shadowElevation = if (poly.isDark) 0.dp else 1.dp,
         modifier = Modifier
             .fillMaxWidth()
             .testTag("owned_book_${book.id}")
@@ -293,7 +355,7 @@ private fun OwnedBookLibraryCard(
                 showCodeOverlay = false,
                 modifier = Modifier
                     .width(64.dp)
-                    .height(86.dp)
+                    .height(88.dp)
             )
             Spacer(modifier = Modifier.width(12.dp))
             Column(modifier = Modifier.weight(1f)) {
@@ -308,6 +370,7 @@ private fun OwnedBookLibraryCard(
                 Text(
                     text = book.title,
                     style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -329,14 +392,16 @@ private fun OwnedBookLibraryCard(
                         modifier = Modifier.size(18.dp)
                     )
                 }
-                Spacer(modifier = Modifier.height(5.dp))
+                Spacer(modifier = Modifier.height(6.dp))
                 LinearProgressIndicator(
                     progress = { progressPercent / 100f },
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(5.dp),
+                        .height(6.dp)
+                        .clip(RoundedCornerShape(999.dp)),
                     color = MaterialTheme.colorScheme.primary,
-                    trackColor = MaterialTheme.colorScheme.surfaceVariant
+                    trackColor = MaterialTheme.colorScheme.surfaceVariant,
+                    strokeCap = StrokeCap.Round
                 )
             }
         }
@@ -350,6 +415,7 @@ private fun HistoryAndBookmarksTab(
     onOpenReader: (String, Int) -> Unit,
     onDeleteBookmark: (Long) -> Unit
 ) {
+    val poly = MaterialTheme.polyColors
     LazyColumn(
         contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -359,7 +425,7 @@ private fun HistoryAndBookmarksTab(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(Icons.Filled.History, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
                 Spacer(modifier = Modifier.width(6.dp))
-                Text("Reading History", style = MaterialTheme.typography.titleMedium)
+                Text("Reading History", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground)
             }
         }
         if (history.isEmpty()) {
@@ -373,20 +439,26 @@ private fun HistoryAndBookmarksTab(
         } else {
             items(history, key = { "hist_${it.first.id}" }) { (book, prog) ->
                 Surface(
-                    shape = RoundedCornerShape(14.dp),
+                    shape = RoundedCornerShape(16.dp),
                     color = MaterialTheme.colorScheme.surface,
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    border = BorderStroke(1.dp, poly.cardBorderHighlight),
                     modifier = Modifier
                         .fillMaxWidth()
                         .clickable { onOpenReader(book.id, prog.scrollIndex) }
                 ) {
                     Row(
-                        modifier = Modifier.padding(12.dp),
+                        modifier = Modifier.padding(14.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(book.title, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(
+                                text = book.title,
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurface,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
                             Text(
                                 text = "Last read ${formatTimestamp(prog.lastReadAt)}",
                                 style = MaterialTheme.typography.bodySmall,
@@ -394,12 +466,18 @@ private fun HistoryAndBookmarksTab(
                             )
                         }
                         Spacer(modifier = Modifier.width(8.dp))
-                        Text(
-                            text = "${prog.progressPercent}%",
-                            style = MaterialTheme.typography.labelLarge,
-                            color = MaterialTheme.colorScheme.primary,
-                            fontWeight = FontWeight.Bold
-                        )
+                        Surface(
+                            color = MaterialTheme.colorScheme.primaryContainer,
+                            shape = RoundedCornerShape(8.dp)
+                        ) {
+                            Text(
+                                text = "${prog.progressPercent}%",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                fontWeight = FontWeight.Bold,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                            )
+                        }
                     }
                 }
             }
@@ -410,7 +488,11 @@ private fun HistoryAndBookmarksTab(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(Icons.Filled.Bookmark, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
                 Spacer(modifier = Modifier.width(6.dp))
-                Text("Saved Bookmarks (${bookmarks.size})", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    text = "Saved Bookmarks (${bookmarks.size})",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onBackground
+                )
             }
         }
         if (bookmarks.isEmpty()) {
@@ -423,15 +505,15 @@ private fun HistoryAndBookmarksTab(
         } else {
             items(bookmarks, key = { it.id }) { bm ->
                 Surface(
-                    shape = RoundedCornerShape(14.dp),
+                    shape = RoundedCornerShape(16.dp),
                     color = MaterialTheme.colorScheme.surface,
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    border = BorderStroke(1.dp, poly.cardBorderHighlight),
                     modifier = Modifier
                         .fillMaxWidth()
                         .clickable { onOpenReader(bm.bookId, bm.scrollIndex) }
                 ) {
                     Row(
-                        modifier = Modifier.padding(12.dp),
+                        modifier = Modifier.padding(14.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
@@ -442,7 +524,11 @@ private fun HistoryAndBookmarksTab(
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis
                             )
-                            Text(bm.sectionTitle, style = MaterialTheme.typography.titleSmall)
+                            Text(
+                                text = bm.sectionTitle,
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
                             if (bm.note.isNotBlank()) {
                                 Text(
                                     text = bm.note,
@@ -452,7 +538,11 @@ private fun HistoryAndBookmarksTab(
                             }
                         }
                         IconButton(onClick = { onDeleteBookmark(bm.id) }) {
-                            Icon(Icons.Filled.Delete, contentDescription = "Remove bookmark")
+                            Icon(
+                                imageVector = Icons.Filled.Delete,
+                                contentDescription = "Remove bookmark",
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
                         }
                     }
                 }
@@ -463,6 +553,7 @@ private fun HistoryAndBookmarksTab(
 
 @Composable
 private fun StudentTransactionsTab(orders: List<OrderEntity>) {
+    val poly = MaterialTheme.polyColors
     if (orders.isEmpty()) {
         Column(modifier = Modifier.padding(16.dp)) {
             EmptyStateCard(
@@ -478,9 +569,9 @@ private fun StudentTransactionsTab(orders: List<OrderEntity>) {
         ) {
             items(orders, key = { it.id }) { order ->
                 Surface(
-                    shape = RoundedCornerShape(16.dp),
+                    shape = RoundedCornerShape(18.dp),
                     color = MaterialTheme.colorScheme.surface,
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    border = BorderStroke(1.dp, poly.cardBorderHighlight),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Column(
@@ -502,7 +593,8 @@ private fun StudentTransactionsTab(orders: List<OrderEntity>) {
                                 Spacer(modifier = Modifier.width(6.dp))
                                 Text(
                                     text = order.id,
-                                    style = MaterialTheme.typography.titleSmall.copy(fontFamily = MonoFontFamily)
+                                    style = MaterialTheme.typography.titleSmall.copy(fontFamily = MonoFontFamily),
+                                    color = MaterialTheme.colorScheme.onSurface
                                 )
                             }
                             OrderStatusBadge(order.status)
@@ -510,6 +602,7 @@ private fun StudentTransactionsTab(orders: List<OrderEntity>) {
                         Text(
                             text = order.bookTitlesSummary,
                             style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis
                         )
