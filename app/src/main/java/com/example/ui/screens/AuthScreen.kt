@@ -1,5 +1,10 @@
 package com.example.ui.screens
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -11,6 +16,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -23,6 +30,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AdminPanelSettings
 import androidx.compose.material.icons.filled.Email
+import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.School
@@ -54,7 +62,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
@@ -68,8 +75,9 @@ import com.example.R
 import com.example.data.local.PolyBookSeedData
 import com.example.data.local.entity.AcademicTaxonomyEntity
 import com.example.domain.model.UserRole
-import com.example.ui.theme.PolyBlueDark
-import com.example.ui.theme.PolyBluePrimary
+import com.example.ui.components.BlueprintHeroBox
+import com.example.ui.components.ThemeQuickToggleButton
+import com.example.ui.theme.polyColors
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -77,6 +85,8 @@ fun AuthScreen(
     taxonomy: List<AcademicTaxonomyEntity>,
     isBusy: Boolean,
     errorMessage: String?,
+    isDarkTheme: Boolean = false,
+    onToggleTheme: () -> Unit = {},
     onSignIn: (email: String, password: String) -> Unit,
     onSignUpStudent: (
         fullName: String,
@@ -89,17 +99,19 @@ fun AuthScreen(
     ) -> Unit,
     onQuickDemoLogin: (UserRole) -> Unit
 ) {
+    val poly = MaterialTheme.polyColors
     var selectedTab by remember { mutableIntStateOf(0) } // 0 = Sign In, 1 = Student Sign Up
 
     // Sign In fields
     var signInEmail by remember { mutableStateOf("") }
     var signInPassword by remember { mutableStateOf("") }
-    var showPassword by remember { mutableStateOf(false) }
+    var showSignInPassword by remember { mutableStateOf(false) }
 
     // Sign Up fields
     var fullName by remember { mutableStateOf("") }
     var signUpEmail by remember { mutableStateOf("") }
     var signUpPassword by remember { mutableStateOf("") }
+    var showSignUpPassword by remember { mutableStateOf(false) }
     var polytechnic by remember { mutableStateOf(PolyBookSeedData.bangladeshPolytechnics.first()) }
     val departments = remember(taxonomy) {
         taxonomy.map { it.department }.distinct().ifEmpty { listOf("Engineering", "Textile & Apparel") }
@@ -120,50 +132,64 @@ fun AuthScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState())
+                .navigationBarsPadding(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Academic Blue Hero Header
-            Box(
+            // Academic Blueprint Hero Header
+            BlueprintHeroBox(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .background(
-                        Brush.linearGradient(
-                            colors = listOf(PolyBlueDark, PolyBluePrimary, Color(0xFF1A73E8))
-                        )
-                    )
                     .statusBarsPadding()
-                    .padding(horizontal = 24.dp, vertical = 28.dp)
+                    .padding(start = 24.dp, end = 24.dp, top = 20.dp, bottom = 44.dp)
             ) {
                 Column(
                     modifier = Modifier
                         .widthIn(max = 560.dp)
+                        .fillMaxWidth()
                         .align(Alignment.Center)
                 ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Image(
-                            painter = painterResource(id = R.drawable.ic_polybook_mark_1796293466585),
-                            contentDescription = "PolyBook Logo",
-                            contentScale = ContentScale.Crop,
-                            modifier = Modifier
-                                .size(50.dp)
-                                .clip(RoundedCornerShape(14.dp))
-                        )
-                        Spacer(modifier = Modifier.width(14.dp))
-                        Column {
-                            Text(
-                                text = "PolyBook",
-                                style = MaterialTheme.typography.headlineMedium,
-                                color = Color.White
-                            )
-                            Text(
-                                text = "Polytechnic Digital Bookstore",
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = Color(0xFFDCEBFF)
-                            )
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Surface(
+                                shape = RoundedCornerShape(16.dp),
+                                border = BorderStroke(1.5.dp, Color.White.copy(alpha = 0.35f)),
+                                color = Color.Transparent
+                            ) {
+                                Image(
+                                    painter = painterResource(id = R.drawable.ic_polybook_mark_1796293466585),
+                                    contentDescription = "PolyBook Logo",
+                                    contentScale = ContentScale.Crop,
+                                    modifier = Modifier
+                                        .size(52.dp)
+                                        .clip(RoundedCornerShape(15.dp))
+                                )
+                            }
+                            Spacer(modifier = Modifier.width(14.dp))
+                            Column {
+                                Text(
+                                    text = "PolyBook",
+                                    style = MaterialTheme.typography.headlineMedium,
+                                    color = Color.White
+                                )
+                                Text(
+                                    text = "Polytechnic Digital Bookstore",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = Color(0xFFD6E7FF)
+                                )
+                            }
                         }
+                        ThemeQuickToggleButton(
+                            isDarkTheme = isDarkTheme,
+                            onToggle = onToggleTheme,
+                            onHeroSurface = true
+                        )
                     }
-                    Spacer(modifier = Modifier.height(16.dp))
+                    Spacer(modifier = Modifier.height(18.dp))
                     Text(
                         text = "Department-wise & semester-wise academic Markdown books with bKash, Nagad & Rocket instant unlock.",
                         style = MaterialTheme.typography.bodyMedium,
@@ -172,209 +198,266 @@ fun AuthScreen(
                 }
             }
 
-            // Auth Card
+            // Floating Auth Content overlapping the hero slightly
             Column(
                 modifier = Modifier
+                    .offset(y = (-24).dp)
                     .widthIn(max = 560.dp)
                     .fillMaxWidth()
-                    .padding(20.dp)
+                    .padding(horizontal = 20.dp)
             ) {
-                SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
-                    SegmentedButton(
-                        selected = selectedTab == 0,
-                        onClick = { selectedTab = 0 },
-                        shape = SegmentedButtonDefaults.itemShape(index = 0, count = 2),
-                        modifier = Modifier.testTag("auth_tab_sign_in")
-                    ) {
-                        Text("Sign In")
-                    }
-                    SegmentedButton(
-                        selected = selectedTab == 1,
-                        onClick = { selectedTab = 1 },
-                        shape = SegmentedButtonDefaults.itemShape(index = 1, count = 2),
-                        modifier = Modifier.testTag("auth_tab_sign_up")
-                    ) {
-                        Text("Student Sign Up")
-                    }
-                }
-
-                Spacer(modifier = Modifier.height(16.dp))
-
-                if (!errorMessage.isNullOrBlank()) {
-                    Surface(
-                        color = MaterialTheme.colorScheme.errorContainer,
-                        shape = RoundedCornerShape(12.dp),
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(bottom = 14.dp)
-                    ) {
-                        Text(
-                            text = errorMessage,
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onErrorContainer,
-                            modifier = Modifier.padding(12.dp)
-                        )
-                    }
-                }
-
                 Surface(
-                    shape = RoundedCornerShape(20.dp),
+                    shape = RoundedCornerShape(24.dp),
                     color = MaterialTheme.colorScheme.surface,
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                    border = BorderStroke(1.dp, poly.cardBorderHighlight),
+                    shadowElevation = if (poly.isDark) 0.dp else 4.dp
                 ) {
                     Column(
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(20.dp),
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                        verticalArrangement = Arrangement.spacedBy(14.dp)
                     ) {
-                        if (selectedTab == 0) {
-                            Text(
-                                text = "Welcome Back",
-                                style = MaterialTheme.typography.titleLarge
-                            )
-                            OutlinedTextField(
-                                value = signInEmail,
-                                onValueChange = { signInEmail = it },
-                                label = { Text("Email Address") },
-                                leadingIcon = { Icon(Icons.Filled.Email, contentDescription = null) },
-                                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
-                                singleLine = true,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("sign_in_email_input")
-                            )
-                            OutlinedTextField(
-                                value = signInPassword,
-                                onValueChange = { signInPassword = it },
-                                label = { Text("Password") },
-                                leadingIcon = { Icon(Icons.Filled.Lock, contentDescription = null) },
-                                trailingIcon = {
-                                    IconButton(onClick = { showPassword = !showPassword }) {
-                                        Icon(
-                                            imageVector = if (showPassword) Icons.Filled.VisibilityOff else Icons.Filled.Visibility,
-                                            contentDescription = "Toggle password visibility"
-                                        )
-                                    }
-                                },
-                                visualTransformation = if (showPassword) VisualTransformation.None else PasswordVisualTransformation(),
-                                singleLine = true,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("sign_in_password_input")
-                            )
-                            Button(
-                                onClick = { onSignIn(signInEmail, signInPassword) },
-                                enabled = !isBusy,
-                                shape = RoundedCornerShape(12.dp),
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .height(50.dp)
-                                    .testTag("sign_in_submit_button")
+                        SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
+                            SegmentedButton(
+                                selected = selectedTab == 0,
+                                onClick = { selectedTab = 0 },
+                                shape = SegmentedButtonDefaults.itemShape(index = 0, count = 2),
+                                colors = SegmentedButtonDefaults.colors(
+                                    activeContainerColor = MaterialTheme.colorScheme.primaryContainer,
+                                    activeContentColor = MaterialTheme.colorScheme.onPrimaryContainer
+                                ),
+                                modifier = Modifier.testTag("auth_tab_sign_in")
                             ) {
-                                if (isBusy) {
-                                    CircularProgressIndicator(
-                                        modifier = Modifier.size(20.dp),
-                                        color = MaterialTheme.colorScheme.onPrimary,
-                                        strokeWidth = 2.dp
+                                Text("Sign In", fontWeight = FontWeight.SemiBold)
+                            }
+                            SegmentedButton(
+                                selected = selectedTab == 1,
+                                onClick = { selectedTab = 1 },
+                                shape = SegmentedButtonDefaults.itemShape(index = 1, count = 2),
+                                colors = SegmentedButtonDefaults.colors(
+                                    activeContainerColor = MaterialTheme.colorScheme.primaryContainer,
+                                    activeContentColor = MaterialTheme.colorScheme.onPrimaryContainer
+                                ),
+                                modifier = Modifier.testTag("auth_tab_sign_up")
+                            ) {
+                                Text("Student Sign Up", fontWeight = FontWeight.SemiBold)
+                            }
+                        }
+
+                        if (!errorMessage.isNullOrBlank()) {
+                            Surface(
+                                color = MaterialTheme.colorScheme.errorContainer,
+                                shape = RoundedCornerShape(14.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.error.copy(alpha = 0.35f)),
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Row(
+                                    modifier = Modifier.padding(12.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Filled.ErrorOutline,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.onErrorContainer,
+                                        modifier = Modifier.size(18.dp)
                                     )
-                                } else {
-                                    Text("Sign In to PolyBook")
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(
+                                        text = errorMessage,
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.onErrorContainer
+                                    )
                                 }
                             }
-                        } else {
-                            Text(
-                                text = "Student Registration",
-                                style = MaterialTheme.typography.titleLarge
-                            )
-                            OutlinedTextField(
-                                value = fullName,
-                                onValueChange = { fullName = it },
-                                label = { Text("Full Name") },
-                                leadingIcon = { Icon(Icons.Filled.Person, contentDescription = null) },
-                                singleLine = true,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("sign_up_name_input")
-                            )
-                            OutlinedTextField(
-                                value = signUpEmail,
-                                onValueChange = { signUpEmail = it },
-                                label = { Text("Student Email") },
-                                leadingIcon = { Icon(Icons.Filled.Email, contentDescription = null) },
-                                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
-                                singleLine = true,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("sign_up_email_input")
-                            )
-                            OutlinedTextField(
-                                value = signUpPassword,
-                                onValueChange = { signUpPassword = it },
-                                label = { Text("Password (min 6 chars)") },
-                                leadingIcon = { Icon(Icons.Filled.Lock, contentDescription = null) },
-                                visualTransformation = PasswordVisualTransformation(),
-                                singleLine = true,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("sign_up_password_input")
-                            )
+                        }
 
-                            AcademicDropdownField(
-                                label = "Polytechnic Institute",
-                                selected = polytechnic,
-                                options = PolyBookSeedData.bangladeshPolytechnics,
-                                onSelect = { polytechnic = it }
-                            )
-                            AcademicDropdownField(
-                                label = "Department",
-                                selected = department,
-                                options = departments,
-                                onSelect = { department = it }
-                            )
-                            AcademicDropdownField(
-                                label = "Technology",
-                                selected = technology,
-                                options = technologies,
-                                onSelect = { technology = it }
-                            )
-                            AcademicDropdownField(
-                                label = "Semester",
-                                selected = semester,
-                                options = PolyBookSeedData.semesters,
-                                onSelect = { semester = it }
-                            )
-
-                            Button(
-                                onClick = {
-                                    onSignUpStudent(
-                                        fullName,
-                                        signUpEmail,
-                                        signUpPassword,
-                                        polytechnic,
-                                        department,
-                                        technology,
-                                        semester
+                        AnimatedContent(
+                            targetState = selectedTab,
+                            transitionSpec = {
+                                fadeIn(tween(180)) togetherWith fadeOut(tween(140))
+                            },
+                            label = "auth_tab_content"
+                        ) { tab ->
+                            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                                if (tab == 0) {
+                                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = "Welcome Back",
+                                            style = MaterialTheme.typography.titleLarge,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        Text(
+                                            text = "Sign in with your student or admin email",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                    }
+                                    OutlinedTextField(
+                                        value = signInEmail,
+                                        onValueChange = { signInEmail = it },
+                                        label = { Text("Email Address") },
+                                        leadingIcon = { Icon(Icons.Filled.Email, contentDescription = null) },
+                                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
+                                        shape = RoundedCornerShape(14.dp),
+                                        singleLine = true,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .testTag("sign_in_email_input")
                                     )
-                                },
-                                enabled = !isBusy,
-                                shape = RoundedCornerShape(12.dp),
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .height(50.dp)
-                                    .testTag("sign_up_submit_button")
-                            ) {
-                                Text("Create Student Account")
+                                    OutlinedTextField(
+                                        value = signInPassword,
+                                        onValueChange = { signInPassword = it },
+                                        label = { Text("Password") },
+                                        leadingIcon = { Icon(Icons.Filled.Lock, contentDescription = null) },
+                                        trailingIcon = {
+                                            IconButton(onClick = { showSignInPassword = !showSignInPassword }) {
+                                                Icon(
+                                                    imageVector = if (showSignInPassword) Icons.Filled.VisibilityOff else Icons.Filled.Visibility,
+                                                    contentDescription = "Toggle password visibility"
+                                                )
+                                            }
+                                        },
+                                        visualTransformation = if (showSignInPassword) VisualTransformation.None else PasswordVisualTransformation(),
+                                        shape = RoundedCornerShape(14.dp),
+                                        singleLine = true,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .testTag("sign_in_password_input")
+                                    )
+                                    Button(
+                                        onClick = { onSignIn(signInEmail, signInPassword) },
+                                        enabled = !isBusy,
+                                        shape = RoundedCornerShape(14.dp),
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .height(52.dp)
+                                            .testTag("sign_in_submit_button")
+                                    ) {
+                                        if (isBusy) {
+                                            CircularProgressIndicator(
+                                                modifier = Modifier.size(20.dp),
+                                                color = MaterialTheme.colorScheme.onPrimary,
+                                                strokeWidth = 2.dp
+                                            )
+                                        } else {
+                                            Text("Sign In to PolyBook", style = MaterialTheme.typography.labelLarge)
+                                        }
+                                    }
+                                } else {
+                                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = "Student Registration",
+                                            style = MaterialTheme.typography.titleLarge,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        Text(
+                                            text = "Personalize your storefront by polytechnic & semester",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                    }
+                                    OutlinedTextField(
+                                        value = fullName,
+                                        onValueChange = { fullName = it },
+                                        label = { Text("Full Name") },
+                                        leadingIcon = { Icon(Icons.Filled.Person, contentDescription = null) },
+                                        shape = RoundedCornerShape(14.dp),
+                                        singleLine = true,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .testTag("sign_up_name_input")
+                                    )
+                                    OutlinedTextField(
+                                        value = signUpEmail,
+                                        onValueChange = { signUpEmail = it },
+                                        label = { Text("Student Email") },
+                                        leadingIcon = { Icon(Icons.Filled.Email, contentDescription = null) },
+                                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
+                                        shape = RoundedCornerShape(14.dp),
+                                        singleLine = true,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .testTag("sign_up_email_input")
+                                    )
+                                    OutlinedTextField(
+                                        value = signUpPassword,
+                                        onValueChange = { signUpPassword = it },
+                                        label = { Text("Password (min 6 chars)") },
+                                        leadingIcon = { Icon(Icons.Filled.Lock, contentDescription = null) },
+                                        trailingIcon = {
+                                            IconButton(onClick = { showSignUpPassword = !showSignUpPassword }) {
+                                                Icon(
+                                                    imageVector = if (showSignUpPassword) Icons.Filled.VisibilityOff else Icons.Filled.Visibility,
+                                                    contentDescription = "Toggle password visibility"
+                                                )
+                                            }
+                                        },
+                                        visualTransformation = if (showSignUpPassword) VisualTransformation.None else PasswordVisualTransformation(),
+                                        shape = RoundedCornerShape(14.dp),
+                                        singleLine = true,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .testTag("sign_up_password_input")
+                                    )
+
+                                    AcademicDropdownField(
+                                        label = "Polytechnic Institute",
+                                        selected = polytechnic,
+                                        options = PolyBookSeedData.bangladeshPolytechnics,
+                                        onSelect = { polytechnic = it }
+                                    )
+                                    AcademicDropdownField(
+                                        label = "Department",
+                                        selected = department,
+                                        options = departments,
+                                        onSelect = { department = it }
+                                    )
+                                    AcademicDropdownField(
+                                        label = "Technology",
+                                        selected = technology,
+                                        options = technologies,
+                                        onSelect = { technology = it }
+                                    )
+                                    AcademicDropdownField(
+                                        label = "Semester",
+                                        selected = semester,
+                                        options = PolyBookSeedData.semesters,
+                                        onSelect = { semester = it }
+                                    )
+
+                                    Button(
+                                        onClick = {
+                                            onSignUpStudent(
+                                                fullName,
+                                                signUpEmail,
+                                                signUpPassword,
+                                                polytechnic,
+                                                department,
+                                                technology,
+                                                semester
+                                            )
+                                        },
+                                        enabled = !isBusy,
+                                        shape = RoundedCornerShape(14.dp),
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .height(52.dp)
+                                            .testTag("sign_up_submit_button")
+                                    ) {
+                                        Text("Create Student Account", style = MaterialTheme.typography.labelLarge)
+                                    }
+                                }
                             }
                         }
                     }
                 }
 
-                Spacer(modifier = Modifier.height(18.dp))
+                Spacer(modifier = Modifier.height(16.dp))
 
                 // Quick Role Access Section
                 Surface(
-                    shape = RoundedCornerShape(18.dp),
+                    shape = RoundedCornerShape(20.dp),
                     color = MaterialTheme.colorScheme.surfaceContainerLow,
                     border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
                 ) {
@@ -398,7 +481,8 @@ fun AuthScreen(
                             OutlinedButton(
                                 onClick = { onQuickDemoLogin(UserRole.STUDENT) },
                                 enabled = !isBusy,
-                                shape = RoundedCornerShape(12.dp),
+                                shape = RoundedCornerShape(14.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
                                 modifier = Modifier
                                     .weight(1f)
                                     .height(48.dp)
@@ -415,7 +499,8 @@ fun AuthScreen(
                             OutlinedButton(
                                 onClick = { onQuickDemoLogin(UserRole.ADMIN) },
                                 enabled = !isBusy,
-                                shape = RoundedCornerShape(12.dp),
+                                shape = RoundedCornerShape(14.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
                                 modifier = Modifier
                                     .weight(1f)
                                     .height(48.dp)
@@ -432,7 +517,7 @@ fun AuthScreen(
                         }
                     }
                 }
-                Spacer(modifier = Modifier.height(32.dp))
+                Spacer(modifier = Modifier.height(16.dp))
             }
         }
     }
@@ -458,6 +543,7 @@ fun AcademicDropdownField(
             onValueChange = {},
             readOnly = true,
             label = { Text(label) },
+            shape = RoundedCornerShape(14.dp),
             trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded) },
             modifier = Modifier
                 .menuAnchor(MenuAnchorType.PrimaryNotEditable)
