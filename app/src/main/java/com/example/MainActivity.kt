@@ -1,14 +1,21 @@
 package com.example
 
+import android.graphics.Color as AndroidColor
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.data.local.PolyBookDatabase
 import com.example.data.local.UserPreferencesStore
 import com.example.data.remote.PaymentVerificationService
 import com.example.data.repository.PolyBookRepository
+import com.example.domain.model.AppThemeMode
 import com.example.ui.navigation.PolyBookNavApp
 import com.example.ui.theme.PolyBookTheme
 import com.example.ui.viewmodel.PolyBookViewModel
@@ -28,11 +35,38 @@ class MainActivity : ComponentActivity() {
         )
 
         setContent {
-            PolyBookTheme {
-                val viewModel: PolyBookViewModel = viewModel(
-                    factory = PolyBookViewModel.factory(repository)
+            val viewModel: PolyBookViewModel = viewModel(
+                factory = PolyBookViewModel.factory(repository)
+            )
+            val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+            val systemDark = isSystemInDarkTheme()
+            val useDarkTheme = when (uiState.appThemeMode) {
+                AppThemeMode.SYSTEM -> systemDark
+                AppThemeMode.LIGHT -> false
+                AppThemeMode.DARK -> true
+            }
+
+            DisposableEffect(useDarkTheme) {
+                enableEdgeToEdge(
+                    statusBarStyle = if (useDarkTheme) {
+                        SystemBarStyle.dark(AndroidColor.TRANSPARENT)
+                    } else {
+                        SystemBarStyle.light(AndroidColor.TRANSPARENT, AndroidColor.TRANSPARENT)
+                    },
+                    navigationBarStyle = if (useDarkTheme) {
+                        SystemBarStyle.dark(AndroidColor.TRANSPARENT)
+                    } else {
+                        SystemBarStyle.light(AndroidColor.TRANSPARENT, AndroidColor.TRANSPARENT)
+                    }
                 )
-                PolyBookNavApp(viewModel = viewModel)
+                onDispose {}
+            }
+
+            PolyBookTheme(darkTheme = useDarkTheme) {
+                PolyBookNavApp(
+                    viewModel = viewModel,
+                    isDarkTheme = useDarkTheme
+                )
             }
         }
     }
