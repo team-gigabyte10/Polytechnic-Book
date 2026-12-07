@@ -251,11 +251,11 @@ fun binarySearch(arr: IntArray, target: Int): Int {
 
 ## 2.2 Master Theorem Formula
 
-$$T(n) = aT\left(\frac{n}{b}\right) + f(n), \quad a \ge 1, \; b > 1$$
+${'$'}${'$'}T(n) = aT\left(\frac{n}{b}\right) + f(n), \quad a \ge 1, \; b > 1$$
 
-- **Case 1:** If ${'$'}f(n) = O(n^{\log_b a - \epsilon})$, then $T(n) = \Theta(n^{\log_b a})$.
-- **Case 2:** If $f(n) = \Theta(n^{\log_b a})$, then $T(n) = \Theta(n^{\log_b a} \log n)$.
-- **Case 3:** If $f(n) = \Omega(n^{\log_b a + \epsilon})$, then $T(n) = \Theta(f(n))$.
+- **Case 1:** If ${'$'}f(n) = O(n^{\log_b a - \epsilon})$, then ${'$'}T(n) = \Theta(n^{\log_b a})$.
+- **Case 2:** If ${'$'}f(n) = \Theta(n^{\log_b a})$, then ${'$'}T(n) = \Theta(n^{\log_b a} \log n)$.
+- **Case 3:** If ${'$'}f(n) = \Omega(n^{\log_b a + \epsilon})$, then ${'$'}T(n) = \Theta(f(n))$.
 
 ---
 
@@ -310,7 +310,7 @@ Proper **Electrical Installation Planning** guarantees safety against short circ
 
 ## 1.2 Single-Phase Current Calculation
 
-$$I = \frac{P}{V \times \cos\theta}$$
+${'$'}${'$'}I = \frac{P}{V \times \cos\theta}$$
             """.trimIndent(),
             fullMarkdown = """
 # Chapter 1: Fundamentals of Electrical Wiring
@@ -330,7 +330,7 @@ Proper **Electrical Installation Planning** guarantees safety against short circ
 
 ## 1.2 Single-Phase Current Calculation
 
-$$I = \frac{P}{V \times \cos\theta}$$
+${'$'}${'$'}I = \frac{P}{V \times \cos\theta}$$
 
 Where ${'$'}V = 220\text{ V}$ (Bangladesh nominal supply) and $\cos\theta = 0.85$ typical power factor.
 
@@ -361,7 +361,7 @@ $$\Delta V = \frac{2 \times I \times L \times \rho}{A} \le 0.025 \times V_{nomin
 
 ## 2.2 Three-Phase Power Estimation
 
-$$P_{3\phi} = \sqrt{3} \times V_L \times I_L \times \cos\theta$$
+${'$'}${'$'}P_{3\phi} = \sqrt{3} \times V_L \times I_L \times \cos\theta$$
 
 ```python
 import math
@@ -461,7 +461,7 @@ $$\sigma = \frac{M \cdot y}{I} = \frac{M}{Z}$$
 
 ## 2.2 Euler's Critical Buckling Load
 
-$$P_{cr} = \frac{\pi^2 E I}{(K L)^2}$$
+${'$'}${'$'}P_{cr} = \frac{\pi^2 E I}{(K L)^2}$$
             """.trimIndent()
         ),
         BookEntity(
@@ -700,7 +700,7 @@ Software engineering applies systematic, disciplined, and quantifiable practices
 
 ## 1.1 Basic COCOMO Effort Formula
 
-$$E = a_b \times (\text{KLOC})^{b_b}$$
+${'$'}${'$'}E = a_b \times (\text{KLOC})^{b_b}$$
             """.trimIndent(),
             fullMarkdown = """
 # Chapter 1: Software Development Life Cycle (SDLC)
@@ -709,7 +709,7 @@ Software engineering applies systematic, disciplined, and quantifiable practices
 
 ## 1.1 Basic COCOMO Effort Formula
 
-$$E = a_b \times (\text{KLOC})^{b_b}$$
+${'$'}${'$'}E = a_b \times (\text{KLOC})^{b_b}$$
 
 | Project Mode | a_b | b_b | Typical Team Scope |
 |---|---|---|---|

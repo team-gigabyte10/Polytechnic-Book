@@ -19,10 +19,11 @@ import com.example.domain.model.OrderStatus
 import com.example.domain.model.ReaderSettings
 import com.example.domain.model.ReaderTheme
 import com.example.domain.model.UserRole
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.withContext
 import java.util.UUID
 
 class PolyBookRepository(
@@ -52,30 +53,30 @@ class PolyBookRepository(
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     val cartItemsFlow: Flow<List<CartItemEntity>> = activeUserIdFlow.flatMapLatest { uid ->
-        if (uid.isNullOrBlank()) emptyFlow() else commerceDao.observeCartItems(uid)
+        if (uid.isNullOrBlank()) flowOf(emptyList()) else commerceDao.observeCartItems(uid)
     }
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     val purchasedBooksFlow: Flow<List<PurchasedBookEntity>> = activeUserIdFlow.flatMapLatest { uid ->
-        if (uid.isNullOrBlank()) emptyFlow() else commerceDao.observePurchasedBooks(uid)
+        if (uid.isNullOrBlank()) flowOf(emptyList()) else commerceDao.observePurchasedBooks(uid)
     }
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     val userOrdersFlow: Flow<List<OrderEntity>> = activeUserIdFlow.flatMapLatest { uid ->
-        if (uid.isNullOrBlank()) emptyFlow() else commerceDao.observeOrdersForUser(uid)
+        if (uid.isNullOrBlank()) flowOf(emptyList()) else commerceDao.observeOrdersForUser(uid)
     }
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     val readingProgressFlow: Flow<List<ReadingProgressEntity>> = activeUserIdFlow.flatMapLatest { uid ->
-        if (uid.isNullOrBlank()) emptyFlow() else readerDao.observeProgressForUser(uid)
+        if (uid.isNullOrBlank()) flowOf(emptyList()) else readerDao.observeProgressForUser(uid)
     }
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     val bookmarksFlow: Flow<List<BookmarkEntity>> = activeUserIdFlow.flatMapLatest { uid ->
-        if (uid.isNullOrBlank()) emptyFlow() else readerDao.observeBookmarksForUser(uid)
+        if (uid.isNullOrBlank()) flowOf(emptyList()) else readerDao.observeBookmarksForUser(uid)
     }
 
-    suspend fun ensureSeeded() {
+    suspend fun ensureSeeded() = withContext(Dispatchers.IO) {
         if (catalogDao.countTaxonomy() == 0) {
             catalogDao.insertTaxonomyIgnore(PolyBookSeedData.seedTaxonomy())
         }
