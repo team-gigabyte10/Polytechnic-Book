@@ -27,8 +27,8 @@ import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Functions
 import androidx.compose.material.icons.filled.LockOpen
+import androidx.compose.material.icons.filled.Payment
 import androidx.compose.material.icons.filled.Preview
-import androidx.compose.material.icons.filled.ShoppingCart
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.TableChart
 import androidx.compose.material3.Button
@@ -67,13 +67,11 @@ fun BookDetailScreen(
     book: BookEntity,
     isPurchased: Boolean,
     isAdmin: Boolean,
-    isInCart: Boolean,
     readingProgressPercent: Int,
     isDarkTheme: Boolean = isSystemInDarkTheme(),
     onBack: () -> Unit,
     onOpenReader: () -> Unit,
-    onAddToCart: () -> Unit,
-    onGoToCart: () -> Unit
+    onBuyNow: () -> Unit
 ) {
     val poly = MaterialTheme.polyColors
     val hasFullAccess = isPurchased || isAdmin
@@ -166,21 +164,21 @@ fun BookDetailScreen(
                                 Text("Preview")
                             }
                             Button(
-                                onClick = if (isInCart) onGoToCart else onAddToCart,
+                                onClick = onBuyNow,
                                 shape = RoundedCornerShape(14.dp),
                                 modifier = Modifier
                                     .weight(1.35f)
                                     .height(52.dp)
-                                    .testTag("add_to_cart_button")
+                                    .testTag("buy_now_button")
                             ) {
                                 Icon(
-                                    imageVector = Icons.Filled.ShoppingCart,
+                                    imageVector = Icons.Filled.Payment,
                                     contentDescription = null,
                                     modifier = Modifier.size(18.dp)
                                 )
                                 Spacer(modifier = Modifier.width(8.dp))
                                 Text(
-                                    text = if (isInCart) "Go to Cart • ৳${book.priceBdt}" else "Add to Cart • ৳${book.priceBdt}",
+                                    text = "Buy Now • ৳${book.priceBdt}",
                                     style = MaterialTheme.typography.labelLarge
                                 )
                             }

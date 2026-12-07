@@ -6,7 +6,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -16,8 +15,6 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -25,13 +22,11 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ReceiptLong
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.ContentCopy
-import androidx.compose.material.icons.filled.DeleteOutline
-import androidx.compose.material.icons.filled.Payment
 import androidx.compose.material.icons.filled.PhoneAndroid
-import androidx.compose.material.icons.filled.ReceiptLong
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.VerifiedUser
 import androidx.compose.material3.Button
@@ -74,182 +69,16 @@ import com.example.domain.model.OrderStatus
 import com.example.domain.model.PaymentGateway
 import com.example.domain.model.PaymentMode
 import com.example.ui.components.BookCoverArtwork
-import com.example.ui.components.EmptyStateCard
 import com.example.ui.components.GatewayPill
 import com.example.ui.components.OrderStatusBadge
 import com.example.ui.components.formatTimestamp
 import com.example.ui.theme.MonoFontFamily
 import com.example.ui.theme.polyColors
 
-@Composable
-fun CartScreen(
-    cartBooks: List<BookEntity>,
-    totalBdt: Int,
-    onRemoveFromCart: (String) -> Unit,
-    onBookClick: (String) -> Unit,
-    onProceedToCheckout: () -> Unit,
-    onExploreStore: () -> Unit
-) {
-    val poly = MaterialTheme.polyColors
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
-    ) {
-        Column(modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp)) {
-            Text(
-                text = "Shopping Cart",
-                style = MaterialTheme.typography.headlineSmall,
-                color = MaterialTheme.colorScheme.onBackground
-            )
-            Text(
-                text = "${cartBooks.size} academic textbook${if (cartBooks.size == 1) "" else "s"} ready for checkout",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-        }
-
-        if (cartBooks.isEmpty()) {
-            Column(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(16.dp),
-                verticalArrangement = Arrangement.spacedBy(16.dp)
-            ) {
-                EmptyStateCard(
-                    title = "Your cart is empty",
-                    subtitle = "Browse Department, Technology, and Semester books and add them here for instant bKash, Nagad, or Rocket checkout."
-                )
-                Button(
-                    onClick = onExploreStore,
-                    shape = RoundedCornerShape(14.dp),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(52.dp)
-                ) {
-                    Text("Browse Polytechnic Catalog", style = MaterialTheme.typography.labelLarge)
-                }
-            }
-        } else {
-            LazyColumn(
-                modifier = Modifier.weight(1f),
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 6.dp),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                items(cartBooks, key = { it.id }) { book ->
-                    Surface(
-                        shape = RoundedCornerShape(18.dp),
-                        color = MaterialTheme.colorScheme.surface,
-                        border = BorderStroke(1.dp, poly.cardBorderHighlight),
-                        shadowElevation = if (poly.isDark) 0.dp else 1.dp,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable { onBookClick(book.id) }
-                    ) {
-                        Row(
-                            modifier = Modifier.padding(12.dp),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            BookCoverArtwork(
-                                book = book,
-                                showCodeOverlay = false,
-                                modifier = Modifier
-                                    .width(56.dp)
-                                    .height(76.dp)
-                            )
-                            Spacer(modifier = Modifier.width(12.dp))
-                            Column(modifier = Modifier.weight(1f)) {
-                                Text(
-                                    text = "${book.subjectCode} • ${book.semester}",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = MaterialTheme.colorScheme.primary
-                                )
-                                Text(
-                                    text = book.title,
-                                    style = MaterialTheme.typography.titleSmall,
-                                    color = MaterialTheme.colorScheme.onSurface,
-                                    maxLines = 2,
-                                    overflow = TextOverflow.Ellipsis
-                                )
-                                Spacer(modifier = Modifier.height(4.dp))
-                                Text(
-                                    text = "৳${book.priceBdt} BDT",
-                                    style = MaterialTheme.typography.titleSmall,
-                                    color = MaterialTheme.colorScheme.primary,
-                                    fontWeight = FontWeight.Bold
-                                )
-                            }
-                            IconButton(
-                                onClick = { onRemoveFromCart(book.id) },
-                                modifier = Modifier.testTag("remove_cart_${book.id}")
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Filled.DeleteOutline,
-                                    contentDescription = "Remove from cart",
-                                    tint = MaterialTheme.colorScheme.error
-                                )
-                            }
-                        }
-                    }
-                }
-            }
-
-            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-            Surface(
-                color = MaterialTheme.colorScheme.surface,
-                shadowElevation = if (poly.isDark) 0.dp else 6.dp
-            ) {
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Text(
-                            text = "Total Payable",
-                            style = MaterialTheme.typography.titleMedium,
-                            color = MaterialTheme.colorScheme.onSurface
-                        )
-                        Text(
-                            text = "৳$totalBdt BDT",
-                            style = MaterialTheme.typography.headlineSmall,
-                            color = MaterialTheme.colorScheme.primary,
-                            fontWeight = FontWeight.Bold
-                        )
-                    }
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        PaymentGateway.entries.forEach { gw ->
-                            GatewayPill(gw.name)
-                        }
-                    }
-                    Button(
-                        onClick = onProceedToCheckout,
-                        shape = RoundedCornerShape(14.dp),
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(52.dp)
-                            .testTag("proceed_checkout_button")
-                    ) {
-                        Icon(Icons.Filled.Payment, contentDescription = null)
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Text("Proceed to Payment • ৳$totalBdt", style = MaterialTheme.typography.labelLarge)
-                    }
-                }
-            }
-        }
-    }
-}
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun CheckoutScreen(
-    cartBooks: List<BookEntity>,
-    totalBdt: Int,
+    book: BookEntity,
     isBusy: Boolean,
     errorMessage: String?,
     completedOrder: OrderEntity?,
@@ -258,6 +87,7 @@ fun CheckoutScreen(
     onGoToLibrary: () -> Unit
 ) {
     val poly = MaterialTheme.polyColors
+    val totalBdt = book.priceBdt
     var selectedGateway by remember { mutableStateOf(PaymentGateway.BKASH) }
     var selectedMode by remember { mutableStateOf(PaymentMode.GATEWAY_CHECKOUT) }
     var senderPhone by remember { mutableStateOf("017") }
@@ -276,7 +106,7 @@ fun CheckoutScreen(
                     IconButton(onClick = onBack) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = "Back to Cart"
+                            contentDescription = "Navigate back"
                         )
                     }
                 },
@@ -316,7 +146,7 @@ fun CheckoutScreen(
                     CheckoutStepChip("3. Verify", active = true, modifier = Modifier.weight(1f))
                 }
 
-                // Order Summary
+                // Direct Book Order Summary
                 Surface(
                     shape = RoundedCornerShape(18.dp),
                     color = MaterialTheme.colorScheme.surfaceContainerLow,
@@ -328,32 +158,46 @@ fun CheckoutScreen(
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onSurface
                         )
-                        Spacer(modifier = Modifier.height(8.dp))
-                        cartBooks.forEach { book ->
-                            Row(
+                        Spacer(modifier = Modifier.height(10.dp))
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            BookCoverArtwork(
+                                book = book,
+                                showCodeOverlay = false,
                                 modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(vertical = 3.dp),
-                                horizontalArrangement = Arrangement.SpaceBetween
-                            ) {
+                                    .width(52.dp)
+                                    .height(70.dp)
+                            )
+                            Spacer(modifier = Modifier.width(12.dp))
+                            Column(modifier = Modifier.weight(1f)) {
                                 Text(
-                                    text = "${book.subjectCode} • ${book.title}",
+                                    text = "${book.subjectCode} • ${book.semester}",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        fontFamily = MonoFontFamily,
+                                        fontWeight = FontWeight.Bold
+                                    ),
+                                    color = MaterialTheme.colorScheme.primary
+                                )
+                                Text(
+                                    text = book.title,
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                                Text(
+                                    text = book.author,
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis,
-                                    modifier = Modifier.weight(1f)
-                                )
-                                Spacer(modifier = Modifier.width(8.dp))
-                                Text(
-                                    text = "৳${book.priceBdt}",
-                                    style = MaterialTheme.typography.labelLarge,
-                                    color = MaterialTheme.colorScheme.onSurface
+                                    overflow = TextOverflow.Ellipsis
                                 )
                             }
                         }
                         HorizontalDivider(
-                            modifier = Modifier.padding(vertical = 8.dp),
+                            modifier = Modifier.padding(vertical = 10.dp),
                             color = MaterialTheme.colorScheme.outlineVariant
                         )
                         Row(
@@ -578,7 +422,7 @@ fun CheckoutScreen(
                             }
                         } else {
                             Text(
-                                text = "Authorize official ${selectedGateway.displayName} tokenized checkout. Books unlock automatically upon verification.",
+                                text = "Authorize official ${selectedGateway.displayName} tokenized checkout. Your book unlocks automatically upon verification.",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -617,7 +461,7 @@ fun CheckoutScreen(
                                 onValueChange = { trxId = it.uppercase() },
                                 label = { Text("${selectedGateway.displayName} Transaction ID (TrxID)") },
                                 placeholder = { Text("e.g., BKS9X84K2M") },
-                                leadingIcon = { Icon(Icons.Filled.ReceiptLong, contentDescription = null) },
+                                leadingIcon = { Icon(Icons.AutoMirrored.Filled.ReceiptLong, contentDescription = null) },
                                 shape = RoundedCornerShape(14.dp),
                                 singleLine = true,
                                 modifier = Modifier
@@ -744,16 +588,16 @@ private fun OrderConfirmationView(
             }
         }
         Text(
-            text = if (isVerified) "Payment Verified & Books Unlocked!" else "Send Money Submitted",
+            text = if (isVerified) "Payment Verified & Book Unlocked!" else "Send Money Submitted",
             style = MaterialTheme.typography.headlineSmall,
             color = MaterialTheme.colorScheme.onBackground,
             textAlign = TextAlign.Center
         )
         Text(
             text = if (isVerified) {
-                "Your purchased Polytechnic textbooks are now available in full Markdown format inside your Student Library."
+                "Your purchased Polytechnic textbook is now available in full Markdown format inside your Student Library."
             } else {
-                "Your Send Money TrxID has been logged for Admin verification. Once approved in the Admin Dashboard, your books unlock automatically."
+                "Your Send Money TrxID has been logged for Admin verification. Once approved in the Admin Dashboard, your book unlocks automatically."
             },
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -788,7 +632,7 @@ private fun OrderConfirmationView(
                 ReceiptLine("Sender Wallet", order.senderPhone)
                 ReceiptLine("Amount Paid", "৳${order.totalAmountBdt} BDT")
                 ReceiptLine("Date", formatTimestamp(order.createdAt))
-                ReceiptLine("Books", order.bookTitlesSummary)
+                ReceiptLine("Book", order.bookTitlesSummary)
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.End

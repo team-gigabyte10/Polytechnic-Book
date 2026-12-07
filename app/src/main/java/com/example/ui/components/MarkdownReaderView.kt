@@ -31,7 +31,7 @@ import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.Functions
 import androidx.compose.material.icons.filled.Lightbulb
 import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.ShoppingCart
+import androidx.compose.material.icons.filled.Payment
 import androidx.compose.material.icons.filled.ZoomIn
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -693,7 +693,6 @@ private fun ZoomableLightboxDialog(
 @Composable
 fun LockedContentPaywallCard(
     priceBdt: Int,
-    isInCart: Boolean,
     onUnlockAction: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -752,13 +751,13 @@ fun LockedContentPaywallCard(
                         .testTag("reader_unlock_button")
                 ) {
                     Icon(
-                        imageVector = Icons.Filled.ShoppingCart,
+                        imageVector = Icons.Filled.Payment,
                         contentDescription = null,
                         modifier = Modifier.size(18.dp)
                     )
                     Spacer(modifier = Modifier.width(8.dp))
                     Text(
-                        text = if (isInCart) "Go to Cart & Checkout (৳$priceBdt)" else "Add to Cart & Unlock — ৳$priceBdt",
+                        text = "Buy & Unlock Now — ৳$priceBdt",
                         style = MaterialTheme.typography.labelLarge
                     )
                 }

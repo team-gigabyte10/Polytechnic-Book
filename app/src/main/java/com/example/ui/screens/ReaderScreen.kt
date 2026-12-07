@@ -96,7 +96,6 @@ fun ReaderScreen(
     book: BookEntity,
     isPurchased: Boolean,
     isAdmin: Boolean,
-    isInCart: Boolean,
     initialScrollIndex: Int,
     bookmarks: List<BookmarkEntity>,
     readerSettings: ReaderSettings,
@@ -300,7 +299,6 @@ fun ReaderScreen(
                     Column(modifier = Modifier.widthIn(max = 680.dp).fillMaxWidth()) {
                         LockedContentPaywallCard(
                             priceBdt = book.priceBdt,
-                            isInCart = isInCart,
                             onUnlockAction = onUnlockBook
                         )
                     }
