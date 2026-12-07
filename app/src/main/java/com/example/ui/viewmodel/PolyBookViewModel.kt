@@ -42,7 +42,6 @@ data class PolyBookUiState(
     val books: List<BookEntity> = emptyList(),
     val taxonomy: List<AcademicTaxonomyEntity> = emptyList(),
     val filter: StoreFilterState = StoreFilterState(),
-    val cartBookIds: Set<String> = emptySet(),
     val purchasedBookIds: Set<String> = emptySet(),
     val userOrders: List<OrderEntity> = emptyList(),
     val readingProgressMap: Map<String, ReadingProgressEntity> = emptyMap(),
@@ -58,12 +57,6 @@ data class PolyBookUiState(
     val lastCompletedOrder: OrderEntity? = null
 ) {
     val isAdmin: Boolean get() = currentUser?.role == UserRole.ADMIN.name
-
-    val cartBooks: List<BookEntity>
-        get() = books.filter { it.id in cartBookIds && it.id !in purchasedBookIds }
-
-    val cartTotalBdt: Int
-        get() = cartBooks.sumOf { it.priceBdt }
 
     val purchasedBooks: List<BookEntity>
         get() = books.filter { it.id in purchasedBookIds }
@@ -104,14 +97,12 @@ class PolyBookViewModel(
         repository.currentUserFlow,
         repository.allBooksFlow,
         repository.allTaxonomyFlow,
-        repository.cartItemsFlow,
         repository.purchasedBooksFlow
-    ) { user, books, taxonomy, cartItems, purchased ->
+    ) { user, books, taxonomy, purchased ->
         CoreDataBundle(
             user = user,
             books = books,
             taxonomy = taxonomy,
-            cartBookIds = cartItems.map { it.bookId }.toSet(),
             purchasedBookIds = purchased.map { it.bookId }.toSet()
         )
     }
@@ -190,7 +181,6 @@ class PolyBookViewModel(
             books = core.books,
             taxonomy = core.taxonomy,
             filter = ctrl.filter,
-            cartBookIds = core.cartBookIds,
             purchasedBookIds = core.purchasedBookIds,
             userOrders = reader.userOrders,
             readingProgressMap = reader.progressMap,
@@ -372,38 +362,27 @@ class PolyBookViewModel(
         localState.update { it.copy(filter = StoreFilterState()) }
     }
 
-    // Cart & Payment
-    fun addToCart(bookId: String) {
-        val uid = uiState.value.currentUser?.id ?: return
-        if (bookId in uiState.value.purchasedBookIds) {
+    // Direct Payment Checkout
+    fun submitDirectCheckout(bookId: String, request: CheckoutRequest) {
+        val state = uiState.value
+        val user = state.currentUser ?: return
+        if (bookId in state.purchasedBookIds) {
             localState.update { it.copy(bannerMessage = "You already own this book in your Library.") }
             return
         }
-        viewModelScope.launch {
-            repository.addToCart(uid, bookId)
-            localState.update { it.copy(bannerMessage = "Added to cart.") }
+        val book = state.books.firstOrNull { it.id == bookId }
+        if (book == null) {
+            localState.update { it.copy(errorMessage = "Selected book is no longer available.") }
+            return
         }
-    }
-
-    fun removeFromCart(bookId: String) {
-        val uid = uiState.value.currentUser?.id ?: return
-        viewModelScope.launch {
-            repository.removeFromCart(uid, bookId)
-        }
-    }
-
-    fun submitCheckout(request: CheckoutRequest) {
-        val state = uiState.value
-        val user = state.currentUser ?: return
-        val cartBooks = state.cartBooks
         viewModelScope.launch {
             localState.update { it.copy(isBusy = true, errorMessage = null) }
-            val result = repository.checkoutCart(user, cartBooks, request)
+            val result = repository.purchaseBook(user, book, request)
             localState.update { ctrl ->
                 result.fold(
                     onSuccess = { order ->
                         val msg = if (order.status == OrderStatus.VERIFIED.name) {
-                            "Payment verified! Your books are unlocked in Library."
+                            "Payment verified! Your book is unlocked in Library."
                         } else {
                             "Send Money submitted (TrxID: ${order.transactionId}). Pending Admin verification."
                         }
@@ -566,7 +545,6 @@ class PolyBookViewModel(
         val user: UserEntity?,
         val books: List<BookEntity>,
         val taxonomy: List<AcademicTaxonomyEntity>,
-        val cartBookIds: Set<String>,
         val purchasedBookIds: Set<String>
     )
 

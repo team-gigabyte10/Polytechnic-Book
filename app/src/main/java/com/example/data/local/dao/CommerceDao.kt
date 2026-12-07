@@ -4,25 +4,12 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
-import com.example.data.local.entity.CartItemEntity
 import com.example.data.local.entity.OrderEntity
 import com.example.data.local.entity.PurchasedBookEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface CommerceDao {
-    @Query("SELECT * FROM cart_items WHERE userId = :userId ORDER BY addedAt DESC")
-    fun observeCartItems(userId: String): Flow<List<CartItemEntity>>
-
-    @Insert(onConflict = OnConflictStrategy.IGNORE)
-    suspend fun addToCart(item: CartItemEntity)
-
-    @Query("DELETE FROM cart_items WHERE userId = :userId AND bookId = :bookId")
-    suspend fun removeFromCart(userId: String, bookId: String)
-
-    @Query("DELETE FROM cart_items WHERE userId = :userId")
-    suspend fun clearCart(userId: String)
-
     @Query("SELECT * FROM purchased_books WHERE userId = :userId ORDER BY unlockedAt DESC")
     fun observePurchasedBooks(userId: String): Flow<List<PurchasedBookEntity>>
 

@@ -7,7 +7,6 @@ import com.example.data.local.UserPreferencesStore
 import com.example.data.local.entity.AcademicTaxonomyEntity
 import com.example.data.local.entity.BookEntity
 import com.example.data.local.entity.BookmarkEntity
-import com.example.data.local.entity.CartItemEntity
 import com.example.data.local.entity.OrderEntity
 import com.example.data.local.entity.PurchasedBookEntity
 import com.example.data.local.entity.ReadingProgressEntity
@@ -50,11 +49,6 @@ class PolyBookRepository(
     val allOrdersFlow: Flow<List<OrderEntity>> = commerceDao.observeAllOrders()
     val allStudentsFlow: Flow<List<UserEntity>> = userDao.observeAllStudents()
     val allPurchasedBooksFlow: Flow<List<PurchasedBookEntity>> = commerceDao.observeAllPurchasedBooks()
-
-    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
-    val cartItemsFlow: Flow<List<CartItemEntity>> = activeUserIdFlow.flatMapLatest { uid ->
-        if (uid.isNullOrBlank()) flowOf(emptyList()) else commerceDao.observeCartItems(uid)
-    }
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     val purchasedBooksFlow: Flow<List<PurchasedBookEntity>> = activeUserIdFlow.flatMapLatest { uid ->
@@ -183,61 +177,48 @@ class PolyBookRepository(
         prefs.setActiveUserId(null)
     }
 
-    suspend fun addToCart(userId: String, bookId: String) {
-        commerceDao.addToCart(CartItemEntity(userId = userId, bookId = bookId))
-    }
-
-    suspend fun removeFromCart(userId: String, bookId: String) {
-        commerceDao.removeFromCart(userId, bookId)
-    }
-
-    suspend fun checkoutCart(
+    suspend fun purchaseBook(
         user: UserEntity,
-        cartBooks: List<BookEntity>,
+        book: BookEntity,
         request: CheckoutRequest
     ): Result<OrderEntity> {
-        if (cartBooks.isEmpty()) {
-            return Result.failure(IllegalArgumentException("Your cart is empty."))
-        }
-
         val outcome = paymentService.processPayment(request).getOrElse { error ->
             return Result.failure(error)
         }
 
         val now = System.currentTimeMillis()
         val orderId = "ORD-${(100000..999999).random()}"
-        val totalBdt = cartBooks.sumOf { it.priceBdt }
         val order = OrderEntity(
             id = orderId,
             userId = user.id,
             studentName = user.fullName,
             studentEmail = user.email,
-            totalAmountBdt = totalBdt,
+            totalAmountBdt = book.priceBdt,
             gateway = request.gateway.name,
             paymentMode = request.paymentMode.name,
             senderPhone = request.senderPhone.replace("-", "").replace(" ", "").trim(),
             transactionId = outcome.normalizedTrxId,
             status = outcome.status.name,
-            bookIdsCsv = cartBooks.joinToString(",") { it.id },
-            bookTitlesSummary = cartBooks.joinToString(", ") { it.title },
+            bookIdsCsv = book.id,
+            bookTitlesSummary = book.title,
             createdAt = now,
             verifiedAt = if (outcome.status == OrderStatus.VERIFIED) now else null
         )
         commerceDao.insertOrder(order)
 
         if (outcome.status == OrderStatus.VERIFIED) {
-            val entitlements = cartBooks.map { book ->
-                PurchasedBookEntity(
-                    userId = user.id,
-                    bookId = book.id,
-                    orderId = orderId,
-                    unlockedAt = now
+            commerceDao.insertPurchasedBooks(
+                listOf(
+                    PurchasedBookEntity(
+                        userId = user.id,
+                        bookId = book.id,
+                        orderId = orderId,
+                        unlockedAt = now
+                    )
                 )
-            }
-            commerceDao.insertPurchasedBooks(entitlements)
+            )
         }
 
-        commerceDao.clearCart(user.id)
         return Result.success(order)
     }
 

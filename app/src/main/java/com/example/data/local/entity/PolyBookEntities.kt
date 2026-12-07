@@ -54,16 +54,6 @@ data class BookEntity(
     val publishedAt: Long = System.currentTimeMillis()
 )
 
-@Entity(
-    tableName = "cart_items",
-    primaryKeys = ["userId", "bookId"]
-)
-data class CartItemEntity(
-    val userId: String,
-    val bookId: String,
-    val addedAt: Long = System.currentTimeMillis()
-)
-
 @Entity(tableName = "orders")
 data class OrderEntity(
     @PrimaryKey val id: String,
