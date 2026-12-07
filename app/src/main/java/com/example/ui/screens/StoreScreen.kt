@@ -33,6 +33,7 @@ import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.FilterList
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.Tune
@@ -77,6 +78,7 @@ fun StoreScreen(
     uiState: PolyBookUiState,
     isDarkTheme: Boolean = false,
     onToggleTheme: () -> Unit = {},
+    onOpenDrawer: () -> Unit = {},
     onSearchChange: (String) -> Unit,
     onSelectDepartment: (String?) -> Unit,
     onSelectTechnology: (String?) -> Unit,
@@ -147,12 +149,23 @@ fun StoreScreen(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier.weight(1f)
                 ) {
+                    IconButton(
+                        onClick = onOpenDrawer,
+                        modifier = Modifier.testTag("open_drawer_button")
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Menu,
+                            contentDescription = "Open navigation menu",
+                            tint = MaterialTheme.colorScheme.onBackground
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(4.dp))
                     Image(
                         painter = painterResource(id = R.drawable.ic_polybook_mark_1796293466585),
                         contentDescription = "PolyBook",
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
-                            .size(40.dp)
+                            .size(38.dp)
                             .clip(RoundedCornerShape(12.dp))
                     )
                     Spacer(modifier = Modifier.width(10.dp))
@@ -474,7 +487,6 @@ fun StoreScreen(
                 BookCatalogCard(
                     book = book,
                     isPurchased = book.id in uiState.purchasedBookIds,
-                    isInCart = book.id in uiState.cartBookIds,
                     onClick = { onBookClick(book.id) }
                 )
             }

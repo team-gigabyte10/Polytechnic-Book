@@ -24,6 +24,7 @@ import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.ReceiptLong
 import androidx.compose.material3.Button
 import androidx.compose.material3.HorizontalDivider
@@ -71,6 +72,7 @@ fun StudentDashboardScreen(
     uiState: PolyBookUiState,
     isDarkTheme: Boolean = false,
     onToggleTheme: () -> Unit = {},
+    onOpenDrawer: () -> Unit = {},
     onOpenReader: (bookId: String, scrollIndex: Int) -> Unit,
     onDeleteBookmark: (Long) -> Unit,
     onExploreStore: () -> Unit
@@ -108,6 +110,17 @@ fun StudentDashboardScreen(
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
+                    IconButton(
+                        onClick = onOpenDrawer,
+                        modifier = Modifier.testTag("open_drawer_button")
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Menu,
+                            contentDescription = "Open navigation menu",
+                            tint = Color.White
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(4.dp))
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
                             text = "Student Library",
