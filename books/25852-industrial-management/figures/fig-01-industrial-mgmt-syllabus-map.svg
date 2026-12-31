@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="60" rx="16" fill="#0F766E"/>
+  <rect x="0" y="44" width="800" height="16" fill="#0F766E"/>
+  <text x="400" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Industrial Management (25852) — Syllabus Map</text>
+
+  <rect x="30" y="80" width="740" height="52" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="400" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#115E59" text-anchor="middle">BTEB Probidhan-2022 | All 10 Technologies | T-P-C: 2-0-2 | Total Marks: 100</text>
+  <text x="400" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Theory Continuous: 40 | Theory Final: 60 | No Practical Exam</text>
+
+  <!-- 3 Core Pillars -->
+  <rect x="35" y="152" width="230" height="135" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="150" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Org &amp; Production (Ch 1-3)</text>
+  <text x="150" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Line, Staff, Matrix Orgs</text>
+  <text x="150" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• 6Ms &amp; POSDC Functions</text>
+  <text x="150" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Productivity &amp; 5Ps</text>
+  <text x="150" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• SMART Goals &amp; Decisions</text>
+
+  <rect x="285" y="152" width="230" height="135" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="400" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">SCM &amp; People (Ch 4-5)</text>
+  <text x="400" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Supply Chain &amp; JIT</text>
+  <text x="400" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• EOQ &amp; ABC Inventory</text>
+  <text x="400" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• HRM &amp; Leadership Styles</text>
+  <text x="400" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Maslow &amp; Herzberg</text>
+
+  <rect x="535" y="152" width="230" height="135" rx="10" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="650" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle">Safety &amp; Control (Ch 6-7)</text>
+  <text x="650" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Delegation of Authority</text>
+  <text x="650" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Shift Supervision</text>
+  <text x="650" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• PPE, 5S &amp; Fishbone</text>
+  <text x="650" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• EOQ Math &amp; Case Studies</text>
+
+  <!-- Bottom Box -->
+  <rect x="35" y="305" width="730" height="115" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <text x="400" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">The 6Ms of Industrial Management</text>
+  <text x="400" y="365" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F766E" text-anchor="middle">Man  |  Machine  |  Material  |  Money  |  Method  |  Market</text>
+  <text x="400" y="395" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Mid-Level Supervisory &amp; Management Skills for Diploma Engineers</text>
+</svg>
