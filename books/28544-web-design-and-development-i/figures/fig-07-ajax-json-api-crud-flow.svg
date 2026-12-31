@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350">
+  <rect x="8" y="8" width="784" height="334" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F172A"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F172A"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">AJAX + JSON + REST API CRUD Architecture</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">No Full Page Reload: Browser fetch() ↔ JSON Payload ↔ PHP/DB (POST, GET, PUT, DELETE)</text>
+
+  <!-- Browser -->
+  <rect x="34" y="92" width="210" height="176" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="139" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Frontend (JS / AJAX)</text>
+  <text x="139" y="150" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">fetch("api/books.php")</text>
+  <text x="139" y="182" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Updates only a section</text>
+  <text x="139" y="202" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">of the DOM dynamically</text>
+  <text x="139" y="232" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E40AF" text-anchor="middle">(Zero Page Reload)</text>
+
+  <!-- Arrows -->
+  <line x1="244" y1="145" x2="310" y2="145" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="310,140 318,145 310,150" fill="#2563EB"/>
+  <text x="281" y="136" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Request</text>
+
+  <line x1="318" y1="210" x2="252" y2="210" stroke="#16A34A" stroke-width="2.5"/>
+  <polygon points="252,205 244,210 252,215" fill="#16A34A"/>
+  <text x="281" y="200" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#166534" text-anchor="middle">JSON</text>
+
+  <!-- REST API -->
+  <rect x="320" y="92" width="180" height="176" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="410" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">REST API</text>
+  <text x="410" y="150" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">POST   → Create</text>
+  <text x="410" y="176" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#065F46" text-anchor="middle">GET    → Read</text>
+  <text x="410" y="202" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#D97706" text-anchor="middle">PUT    → Update</text>
+  <text x="410" y="228" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#DC2626" text-anchor="middle">DELETE → Delete</text>
+
+  <line x1="500" y1="180" x2="554" y2="180" stroke="#475569" stroke-width="2.5"/>
+  <polygon points="554,175 562,180 554,185" fill="#475569"/>
+
+  <!-- Database -->
+  <rect x="564" y="92" width="202" height="176" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="665" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">MySQL / SQLite DB</text>
+  <text x="665" y="154" font-family="Courier New, monospace" font-size="11.5" fill="#0F172A" text-anchor="middle">INSERT INTO ...</text>
+  <text x="665" y="178" font-family="Courier New, monospace" font-size="11.5" fill="#0F172A" text-anchor="middle">SELECT * FROM ...</text>
+  <text x="665" y="202" font-family="Courier New, monospace" font-size="11.5" fill="#0F172A" text-anchor="middle">UPDATE ... SET ...</text>
+  <text x="665" y="226" font-family="Courier New, monospace" font-size="11.5" fill="#0F172A" text-anchor="middle">DELETE FROM ...</text>
+
+  <rect x="34" y="286" width="732" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="309" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">JSON Payload Example: {"id": 28544, "title": "Web Design-I", "status": "ok"}</text>
+</svg>
