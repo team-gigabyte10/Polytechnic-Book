@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F172A"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F172A"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Java Class, Object Creation &amp; Stack/Heap Memory</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">Reference Variables in Stack → Actual Objects Allocated in Heap via 'new'</text>
+
+  <!-- Class Blueprint -->
+  <rect x="34" y="84" width="210" height="256" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="139" y="110" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Class: Box (Blueprint)</text>
+  <rect x="50" y="126" width="178" height="72" rx="6" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="62" y="148" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">double width;</text>
+  <text x="62" y="168" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">double height;</text>
+  <text x="62" y="188" font-family="Arial, sans-serif" font-size="10.5" fill="#475569">(Instance Fields)</text>
+
+  <rect x="50" y="210" width="178" height="110" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="62" y="232" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#1E40AF">Box() { ... }</text>
+  <text x="62" y="254" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#1E40AF">Box(w, h) { ... }</text>
+  <text x="62" y="276" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">double area()</text>
+  <text x="62" y="302" font-family="Arial, sans-serif" font-size="10.5" fill="#475569">(Constructors &amp; Methods)</text>
+
+  <!-- Stack Memory -->
+  <rect x="276" y="84" width="200" height="256" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="376" y="110" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">Stack Memory</text>
+  <rect x="300" y="140" width="152" height="58" rx="8" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="376" y="165" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">b1 (ref)</text>
+  <text x="376" y="185" font-family="Courier New, monospace" font-size="11" fill="#475569" text-anchor="middle">@0x1A4F</text>
+
+  <rect x="300" y="234" width="152" height="58" rx="8" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="376" y="259" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">b2 (ref)</text>
+  <text x="376" y="279" font-family="Courier New, monospace" font-size="11" fill="#475569" text-anchor="middle">@0x2B8C</text>
+
+  <!-- Arrows Stack -> Heap -->
+  <line x1="452" y1="169" x2="528" y2="169" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="528,164 538,169 528,174" fill="#DC2626"/>
+  <line x1="452" y1="263" x2="528" y2="263" stroke="#16A34A" stroke-width="2.5"/>
+  <polygon points="528,258 538,263 528,268" fill="#16A34A"/>
+
+  <!-- Heap Memory -->
+  <rect x="510" y="84" width="256" height="256" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="638" y="110" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Heap Memory (Objects)</text>
+
+  <rect x="540" y="132" width="204" height="76" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+  <text x="642" y="154" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">Object 1: new Box()</text>
+  <text x="642" y="176" font-family="Courier New, monospace" font-size="11.5" fill="#0F172A" text-anchor="middle">width = 1.0, height = 1.0</text>
+
+  <rect x="540" y="226" width="204" height="76" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+  <text x="642" y="248" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">Object 2: new Box(5, 3)</text>
+  <text x="642" y="270" font-family="Courier New, monospace" font-size="11.5" fill="#0F172A" text-anchor="middle">width = 5.0, height = 3.0</text>
+
+  <text x="638" y="328" font-family="Arial, sans-serif" font-size="10.5" fill="#047857" text-anchor="middle">Unreferenced objects freed by Garbage Collector</text>
+</svg>

@@ -1,0 +1,84 @@
+{
+  "id": "28541",
+  "code": "28541",
+  "title": "জাভা প্রোগ্রামিং (Java Programming)",
+  "englishTitle": "Java Programming",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "4th Semester (CST)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "java-programming-28541-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: জাভা পরিচিতি, JDK, JRE ও JVM (Java Overview & Architecture)",
+      "file": "chapters/01-java-overview-jdk-jvm.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: ডেটা টাইপ, ভেরিয়েবল ও অপারেটর (Data Types & Operators)",
+      "file": "chapters/02-data-types-variables-operators.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: কন্ট্রোল স্টেটমেন্ট ও অ্যারে (Control Statements & Arrays)",
+      "file": "chapters/03-control-statements-and-arrays.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: ক্লাস, অবজেক্ট, মেথড ও কনস্ট্রাক্টর (Classes & Constructors)",
+      "file": "chapters/04-classes-objects-and-constructors.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: ইনহেরিট্যান্স ও পলিমরফিজম (Inheritance & Polymorphism)",
+      "file": "chapters/05-inheritance-and-polymorphism.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: প্যাকেজ, অ্যাক্সেস মডিফায়ার ও ইন্টারফেস (Packages & Interfaces)",
+      "file": "chapters/06-packages-and-interfaces.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক ও বোর্ড মডেল প্রশ্নোত্তর (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

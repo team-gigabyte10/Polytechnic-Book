@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <rect x="8" y="8" width="784" height="364" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#1E293B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#1E293B"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Java 8 Primitive Data Types &amp; Memory Sizes</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">Strongly Typed Language: Fixed Bit-Width Across All Platforms</text>
+
+  <!-- Header -->
+  <rect x="30" y="80" width="740" height="36" rx="8" fill="#0F172A"/>
+  <text x="115" y="103" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Type</text>
+  <text x="235" y="103" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Size</text>
+  <text x="375" y="103" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Default</text>
+  <text x="580" y="103" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Example / Purpose</text>
+
+  <!-- Rows -->
+  <rect x="30" y="120" width="740" height="30" fill="#EFF6FF" stroke="#E2E8F0"/>
+  <text x="115" y="140" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">byte</text>
+  <text x="235" y="140" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">8-bit (1 byte)</text>
+  <text x="375" y="140" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">0</text>
+  <text x="580" y="140" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">-128 to 127 (Binary streams)</text>
+
+  <rect x="30" y="150" width="740" height="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="115" y="170" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">short</text>
+  <text x="235" y="170" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">16-bit (2 bytes)</text>
+  <text x="375" y="170" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">0</text>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">-32,768 to 32,767</text>
+
+  <rect x="30" y="180" width="740" height="30" fill="#EFF6FF" stroke="#E2E8F0"/>
+  <text x="115" y="200" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">int</text>
+  <text x="235" y="200" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">32-bit (4 bytes)</text>
+  <text x="375" y="200" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">0</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Default integer (int roll = 101;)</text>
+
+  <rect x="30" y="210" width="740" height="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="115" y="230" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">long</text>
+  <text x="235" y="230" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">64-bit (8 bytes)</text>
+  <text x="375" y="230" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">0L</text>
+  <text x="580" y="230" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Large integers (long id = 999999L;)</text>
+
+  <rect x="30" y="240" width="740" height="30" fill="#ECFDF5" stroke="#E2E8F0"/>
+  <text x="115" y="260" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">float</text>
+  <text x="235" y="260" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">32-bit (4 bytes)</text>
+  <text x="375" y="260" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">0.0f</text>
+  <text x="580" y="260" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Single-precision decimal (3.14f)</text>
+
+  <rect x="30" y="270" width="740" height="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="115" y="290" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">double</text>
+  <text x="235" y="290" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">64-bit (8 bytes)</text>
+  <text x="375" y="290" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">0.0d</text>
+  <text x="580" y="290" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Default decimal (double gpa = 3.88;)</text>
+
+  <rect x="30" y="300" width="740" height="30" fill="#FEF3C7" stroke="#E2E8F0"/>
+  <text x="115" y="320" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#92400E" text-anchor="middle">char</text>
+  <text x="235" y="320" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">16-bit (2 bytes)</text>
+  <text x="375" y="320" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">'\u0000'</text>
+  <text x="580" y="320" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Unicode character (char g = 'A';)</text>
+
+  <rect x="30" y="330" width="740" height="30" fill="#F3E8FF" stroke="#E2E8F0"/>
+  <text x="115" y="350" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#5B21B6" text-anchor="middle">boolean</text>
+  <text x="235" y="350" font-family="Arial, sans-serif" font-size="12" fill="#0F172A" text-anchor="middle">1-bit logical</text>
+  <text x="375" y="350" font-family="Courier New, monospace" font-size="12" fill="#475569" text-anchor="middle">false</text>
+  <text x="580" y="350" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">true or false flags</text>
+</svg>
