@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370">
+  <rect width="820" height="370" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#1E40AF"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">ভেক্টর যোগের সামান্তরিক সূত্র (Parallelogram Law of Vectors)</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">অধ্যায় ২ — লব্ধি ভেক্টরের মান (R) ও দিক (θ)</text>
+
+  <!-- Left: Parallelogram Geometry -->
+  <rect x="28" y="80" width="410" height="268" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <!-- O=(80,290), A=(290,290), C=(380,150), B=(170,150) -->
+  <line x1="80" y1="290" x2="290" y2="290" stroke="#2563EB" stroke-width="3"/>
+  <polygon points="290,284 302,290 290,296" fill="#2563EB"/>
+  <line x1="80" y1="290" x2="170" y2="150" stroke="#059669" stroke-width="3"/>
+  <polygon points="164,148 176,141 174,154" fill="#059669"/>
+  <!-- Dashed parallel sides -->
+  <line x1="170" y1="150" x2="380" y2="150" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <line x1="290" y1="290" x2="380" y2="150" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <!-- Resultant Diagonal OC -->
+  <line x1="80" y1="290" x2="380" y2="150" stroke="#DC2626" stroke-width="3.2"/>
+  <polygon points="374,146 388,146 380,157" fill="#DC2626"/>
+
+  <!-- Perpendicular drop from C to extended OA -->
+  <line x1="290" y1="290" x2="380" y2="290" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="380" y1="150" x2="380" y2="290" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+  <text x="68" y="304" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">O</text>
+  <text x="290" y="308" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">A</text>
+  <text x="158" y="142" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">B</text>
+  <text x="388" y="144" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">C</text>
+  <text x="380" y="308" font-family="sans-serif" font-size="11" fill="#64748B">D</text>
+
+  <text x="185" y="314" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2563EB">P</text>
+  <text x="108" y="216" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#059669">Q</text>
+  <text x="225" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#DC2626">R = P + Q</text>
+  <text x="132" y="274" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#D97706">θ</text>
+  <text x="106" y="252" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#059669">α</text>
+
+  <!-- Right: Equations -->
+  <rect x="454" y="80" width="338" height="268" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="623" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">লব্ধির সূত্রাবলি</text>
+
+  <rect x="472" y="122" width="302" height="58" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="623" y="144" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DC2626">১. লব্ধির মান (Magnitude):</text>
+  <text x="623" y="166" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0F172A">R = √(P² + Q² + 2PQ cosα)</text>
+
+  <rect x="472" y="192" width="302" height="58" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="623" y="214" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563EB">২. লব্ধির দিক (Direction θ):</text>
+  <text x="623" y="236" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0F172A">tanθ = (Q sinα) / (P + Q cosα)</text>
+
+  <rect x="472" y="262" width="302" height="68" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text x="623" y="284" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">৩. বিশেষ ক্ষেত্রসমূহ:</text>
+  <text x="623" y="304" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#1E293B">• α = 0° ⇒ R_max = P + Q</text>
+  <text x="623" y="320" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#1E293B">• α = 180° ⇒ R_min = |P − Q|  |  90° ⇒ √(P²+Q²)</text>
+</svg>

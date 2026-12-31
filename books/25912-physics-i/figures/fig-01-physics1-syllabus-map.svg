@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420">
+  <rect width="820" height="420" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="50" rx="10" fill="#1E3A8A"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">পদার্থবিজ্ঞান-১ (২৫৯১২) — বিটিইবি প্রবিধান-২০২২ সিলেবাস ও নম্বর বণ্টন</text>
+  <text x="410" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#BFDBFE">T-P-C: 3-3-4 | তাত্ত্বিক (৬০+৯০=১৫০) + ব্যবহারিক (২৫+২৫=৫০) = মোট ২০০ নম্বর</text>
+
+  <!-- Left Column: Ch 1-7 -->
+  <rect x="30" y="84" width="370" height="284" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="30" y="84" width="370" height="34" rx="12" fill="#2563EB"/>
+  <text x="215" y="106" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">অধ্যায় ১–৭: পরিমাপ ও বলবিদ্যা (৪৭ নম্বর)</text>
+  <text x="46" y="142" font-family="sans-serif" font-size="12" fill="#1E293B">১. ভৌত জগৎ ও পরিমাপ</text><text x="382" y="142" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৫</text>
+  <text x="46" y="172" font-family="sans-serif" font-size="12" fill="#1E293B">২. ভেক্টর রাশি</text><text x="382" y="172" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৫</text>
+  <text x="46" y="202" font-family="sans-serif" font-size="12" fill="#1E293B">৩. গতি ও গতির সমীকরণ</text><text x="382" y="202" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৫</text>
+  <text x="46" y="232" font-family="sans-serif" font-size="12" fill="#1E293B">৪. বৃত্তীয় গতি ও প্রক্ষেপক</text><text x="382" y="232" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৮</text>
+  <text x="46" y="262" font-family="sans-serif" font-size="12" fill="#1E293B">৫. বল ও ঘর্ষণ</text><text x="382" y="262" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৮</text>
+  <text x="46" y="292" font-family="sans-serif" font-size="12" fill="#1E293B">৬. অভিকর্ষ ও মহাকর্ষ</text><text x="382" y="292" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৮</text>
+  <text x="46" y="322" font-family="sans-serif" font-size="12" fill="#1E293B">৭. সরল ছন্দিত স্পন্দন</text><text x="382" y="322" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৫</text>
+  <text x="215" y="354" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1E40AF">ভেক্টর, গতি, ঘর্ষণ ও মহাকর্ষে উচ্চ নম্বর</text>
+
+  <!-- Right Column: Ch 8-14 -->
+  <rect x="420" y="84" width="370" height="284" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <rect x="420" y="84" width="370" height="34" rx="12" fill="#059669"/>
+  <text x="605" y="106" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">অধ্যায় ৮–১৪: শক্তি, তরঙ্গ, শব্দ ও গ্যাস (৪৩ নম্বর)</text>
+  <text x="436" y="142" font-family="sans-serif" font-size="12" fill="#1E293B">৮. কাজ, ক্ষমতা ও শক্তি</text><text x="772" y="142" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">১০</text>
+  <text x="436" y="172" font-family="sans-serif" font-size="12" fill="#1E293B">৯. স্থিতিস্থাপকতা</text><text x="772" y="172" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">৫</text>
+  <text x="436" y="202" font-family="sans-serif" font-size="12" fill="#1E293B">১০. চাপ, পৃষ্ঠটান ও সান্দ্রতা</text><text x="772" y="202" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">৫</text>
+  <text x="436" y="232" font-family="sans-serif" font-size="12" fill="#1E293B">১১. তরঙ্গ</text><text x="772" y="232" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">৮</text>
+  <text x="436" y="262" font-family="sans-serif" font-size="12" fill="#1E293B">১২. শব্দ ও শব্দের বেগ</text><text x="772" y="262" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">৮</text>
+  <text x="436" y="292" font-family="sans-serif" font-size="12" fill="#1E293B">১৩. আদর্শ গ্যাস ও গতিতত্ত্ব</text><text x="772" y="292" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">৫</text>
+  <text x="436" y="322" font-family="sans-serif" font-size="12" fill="#1E293B">১৪. আর্দ্রতা</text><text x="772" y="322" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">৫</text>
+  <text x="605" y="354" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065F46">কাজ-শক্তি (১০) ও তরঙ্গ-শব্দ (১৬) অত্যন্ত গুরুত্বপূর্ণ</text>
+
+  <rect x="30" y="378" width="760" height="28" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="410" y="397" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">বোর্ড চূড়ান্ত পরীক্ষা: ১৪টি অধ্যায় থেকে মোট ৯০ নম্বর + ব্যবহারিক ৫০ নম্বর</text>
+</svg>

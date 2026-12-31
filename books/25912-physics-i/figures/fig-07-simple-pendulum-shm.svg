@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370">
+  <rect width="820" height="370" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#065F46"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">সরল দোলকের সরল ছন্দিত স্পন্দন (Simple Harmonic Motion)</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#A7F3D0">অধ্যায় ৭ — দোলনকাল T = 2π√(L/g) এবং বেগ-ত্বরণের অবস্থানগত পরিবর্তন</text>
+
+  <!-- Left: Pendulum Diagram -->
+  <rect x="30" y="80" width="380" height="268" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <!-- Pivot support -->
+  <line x1="120" y1="100" x2="320" y2="100" stroke="#0F172A" stroke-width="4"/>
+  <!-- Mean position -->
+  <line x1="220" y1="100" x2="220" y2="275" stroke="#059669" stroke-width="2" stroke-dasharray="5,4"/>
+  <circle cx="220" cy="275" r="16" fill="#10B981" stroke="#065F46" stroke-width="2"/>
+  <text x="220" y="310" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#065F46">সাম্যাবস্থান (x = 0)</text>
+  <text x="220" y="326" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#047857">v = সর্বোচ্চ (ωA), a = 0</text>
+
+  <!-- Left extreme -->
+  <line x1="220" y1="100" x2="115" y2="250" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="115" cy="250" r="15" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="98" y="284" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1E40AF">চরম বিন্দু (−A)</text>
+
+  <!-- Right extreme -->
+  <line x1="220" y1="100" x2="325" y2="250" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="325" cy="250" r="15" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="342" y="284" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1E40AF">চরম বিন্দু (+A)</text>
+
+  <text x="278" y="176" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">L</text>
+  <text x="234" y="148" font-family="sans-serif" font-size="11" font-weight="bold" fill="#D97706">θ &lt; 4°</text>
+
+  <!-- Right: SHM Formulas -->
+  <rect x="428" y="80" width="362" height="268" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="609" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065F46">SHM-এর মূল সমীকরণসমূহ</text>
+
+  <rect x="446" y="122" width="326" height="48" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="609" y="142" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">১. ব্যবকলনীয় সমীকরণ ও ত্বরণ:</text>
+  <text x="609" y="160" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A">d²x/dt² + ω²x = 0   |   a = −ω²x</text>
+
+  <rect x="446" y="180" width="326" height="48" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="609" y="200" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563EB">২. বেগ (Velocity):</text>
+  <text x="609" y="218" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A">v = ω√(A² − x²)   [v_max = ωA]</text>
+
+  <rect x="446" y="238" width="326" height="94" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="609" y="260" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">৩. সরল দোলকের দোলনকাল:</text>
+  <text x="609" y="284" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#DC2626">T = 2π √(L / g)</text>
+  <text x="609" y="308" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">সেকেন্ড দোলক: T = 2 s, f = 0.5 Hz, L ≈ 0.993 m</text>
+</svg>

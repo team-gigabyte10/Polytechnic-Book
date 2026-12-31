@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <rect width="820" height="380" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#1E40AF"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">আড় তরঙ্গ (Transverse) ও লম্বিক তরঙ্গ (Longitudinal)-এর তুলনামূলক চিত্র</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">অধ্যায় ১১ — তরঙ্গদৈর্ঘ্য (λ), বিস্তার (a) এবং ঘনীভবন-প্রসারণ</text>
+
+  <!-- Top: Transverse Wave -->
+  <rect x="30" y="78" width="760" height="134" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="50" y="102" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">১. আড় বা অনুপ্রস্থ তরঙ্গ (Transverse Wave) — কম্পন গতিপথের লম্ব দিকে</text>
+  <line x1="60" y1="154" x2="760" y2="154" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Sine wave -->
+  <path d="M 80 154 Q 140 94, 200 154 T 320 154 T 440 154 T 560 154 T 680 154" fill="none" stroke="#2563EB" stroke-width="3.2"/>
+  <!-- Wavelength lambda between two crests (140, 124) and (380, 124) -->
+  <line x1="140" y1="124" x2="140" y2="108" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="380" y1="124" x2="380" y2="108" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="140" y1="112" x2="380" y2="112" stroke="#DC2626" stroke-width="2"/>
+  <text x="260" y="106" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DC2626">তরঙ্গদৈর্ঘ্য (λ)</text>
+  <!-- Amplitude a -->
+  <line x1="620" y1="154" x2="620" y2="124" stroke="#059669" stroke-width="2"/>
+  <text x="652" y="142" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#047857">বিস্তার (a)</text>
+  <text x="140" y="198" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E40AF">তরঙ্গশীর্ষ (Crest)</text>
+  <text x="260" y="198" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E40AF">তরঙ্গপাদ (Trough)</text>
+  <text x="580" y="198" font-family="sans-serif" font-size="11" fill="#475569">উদাহরণ: আলোক তরঙ্গ, পানির ঢেউ, টানা তারের তরঙ্গ</text>
+
+  <!-- Bottom: Longitudinal Wave -->
+  <rect x="30" y="226" width="760" height="134" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="50" y="250" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">২. লম্বিক বা অনুদৈর্ঘ্য তরঙ্গ (Longitudinal Wave) — কম্পন গতিপথের সমান্তরালে</text>
+
+  <!-- Compression & Rarefaction vertical bars -->
+  <!-- Compression 1 -->
+  <line x1="100" y1="270" x2="100" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="110" y1="270" x2="110" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="120" y1="270" x2="120" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="130" y1="270" x2="130" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="140" y1="270" x2="140" y2="322" stroke="#047857" stroke-width="2"/>
+  <!-- Rarefaction 1 -->
+  <line x1="185" y1="270" x2="185" y2="322" stroke="#6EE7B7" stroke-width="2"/>
+  <line x1="230" y1="270" x2="230" y2="322" stroke="#6EE7B7" stroke-width="2"/>
+  <line x1="275" y1="270" x2="275" y2="322" stroke="#6EE7B7" stroke-width="2"/>
+  <!-- Compression 2 -->
+  <line x1="320" y1="270" x2="320" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="330" y1="270" x2="330" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="340" y1="270" x2="340" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="350" y1="270" x2="350" y2="322" stroke="#047857" stroke-width="2"/>
+  <line x1="360" y1="270" x2="360" y2="322" stroke="#047857" stroke-width="2"/>
+  <!-- Rarefaction 2 -->
+  <line x1="405" y1="270" x2="405" y2="322" stroke="#6EE7B7" stroke-width="2"/>
+  <line x1="450" y1="270" x2="450" y2="322" stroke="#6EE7B7" stroke-width="2"/>
+
+  <text x="120" y="344" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065F46">ঘনীভবন (C)</text>
+  <text x="230" y="344" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0D9488">প্রসারণ (R)</text>
+  <text x="340" y="344" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065F46">ঘনীভবন (C)</text>
+  <text x="615" y="302" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">তরঙ্গবেগ সূত্র: v = f λ</text>
+  <text x="615" y="324" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">উদাহরণ: বায়ুতে শব্দ তরঙ্গ (Sound Wave)</text>
+</svg>

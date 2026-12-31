@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370">
+  <rect width="820" height="370" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#7C2D12"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">ইস্পাত দণ্ডের পীড়ন–বিকৃতি লেখচিত্র (Stress–Strain Curve)</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#FED7AA">অধ্যায় ৯ — হুকের সূত্র (সমানুপাতিক সীমা), নতি বিন্দু ও অসহ বিন্দু</text>
+
+  <!-- Axes -->
+  <line x1="80" y1="310" x2="500" y2="310" stroke="#334155" stroke-width="2.2"/>
+  <line x1="80" y1="310" x2="80" y2="90" stroke="#334155" stroke-width="2.2"/>
+  <text x="480" y="330" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155">বিকৃতি (Strain, ΔL/L)</text>
+  <text x="64" y="100" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155" transform="rotate(-90 64 100)">পীড়ন (Stress)</text>
+
+  <!-- Curve O -> A (Proportional) -> B (Elastic) -> C (Yield) -> D (UTS) -> E (Fracture) -->
+  <line x1="80" y1="310" x2="175" y2="175" stroke="#2563EB" stroke-width="3.5"/>
+  <path d="M 175 175 Q 205 142, 235 152 Q 275 162, 340 118 Q 390 112, 445 148" fill="none" stroke="#DC2626" stroke-width="3.2"/>
+
+  <circle cx="175" cy="175" r="5" fill="#2563EB"/>
+  <text x="155" y="168" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1D4ED8">A (সমানুপাতিক সীমা)</text>
+
+  <circle cx="212" cy="147" r="5" fill="#059669"/>
+  <text x="210" y="132" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#047857">B (স্থিতিস্থাপক সীমা)</text>
+
+  <circle cx="258" cy="155" r="5" fill="#D97706"/>
+  <text x="268" y="176" font-family="sans-serif" font-size="11" font-weight="bold" fill="#B45309">C (নতি বিন্দু)</text>
+
+  <circle cx="348" cy="117" r="5.5" fill="#7C3AED"/>
+  <text x="348" y="102" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#5B21B6">D (সর্বোচ্চ সহ্যসীমা)</text>
+
+  <circle cx="445" cy="148" r="5.5" fill="#DC2626"/>
+  <text x="445" y="170" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#991B1B">E (ভঙ্গুর / ছেদ বিন্দু)</text>
+
+  <!-- Right Key Points Card -->
+  <rect x="520" y="88" width="272" height="252" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="656" y="114" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#9A3412">গুরুত্বপূর্ণ সূত্র ও তথ্য</text>
+
+  <text x="536" y="144" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">১. হুকের সূত্র (O থেকে A):</text>
+  <text x="546" y="164" font-family="sans-serif" font-size="11.5" fill="#1E293B">পীড়ন ∝ বিকৃতি (সরলরৈখিক)</text>
+
+  <text x="536" y="196" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">২. ইয়াং-এর গুণাঙ্ক (Y):</text>
+  <text x="546" y="216" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Y = (F·L) / (A·l) = OA রেখার ঢাল</text>
+
+  <text x="536" y="248" font-family="sans-serif" font-size="12" font-weight="bold" fill="#B45309">৩. সঞ্চিত বিভব শক্তি:</text>
+  <text x="546" y="268" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">u = ½ × পীড়ন × বিকৃতি</text>
+
+  <text x="536" y="300" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626">৪. পয়সনের অনুপাত:</text>
+  <text x="546" y="320" font-family="sans-serif" font-size="11.5" fill="#1E293B">σ = পার্শ্ব বিকৃতি / দৈর্ঘ্য বিকৃতি</text>
+</svg>
