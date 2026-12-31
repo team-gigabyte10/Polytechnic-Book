@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <rect x="8" y="8" width="784" height="404" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="60" rx="16" fill="#1E3A8A"/>
+  <rect x="8" y="52" width="784" height="16" fill="#1E3A8A"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BTEB Probidhan-2022: 28521 Python Programming Syllabus</text>
+  <text x="400" y="56" font-family="Arial, sans-serif" font-size="12.5" fill="#BFDBFE" text-anchor="middle">CST 2nd Semester Core | T-P-C: 2-3-3 | Total Marks: 150</text>
+
+  <!-- Theory & Practical -->
+  <rect x="36" y="88" width="440" height="78" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="256" y="112" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Theory Assessment: 100 Marks</text>
+  <text x="256" y="134" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Theory Continuous (TC): 40 | Theory Final (TF): 60</text>
+  <text x="256" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">Very Short (10) + Short (20) + Essay/Program (30)</text>
+
+  <rect x="496" y="88" width="268" height="78" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="630" y="112" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#92400E" text-anchor="middle">Practical: 50 Marks</text>
+  <text x="630" y="134" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">PC: 25 + PF: 25</text>
+  <text x="630" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">Lab Coding, Viva &amp; Notebook</text>
+
+  <!-- 3 Pillars -->
+  <rect x="36" y="188" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="36" y="188" width="228" height="36" rx="12" fill="#0EA5E9"/>
+  <rect x="36" y="212" width="228" height="12" fill="#0EA5E9"/>
+  <text x="150" y="211" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1. Logic &amp; Control Flow</text>
+  <text x="52" y="248" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Algorithms &amp; Flowcharts</text>
+  <text x="52" y="272" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Variables, Types &amp; Operators</text>
+  <text x="52" y="296" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Branching (if / elif / else)</text>
+  <text x="52" y="320" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• for &amp; while Loops</text>
+  <text x="52" y="344" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• break, continue, pass</text>
+
+  <rect x="286" y="188" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#10B981" stroke-width="2"/>
+  <rect x="286" y="188" width="228" height="36" rx="12" fill="#10B981"/>
+  <rect x="286" y="212" width="228" height="12" fill="#10B981"/>
+  <text x="400" y="211" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2. Data Structures</text>
+  <text x="302" y="248" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• List [ ] — Mutable Sequence</text>
+  <text x="302" y="272" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Tuple ( ) — Immutable</text>
+  <text x="302" y="296" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Set { } — Unique Elements</text>
+  <text x="302" y="320" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Dictionary {k: v} Mapping</text>
+  <text x="302" y="344" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Slicing &amp; Built-in Methods</text>
+
+  <rect x="536" y="188" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="536" y="188" width="228" height="36" rx="12" fill="#8B5CF6"/>
+  <rect x="536" y="212" width="228" height="12" fill="#8B5CF6"/>
+  <text x="650" y="211" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3. Functions &amp; Files</text>
+  <text x="552" y="248" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• def &amp; return Statements</text>
+  <text x="552" y="272" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Default Arguments</text>
+  <text x="552" y="296" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Local vs Global Scope</text>
+  <text x="552" y="320" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• input() &amp; f-string I/O</text>
+  <text x="552" y="344" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• File Modes ('r', 'w', 'a')</text>
+</svg>
