@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#4338CA"/>
+  <rect x="0" y="42" width="800" height="16" fill="#4338CA"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">STP Strategy &amp; 5-Stage Consumer Buying Process</text>
+
+  <!-- Left: STP -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#312E81" text-anchor="middle">STP Marketing Strategy</text>
+
+  <rect x="50" y="128" width="310" height="82" rx="8" fill="#FFFFFF" stroke="#818CF8"/>
+  <text x="205" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. Segmentation (বিভক্তিকরণ)</text>
+  <text x="205" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Geographic | Demographic | Psychographic</text>
+  <text x="205" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Behavioral (Dividing broad market)</text>
+
+  <rect x="50" y="222" width="310" height="82" rx="8" fill="#FFFFFF" stroke="#818CF8"/>
+  <text x="205" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">2. Targeting (লক্ষ্য নির্ধারণ)</text>
+  <text x="205" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Undifferentiated | Differentiated</text>
+  <text x="205" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Concentrated / Niche Marketing</text>
+
+  <rect x="50" y="316" width="310" height="82" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="205" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">3. Positioning (অবস্থান নির্ধারণ)</text>
+  <text x="205" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Creating a clear, distinct image</text>
+  <text x="205" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8" text-anchor="middle">in target customers' minds</text>
+
+  <!-- Right: Consumer Buying Process -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">5-Stage Consumer Buying Process</text>
+
+  <rect x="435" y="128" width="305" height="42" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="587" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">1. Problem / Need Recognition</text>
+
+  <rect x="435" y="182" width="305" height="42" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="587" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">2. Information Search (Reviews/Google)</text>
+
+  <rect x="435" y="236" width="305" height="42" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="587" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">3. Evaluation of Alternatives</text>
+
+  <rect x="435" y="290" width="305" height="42" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="587" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">4. Purchase Decision</text>
+
+  <rect x="435" y="344" width="305" height="52" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="587" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">5. Post-Purchase Behavior</text>
+  <text x="587" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">(Satisfaction vs Cognitive Dissonance)</text>
+</svg>

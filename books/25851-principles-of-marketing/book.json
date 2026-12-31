@@ -1,0 +1,93 @@
+{
+  "id": "25851",
+  "code": "25851",
+  "title": "প্রিন্সিপালস অব মার্কেটিং (Principles of Marketing)",
+  "englishTitle": "Principles of Marketing",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 0,
+    "credit": 2
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "departments": [
+    "CST",
+    "ET",
+    "ENT",
+    "CT",
+    "MT",
+    "PT",
+    "AT",
+    "RAC",
+    "AMT",
+    "TXT"
+  ],
+  "semester": "6th Semester (CST) / 5th-7th Semester (Other Techs)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "principles-of-marketing-25851-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: মার্কেটিং পরিচিতি, তত্ত্ব ও ৪-পি মিক্স (Intro & Marketing Mix)",
+      "file": "chapters/01-marketing-intro-and-strategies.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: মার্কেটিং পরিবেশ ও আন্তর্জাতিক মার্কেটিং (Environment & Global)",
+      "file": "chapters/02-marketing-environment-and-international.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: বাজার বিভক্তিকরণ (STP) ও ভোক্তার আচরণ (STP & Consumer Behavior)",
+      "file": "chapters/03-stp-and-consumer-behavior.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: পণ্য, সেবা মার্কেটিং, PLC ও ব্র্যান্ডিং (Product, PLC & Branding)",
+      "file": "chapters/04-product-service-and-branding.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: মূল্য নির্ধারণ ও বণ্টন কৌশল (Pricing & Distribution)",
+      "file": "chapters/05-pricing-and-distribution-channels.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: প্রমোশন মিক্স, অনলাইন ও নৈতিক মার্কেটিং (Promotion & Digital)",
+      "file": "chapters/06-promotion-online-and-ethical-marketing.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: কেস স্টাডি ও মডেল প্রশ্নাবলি (Case Studies & Model Questions)",
+      "file": "chapters/07-case-studies-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

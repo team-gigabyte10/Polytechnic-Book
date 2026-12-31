@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#1E293B"/>
+  <rect x="0" y="42" width="800" height="16" fill="#1E293B"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Marketing Case Study &amp; BTEB Exam Blueprint (25851)</text>
+
+  <!-- Left: Tech App Case Study -->
+  <rect x="30" y="80" width="355" height="335" rx="12" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <text x="207" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#9D174D" text-anchor="middle">Case Study: Polytechnic Book App</text>
+
+  <rect x="50" y="130" width="315" height="58" rx="8" fill="#FFFFFF" stroke="#F9A8D4"/>
+  <text x="207" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#BE185D" text-anchor="middle">STP: Polytechnic Students (1st-8th Sem)</text>
+  <text x="207" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Department &amp; Semester-wise Targeted Catalog</text>
+
+  <rect x="50" y="200" width="315" height="58" rx="8" fill="#FFFFFF" stroke="#F9A8D4"/>
+  <text x="207" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#BE185D" text-anchor="middle">Product &amp; Place: Bangla E-Books + SVG</text>
+  <text x="207" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Android Mobile App (Direct Digital Channel)</text>
+
+  <rect x="50" y="270" width="315" height="58" rx="8" fill="#FFFFFF" stroke="#F9A8D4"/>
+  <text x="207" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#BE185D" text-anchor="middle">Price: Penetration + bKash/Nagad</text>
+  <text x="207" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Affordable Semester Bundle Pricing</text>
+
+  <rect x="50" y="340" width="315" height="58" rx="8" fill="#FCE7F3" stroke="#DB2777"/>
+  <text x="207" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9D174D" text-anchor="middle">Promotion: Free Chapter 1 + Social Ads</text>
+  <text x="207" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">YouTube Demos &amp; Campus Ambassadors</text>
+
+  <!-- Right: Exam Blueprint -->
+  <rect x="410" y="80" width="360" height="335" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="590" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">BTEB Final Exam (60 Marks)</text>
+
+  <rect x="430" y="130" width="320" height="62" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="590" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Part A: Very Short (1 x 10 = 10 Marks)</text>
+  <text x="590" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Kotler, 4Ps, STP, PLC, Psychological Pricing</text>
+
+  <rect x="430" y="204" width="320" height="62" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="590" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Part B: Short Questions (2 x 10 = 20 Marks)</text>
+  <text x="590" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Selling vs Marketing, Micro/Macro, IHIP, Channels</text>
+
+  <rect x="430" y="278" width="320" height="118" rx="8" fill="#DBEAFE" stroke="#3B82F6"/>
+  <text x="590" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">Part C: Essay Questions (6 x 5 = 30 Marks)</text>
+  <text x="590" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">1. Consumer Buying Process (5 Stages)</text>
+  <text x="590" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">2. PLC Curve &amp; Pricing Strategies</text>
+  <text x="590" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">3. Promotion Mix &amp; Ethical Marketing</text>
+</svg>
