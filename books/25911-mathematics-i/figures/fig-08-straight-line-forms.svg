@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390">
+  <rect width="820" height="390" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#1E3A8A"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">সরলরেখার সমীকরণ, ছেদক আকার ও বিন্দু থেকে লম্ব দূরত্ব</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#BFDBFE">অধ্যায় ১৩ — Slope (m), Intercept Form (x/a + y/b = 1) &amp; Perpendicular Distance</text>
+
+  <!-- Left: Coordinate Graph of Intercept & Normal Distance -->
+  <rect x="28" y="80" width="374" height="288" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <line x1="56" y1="296" x2="380" y2="296" stroke="#334155" stroke-width="2"/>
+  <line x1="84" y1="336" x2="84" y2="96" stroke="#334155" stroke-width="2"/>
+  <text x="372" y="314" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">X</text>
+  <text x="68" y="106" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">Y</text>
+
+  <!-- Line x/a + y/b = 1 from (60, 115) through (84, 130) to (330, 296) -->
+  <line x1="60" y1="114" x2="355" y2="313" stroke="#2563EB" stroke-width="3"/>
+  <circle cx="84" cy="130" r="5" fill="#1D4ED8"/>
+  <circle cx="330" cy="296" r="5" fill="#1D4ED8"/>
+  <text x="94" y="128" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">(0, b)</text>
+  <text x="330" y="316" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">(a, 0)</text>
+  <text x="242" y="190" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563EB">ax + by + c = 0</text>
+
+  <!-- Point P(x1, y1) and perpendicular distance d -->
+  <circle cx="290" cy="126" r="5.5" fill="#DC2626"/>
+  <text x="298" y="120" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DC2626">P(x₁, y₁)</text>
+  <line x1="290" y1="126" x2="238" y2="234" stroke="#DC2626" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="276" y="182" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DC2626">d</text>
+
+  <rect x="44" y="330" width="342" height="28" rx="6" fill="#EFF6FF"/>
+  <text x="215" y="349" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">উভয়-অক্ষ ছেদক আকার: x/a + y/b = 1</text>
+
+  <!-- Right: Key Formulas -->
+  <rect x="420" y="80" width="372" height="288" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="606" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">সরলরেখার প্রধান সূত্রসমূহ</text>
+
+  <rect x="438" y="120" width="336" height="52" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="452" y="140" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1D4ED8">১. ঢাল-ছেদক ও এক-বিন্দু আকার:</text>
+  <text x="606" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">y = mx + c   |   y − y₁ = m(x − x₁)</text>
+
+  <rect x="438" y="180" width="336" height="58" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="452" y="200" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#047857">২. সমান্তরাল ও লম্ব শর্ত:</text>
+  <text x="606" y="220" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">সমান্তরাল: m₁ = m₂   |   লম্ব: m₁·m₂ = −1</text>
+  <text x="606" y="233" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">ax+by+c=0-এর লম্ব রেখা: bx − ay + k = 0</text>
+
+  <rect x="438" y="246" width="336" height="52" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="452" y="266" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626">৩. (x₁, y₁) থেকে ax + by + c = 0-এর লম্ব দূরত্ব:</text>
+  <text x="606" y="286" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A">d = |ax₁ + by₁ + c| / √(a² + b²)</text>
+
+  <rect x="438" y="306" width="336" height="48" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="452" y="326" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#7C3AED">৪. সমান্তরাল রেখাদ্বয়ের মধ্যবর্তী দূরত্ব:</text>
+  <text x="606" y="344" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">d = |c₁ − c₂| / √(a² + b²)</text>
+</svg>

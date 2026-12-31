@@ -1,0 +1,216 @@
+{
+  "bookId": "25911-mathematics-i",
+  "subjectCode": "25911",
+  "titleBn": "গণিত-১",
+  "titleEn": "Mathematics-I",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology",
+    "Textile Engineering"
+  ],
+  "semester": "1st Semester",
+  "applicableSemesters": [
+    "1st Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 180,
+  "pageCount": 340,
+  "rating": 4.9,
+  "coverResKey": "computer",
+  "isFeatured": true,
+  "description": "বিটিইবি প্রবিধান-২০২২ অনুযায়ী সকল টেকনোলজির ১ম সেমিস্টারের আবশ্যিক গণিত-১ (বিষয় কোড: ২৫৯১১) এর পূর্ণাঙ্গ বাংলা ডিজিটাল পাঠ্যবই। বীজগণিত ও ত্রিকোণমিতি-স্থানাঙ্ক জ্যামিতির ১৩টি অধ্যায়, বোর্ড-মানের সমাধানকৃত অঙ্ক, ৮টি ভেক্টর SVG চিত্র, ব্যবহারিক টিউটোরিয়াল ম্যানুয়াল এবং ২ সেট ৯০ নম্বরের বোর্ড মডেল প্রশ্নপত্রসহ।",
+  "credit": 4,
+  "theoryHoursPerWeek": 3,
+  "practicalHoursPerWeek": 3,
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "language": "bn-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "mathematics-1-25911-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, বিটিইবি সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, BTEB Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-math1-syllabus-map.svg"
+      ]
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-determinants.md",
+      "titleBn": "অধ্যায় ১: নির্ণায়ক (Determinants)",
+      "titleEn": "Chapter 1: Determinants",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-02-determinant-sarrus-cramer.svg"
+      ]
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-matrices.md",
+      "titleBn": "অধ্যায় ২: ম্যাট্রিক্স (Matrices)",
+      "titleEn": "Chapter 2: Matrices",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-matrix-operations.svg"
+      ]
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-polynomial-equations.md",
+      "titleBn": "অধ্যায় ৩: বহুপদী ও বহুপদী সমীকরণ",
+      "titleEn": "Chapter 3: Polynomials & Polynomial Equations",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-quadratic-roots-parabola.svg"
+      ]
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-complex-numbers.md",
+      "titleBn": "অধ্যায় ৪: জটিল সংখ্যা (Complex Numbers)",
+      "titleEn": "Chapter 4: Complex Numbers",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-argand-complex-plane.svg"
+      ]
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-permutation.md",
+      "titleBn": "অধ্যায় ৫: বিন্যাস (Permutation)",
+      "titleEn": "Chapter 5: Permutation",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-combination.md",
+      "titleBn": "অধ্যায় ৬: সমাবেশ (Combination)",
+      "titleEn": "Chapter 6: Combination",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-associated-angles.md",
+      "titleBn": "অধ্যায় ৭: সংযুক্ত কোণের ত্রিকোণমিতিক অনুপাত",
+      "titleEn": "Chapter 7: Associated Angles & Trigonometric Ratios",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-astc-quadrant-circle.svg"
+      ]
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-compound-angles.md",
+      "titleBn": "অধ্যায় ৮: যৌগিক কোণের ত্রিকোণমিতিক অনুপাত",
+      "titleEn": "Chapter 8: Trigonometrical Ratios of Compound Angles",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-transformation-of-formulae.md",
+      "titleBn": "অধ্যায় ৯: ত্রিকোণমিতিক সূত্রের রূপান্তর",
+      "titleEn": "Chapter 9: Transformation of Trigonometrical Formulae",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "file": "chapters/10-multiple-angles.md",
+      "titleBn": "অধ্যায় ১০: গুণিতক কোণের ত্রিকোণমিতিক অনুপাত",
+      "titleEn": "Chapter 10: Multiple Angles",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "file": "chapters/11-inverse-circular-functions.md",
+      "titleBn": "অধ্যায় ১১: বিপরীত বৃত্তীয় ফাংশন",
+      "titleEn": "Chapter 11: Inverse Circular Functions",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "12",
+      "order": 12,
+      "file": "chapters/12-coordinate-distance-area.md",
+      "titleBn": "অধ্যায় ১২: স্থানাঙ্ক জ্যামিতি — দূরত্ব ও ক্ষেত্রফল",
+      "titleEn": "Chapter 12: Coordinate Geometry — Distance & Area",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-07-coordinate-distance-section.svg"
+      ]
+    },
+    {
+      "id": "13",
+      "order": 13,
+      "file": "chapters/13-straight-lines.md",
+      "titleBn": "অধ্যায় ১৩: সরলরেখার সমীকরণ",
+      "titleEn": "Chapter 13: Equations of Straight Lines",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-08-straight-line-forms.svg"
+      ]
+    },
+    {
+      "id": "14",
+      "order": 14,
+      "file": "chapters/14-practical-tutorial-manual.md",
+      "titleBn": "ব্যবহারিক অংশ: ১০টি গাণিতিক টিউটোরিয়াল ও ল্যাব অনুশীলন",
+      "titleEn": "Practical & Tutorial Workbook (10 Sheets)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "15",
+      "order": 15,
+      "file": "chapters/15-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র (২ সেট)",
+      "titleEn": "Appendix: BTEB Board Model Question Papers (90 Marks)",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}

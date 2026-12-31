@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <rect width="820" height="380" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#1E40AF"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">ম্যাট্রিক্স গুণনের শর্ত ও বিপরীত ম্যাট্রিক্স (A⁻¹) নির্ণয়ের ধাপসমূহ</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">অধ্যায় ২ — Matrix Multiplication &amp; Inverse Workflow</text>
+
+  <!-- Top Section: Multiplication Dimension Match -->
+  <rect x="30" y="80" width="760" height="106" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="410" y="103" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">১. ম্যাট্রিক্স গুণন (AB)-এর ক্রম-শর্ত (Order Compatibility)</text>
+
+  <rect x="110" y="116" width="140" height="54" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="180" y="140" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A">A</text>
+  <text x="180" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">m × p</text>
+
+  <text x="275" y="149" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#0F172A">×</text>
+
+  <rect x="300" y="116" width="140" height="54" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="370" y="140" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A">B</text>
+  <text x="370" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">p × n</text>
+
+  <text x="475" y="149" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#059669">=</text>
+
+  <rect x="505" y="116" width="190" height="54" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="600" y="140" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#14532D">AB (গুণফল)</text>
+  <text x="600" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#166534">ক্রম: m × n</text>
+
+  <!-- Inner p=p highlight -->
+  <path d="M 205 168 Q 275 186, 345 168" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <text x="275" y="182" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#DC2626">সমান হতে হবে (p = p)</text>
+
+  <!-- Bottom Section: 4 Steps to Find Inverse Matrix -->
+  <text x="410" y="216" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A">২. বিপরীত ম্যাট্রিক্স A⁻¹ = (1 / |A|) · Adj(A) নির্ণয়ের ৪টি ধাপ</text>
+
+  <rect x="30" y="232" width="174" height="122" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="117" y="256" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#92400E">ধাপ ১: |A| নির্ণয়</text>
+  <text x="117" y="284" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#334155">নির্ণায়কের মান বের কর</text>
+  <text x="117" y="308" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#DC2626">|A| ≠ 0 হতে হবে</text>
+  <text x="117" y="330" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">(অব্যতিক্রমী ম্যাট্রিক্স)</text>
+
+  <line x1="206" y1="293" x2="224" y2="293" stroke="#64748B" stroke-width="2.2"/>
+  <polygon points="224,287 234,293 224,299" fill="#64748B"/>
+
+  <rect x="234" y="232" width="174" height="122" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+  <text x="321" y="256" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#115E59">ধাপ ২: সহগুণক C</text>
+  <text x="321" y="284" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#334155">প্রতিটি উপাদানের</text>
+  <text x="321" y="304" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#334155">সহগুণক Aᵢⱼ নিয়ে</text>
+  <text x="321" y="328" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0F766E">সহগুণক ম্যাট্রিক্স C</text>
+
+  <line x1="410" y1="293" x2="428" y2="293" stroke="#64748B" stroke-width="2.2"/>
+  <polygon points="428,287 438,293 428,299" fill="#64748B"/>
+
+  <rect x="438" y="232" width="174" height="122" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <text x="525" y="256" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#5B21B6">ধাপ ৩: Adj(A)</text>
+  <text x="525" y="284" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#334155">C-এর ট্রান্সপোজ নাও</text>
+  <text x="525" y="308" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#6D28D9">Adj(A) = Cᵀ</text>
+  <text x="525" y="330" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">(সারি → কলাম)</text>
+
+  <line x1="614" y1="293" x2="632" y2="293" stroke="#64748B" stroke-width="2.2"/>
+  <polygon points="632,287 642,293 632,299" fill="#64748B"/>
+
+  <rect x="642" y="232" width="148" height="122" rx="10" fill="#ECFDF5" stroke="#16A34A" stroke-width="2"/>
+  <text x="716" y="256" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#14532D">ধাপ ৪: A⁻¹</text>
+  <text x="716" y="288" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803D">A⁻¹ = Adj(A)/|A|</text>
+  <text x="716" y="318" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#166534">যাচাই: A·A⁻¹ = I</text>
+</svg>
