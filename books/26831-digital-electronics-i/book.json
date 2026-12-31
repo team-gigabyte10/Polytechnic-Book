@@ -1,0 +1,85 @@
+{
+  "id": "26831",
+  "code": "26831",
+  "title": "ডিজিটাল ইলেকট্রনিক্স-১ (Digital Electronics-I)",
+  "englishTitle": "Digital Electronics-I",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST",
+    "ENT"
+  ],
+  "semester": "3rd Semester (CST, ENT)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "digital-electronics-1-26831-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: সংখ্যা পদ্ধতি ও ডিজিটাল কোড (Number Systems & Digital Codes)",
+      "file": "chapters/01-number-systems-and-codes.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: লজিক গেট ও সত্যক সারণি (Logic Gates & Truth Tables)",
+      "file": "chapters/02-logic-gates-and-truth-tables.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: বুলিয়ান বীজগণিত ও ডি-মর্গানের উপপাদ্য (Boolean Algebra & De Morgan)",
+      "file": "chapters/03-boolean-algebra-and-de-morgan.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: কার্নো ম্যাপ সরলীকরণ (Karnaugh Map / K-Map Simplification)",
+      "file": "chapters/04-karnaugh-map-simplification.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: গাণিতিক সার্কিট — অ্যাডার ও সাবট্রাক্টর (Adders & Subtractors)",
+      "file": "chapters/05-arithmetic-circuits-adders-subtractors.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: কম্বিনেশনাল সার্কিট — MUX, এনকোডার ও ডিকোডার",
+      "file": "chapters/06-combinational-circuits-mux-encoder-decoder.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক ও বোর্ড মডেল প্রশ্নোত্তর (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}
