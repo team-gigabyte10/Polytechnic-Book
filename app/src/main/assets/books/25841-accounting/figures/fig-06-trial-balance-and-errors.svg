@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#5B21B6"/>
+  <rect x="0" y="42" width="800" height="16" fill="#5B21B6"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Trial Balance (রেওয়ামিল) &amp; Classification of Errors</text>
+
+  <!-- Left: Trial Balance Columns -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#4C1D95" text-anchor="middle">Trial Balance Placement Rules</text>
+
+  <rect x="50" y="128" width="310" height="115" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="205" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">DEBIT Column (ডেবিট কলাম)</text>
+  <text x="205" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• All Assets (সকল সম্পদ)</text>
+  <text x="205" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• All Expenses &amp; Losses (ব্যয় ও ক্ষতি)</text>
+  <text x="205" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Drawings &amp; Sales Return</text>
+
+  <rect x="50" y="258" width="310" height="115" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="205" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">CREDIT Column (ক্রেডিট কলাম)</text>
+  <text x="205" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• All Liabilities &amp; Capital (দায় ও মূলধন)</text>
+  <text x="205" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• All Incomes &amp; Gains (আয় ও লাভ)</text>
+  <text x="205" y="348" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Reserves &amp; Purchase Return</text>
+
+  <text x="205" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle">Mismatch? -&gt; Temporary Suspense Account</text>
+
+  <!-- Right: Errors Not Disclosed -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#9A3412" text-anchor="middle">Errors NOT Disclosed by Trial Balance</text>
+
+  <rect x="425" y="128" width="325" height="46" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="587" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">1. Error of Omission (বাদ পড়ার ভুল)</text>
+  <text x="587" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Completely omitted from journal</text>
+
+  <rect x="425" y="184" width="325" height="46" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="587" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">2. Error of Commission (লেখার ভুল)</text>
+  <text x="587" y="221" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Wrong amount entered in both Dr. &amp; Cr.</text>
+
+  <rect x="425" y="240" width="325" height="46" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="587" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">3. Error of Principle (নীতিগত ভুল)</text>
+  <text x="587" y="277" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Capital expenditure treated as revenue</text>
+
+  <rect x="425" y="296" width="325" height="46" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="587" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">4. Compensating Error (পরিপূরক ভুল)</text>
+  <text x="587" y="333" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Two opposite errors cancel each other</text>
+
+  <rect x="425" y="352" width="325" height="46" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="587" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">5. Posting to Wrong Account (বে-দাখিলা)</text>
+  <text x="587" y="389" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Right side, wrong personal account</text>
+</svg>

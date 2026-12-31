@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0369A1"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0369A1"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Cash Book Types &amp; Contra Entry (C) Mechanism</text>
+
+  <!-- 3 Cash Book Columns -->
+  <rect x="30" y="80" width="230" height="125" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="2"/>
+  <text x="145" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0369A1" text-anchor="middle">Single Column</text>
+  <text x="145" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">1 Amount Column Each Side</text>
+  <text x="145" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">[ Cash ]</text>
+  <text x="145" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">For Small Cash-Only Shops</text>
+
+  <rect x="285" y="80" width="230" height="125" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <text x="400" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Double Column</text>
+  <text x="400" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">2 Amount Columns Each Side</text>
+  <text x="400" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">[ Cash | Bank ]</text>
+  <text x="400" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Supports Contra Entries (C)</text>
+
+  <rect x="540" y="80" width="230" height="125" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="655" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">Triple Column</text>
+  <text x="655" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">3 Amount Columns Each Side</text>
+  <text x="655" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">[ Cash | Bank | Discount ]</text>
+  <text x="655" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Discount Columns Not Balanced</text>
+
+  <!-- Contra Entry Box -->
+  <rect x="30" y="225" width="740" height="195" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="400" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Contra Entry (কন্ট্রা দাখিলা) — Marked with "C" in L.F.</text>
+
+  <rect x="55" y="275" width="325" height="120" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="217" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">Case 1: Cash Deposited into Bank</text>
+  <text x="217" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Dr. Side: Bank Column (+)</text>
+  <text x="217" y="347" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Cr. Side: Cash Column (-)</text>
+  <text x="217" y="375" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Both Cash &amp; Bank affected simultaneously</text>
+
+  <rect x="420" y="275" width="325" height="120" rx="8" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+  <text x="582" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9D174D" text-anchor="middle">Case 2: Cash Withdrawn for Office Use</text>
+  <text x="582" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Dr. Side: Cash Column (+)</text>
+  <text x="582" y="347" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Cr. Side: Bank Column (-)</text>
+  <text x="582" y="375" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#BE185D" text-anchor="middle">Personal withdrawal = Drawings (NOT Contra)</text>
+</svg>
