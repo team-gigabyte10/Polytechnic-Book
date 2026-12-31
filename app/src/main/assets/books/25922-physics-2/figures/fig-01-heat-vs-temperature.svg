@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350" width="840" height="350" role="img" aria-labelledby="fig1Title fig1Desc">
+  <title id="fig1Title">চিত্র ১.১: তাপ প্রবাহের দিক ও তাপীয় সাম্যাবস্থা</title>
+  <desc id="fig1Desc">উচ্চ তাপমাত্রার বস্তু A (80°C) থেকে নিম্ন তাপমাত্রার বস্তু B (25°C)-এ তাপ প্রবাহ এবং সময়ের সাথে তাপীয় সাম্যাবস্থা (52.5°C) অর্জন।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <linearGradient id="hotGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="coldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="eqGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="flowArrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="arrowHead" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1E293B"/>
+    </marker>
+    <marker id="heatArrowHead" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Academic Card Frame -->
+  <rect x="4" y="4" width="832" height="342" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="4" y="4" width="832" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="832" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="836" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="420" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ১.১: তাপ প্রবাহের দিক ও তাপীয় সাম্যাবস্থা (Heat Flow &amp; Thermal Equilibrium)
+  </text>
+
+  <!-- Left Panel: Heat Transfer -->
+  <rect x="24" y="68" width="442" height="256" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="38" y="80" width="230" height="26" rx="13" fill="#DBEAFE"/>
+  <text x="153" y="98" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#1E3A8A">
+    অবস্থা ১: তাপ প্রবাহ (Heat Transfer)
+  </text>
+
+  <!-- Object A (Hot) -->
+  <rect x="44" y="126" width="142" height="128" rx="14" fill="url(#hotGrad)" stroke="#991B1B" stroke-width="1.5"/>
+  <text x="115" y="156" text-anchor="middle" class="font-main" font-size="15" font-weight="700" fill="#FFFFFF">বস্তু A (উষ্ণ)</text>
+  <text x="115" y="186" text-anchor="middle" class="font-mono" font-size="22" font-weight="700" fill="#FEF2F2">80°C</text>
+  <text x="115" y="212" text-anchor="middle" class="font-main" font-size="11.5" fill="#FEE2E2">উচ্চ তাপমাত্রা</text>
+  <text x="115" y="230" text-anchor="middle" class="font-main" font-size="11" fill="#FECACA">(অণুর গতিশক্তি বেশি)</text>
+
+  <!-- Heat Flow Arrow -->
+  <line x1="194" y1="190" x2="294" y2="190" stroke="url(#flowArrowGrad)" stroke-width="6" stroke-linecap="round" marker-end="url(#heatArrowHead)"/>
+  <rect x="200" y="148" width="90" height="30" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="245" y="167" text-anchor="middle" class="font-main" font-size="11.5" font-weight="700" fill="#92400E">তাপ প্রবাহ (Q)</text>
+  <text x="245" y="215" text-anchor="middle" class="font-main" font-size="11" fill="#475569">উচ্চ → নিম্ন</text>
+
+  <!-- Object B (Cold) -->
+  <rect x="304" y="126" width="142" height="128" rx="14" fill="url(#coldGrad)" stroke="#1E40AF" stroke-width="1.5"/>
+  <text x="375" y="156" text-anchor="middle" class="font-main" font-size="15" font-weight="700" fill="#FFFFFF">বস্তু B (শীতল)</text>
+  <text x="375" y="186" text-anchor="middle" class="font-mono" font-size="22" font-weight="700" fill="#EFF6FF">25°C</text>
+  <text x="375" y="212" text-anchor="middle" class="font-main" font-size="11.5" fill="#DBEAFE">নিম্ন তাপমাত্রা</text>
+  <text x="375" y="230" text-anchor="middle" class="font-main" font-size="11" fill="#BFDBFE">(অণুর গতিশক্তি কম)</text>
+
+  <!-- Bottom Note Left -->
+  <text x="245" y="294" text-anchor="middle" class="font-main" font-size="12" fill="#334155">
+    দুটি ভিন্ন তাপমাত্রার বস্তু সংস্পর্শে এলে উষ্ণ বস্তু থেকে শীতল বস্তুতে তাপ প্রবাহিত হয়।
+  </text>
+
+  <!-- Transition Arrow Between Panels -->
+  <line x1="474" y1="192" x2="528" y2="192" stroke="#1E293B" stroke-width="2.5" stroke-dasharray="5,4" marker-end="url(#arrowHead)"/>
+  <text x="502" y="176" text-anchor="middle" class="font-main" font-size="11" font-weight="600" fill="#475569">সময়ের</text>
+  <text x="502" y="213" text-anchor="middle" class="font-main" font-size="11" font-weight="600" fill="#475569">সাথে</text>
+
+  <!-- Right Panel: Thermal Equilibrium -->
+  <rect x="538" y="68" width="278" height="256" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+  <rect x="556" y="80" width="242" height="26" rx="13" fill="#CCFBF1"/>
+  <text x="677" y="98" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#115E59">
+    অবস্থা ২: তাপীয় সাম্যাবস্থা (Equilibrium)
+  </text>
+
+  <!-- Joined Objects A & B in Equilibrium -->
+  <rect x="562" y="126" width="114" height="128" rx="12" fill="url(#eqGrad)" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="619" y="158" text-anchor="middle" class="font-main" font-size="14.5" font-weight="700" fill="#FFFFFF">বস্তু A</text>
+  <text x="619" y="190" text-anchor="middle" class="font-mono" font-size="19" font-weight="700" fill="#F0FDFA">52.5°C</text>
+  <text x="619" y="220" text-anchor="middle" class="font-main" font-size="11" fill="#CCFBF1">সমান তাপমাত্রা</text>
+
+  <rect x="678" y="126" width="114" height="128" rx="12" fill="url(#eqGrad)" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="735" y="158" text-anchor="middle" class="font-main" font-size="14.5" font-weight="700" fill="#FFFFFF">বস্তু B</text>
+  <text x="735" y="190" text-anchor="middle" class="font-mono" font-size="19" font-weight="700" fill="#F0FDFA">52.5°C</text>
+  <text x="735" y="220" text-anchor="middle" class="font-main" font-size="11" fill="#CCFBF1">সমান তাপমাত্রা</text>
+
+  <!-- Equilibrium Badge -->
+  <rect x="562" y="270" width="230" height="36" rx="10" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+  <text x="677" y="286" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#0F766E">T(A) = T(B)</text>
+  <text x="677" y="301" text-anchor="middle" class="font-main" font-size="11" fill="#334155">নিট তাপ প্রবাহ শূন্য (Net Q = 0)</text>
+</svg>

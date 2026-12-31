@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="860" height="410" role="img" aria-labelledby="fig4Title fig4Desc">
+  <title id="fig4Title">চিত্র ৩.১: কঠিন পদার্থের তাপীয় প্রসারণ (দৈর্ঘ্য, ক্ষেত্রফল ও আয়তন)</title>
+  <desc id="fig4Desc">তাপ প্রয়োগে কঠিন পদার্থের দৈর্ঘ্য প্রসারণ (α), ক্ষেত্রফল প্রসারণ (β), এবং আয়তন প্রসারণ (γ) ও তাদের পারস্পরিক অনুপাত ১:২:৩।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#DC2626"/>
+    </marker>
+  </defs>
+
+  <!-- Frame -->
+  <rect x="4" y="4" width="852" height="402" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="4" y="4" width="852" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="852" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="856" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="430" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ৩.১: কঠিন পদার্থের তাপীয় প্রসারণ — দৈর্ঘ্য (α), ক্ষেত্রফল (β) ও আয়তন (γ)
+  </text>
+
+  <!-- Card 1: Linear Expansion -->
+  <rect x="20" y="68" width="260" height="270" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="34" y="80" width="232" height="26" rx="10" fill="#DBEAFE"/>
+  <text x="150" y="98" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#0B4DA2">১. দৈর্ঘ্য প্রসারণ (Linear, α)</text>
+
+  <!-- Initial Rod -->
+  <text x="40" y="132" class="font-main" font-size="11.5" fill="#475569">আদি দৈর্ঘ্য (t₁ তাপমাত্রায়):</text>
+  <rect x="40" y="142" width="145" height="22" rx="4" fill="#3B82F6" stroke="#1E40AF" stroke-width="1.5"/>
+  <text x="112" y="157" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#FFFFFF">L₁</text>
+
+  <!-- Heated Rod -->
+  <text x="40" y="198" class="font-main" font-size="11.5" fill="#991B1B">তাপ দেওয়ার পর (t₂ তাপমাত্রায়):</text>
+  <rect x="40" y="208" width="145" height="22" rx="4" fill="#3B82F6" stroke="#1E40AF" stroke-width="1.5"/>
+  <rect x="185" y="208" width="58" height="22" rx="3" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="112" y="223" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#FFFFFF">L₁</text>
+  <text x="214" y="223" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#991B1B">ΔL</text>
+
+  <line x1="185" y1="242" x2="241" y2="242" stroke="#DC2626" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="214" y="258" text-anchor="middle" class="font-main" font-size="11" fill="#B91C1C">দৈর্ঘ্য বৃদ্ধি</text>
+
+  <rect x="34" y="276" width="232" height="48" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="150" y="297" text-anchor="middle" class="font-mono" font-size="12.5" font-weight="700" fill="#0B4DA2">α = ΔL / (L₁ · Δt)</text>
+  <text x="150" y="315" text-anchor="middle" class="font-mono" font-size="11" fill="#475569">L₂ = L₁(1 + αΔt)</text>
+
+  <!-- Card 2: Superficial Expansion -->
+  <rect x="300" y="68" width="260" height="270" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="314" y="80" width="232" height="26" rx="10" fill="#FEF3C7"/>
+  <text x="430" y="98" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#92400E">২. ক্ষেত্রফল প্রসারণ (Area, β)</text>
+
+  <!-- Expanded Sheet -->
+  <rect x="355" y="124" width="150" height="122" rx="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <!-- Original Sheet -->
+  <rect x="355" y="152" width="112" height="94" rx="4" fill="#F59E0B" stroke="#B45309" stroke-width="1.5"/>
+  <text x="411" y="204" text-anchor="middle" class="font-mono" font-size="14" font-weight="700" fill="#FFFFFF">A₁</text>
+  <text x="486" y="198" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#92400E">+ΔA</text>
+  <text x="430" y="142" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#92400E">প্রসারিত ক্ষেত্র (A₂)</text>
+
+  <rect x="314" y="276" width="232" height="48" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="430" y="297" text-anchor="middle" class="font-mono" font-size="12.5" font-weight="700" fill="#B45309">β = ΔA / (A₁ · Δt)</text>
+  <text x="430" y="315" text-anchor="middle" class="font-mono" font-size="11" fill="#475569">β = 2α  |  A₂ = A₁(1 + βΔt)</text>
+
+  <!-- Card 3: Cubical Expansion -->
+  <rect x="580" y="68" width="260" height="270" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="594" y="80" width="232" height="26" rx="10" fill="#CCFBF1"/>
+  <text x="710" y="98" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#0F766E">৩. আয়তন প্রসারণ (Volume, γ)</text>
+
+  <!-- Outer Expanded Cube (3D isometric-like) -->
+  <polygon points="655,148 755,148 785,122 685,122" fill="#99F6E4" stroke="#0F766E" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <polygon points="755,148 785,122 785,222 755,248" fill="#5EEAD4" stroke="#0F766E" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <rect x="655" y="148" width="100" height="100" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5" stroke-dasharray="5,3"/>
+
+  <!-- Inner Original Cube -->
+  <polygon points="655,176 725,176 746,158 676,158" fill="#14B8A6" stroke="#115E59" stroke-width="1.5"/>
+  <polygon points="725,176 746,158 746,228 725,248" fill="#0D9488" stroke="#115E59" stroke-width="1.5"/>
+  <rect x="655" y="176" width="70" height="72" fill="#0F766E" stroke="#115E59" stroke-width="1.5"/>
+  <text x="690" y="218" text-anchor="middle" class="font-mono" font-size="14" font-weight="700" fill="#FFFFFF">V₁</text>
+  <text x="765" y="185" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#115E59">+ΔV</text>
+
+  <rect x="594" y="276" width="232" height="48" rx="10" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="710" y="297" text-anchor="middle" class="font-mono" font-size="12.5" font-weight="700" fill="#0F766E">γ = ΔV / (V₁ · Δt)</text>
+  <text x="710" y="315" text-anchor="middle" class="font-mono" font-size="11" fill="#475569">γ = 3α  |  V₂ = V₁(1 + γΔt)</text>
+
+  <!-- Bottom Relation Banner -->
+  <rect x="20" y="352" width="820" height="42" rx="12" fill="#0F172A"/>
+  <text x="430" y="378" text-anchor="middle" class="font-mono" font-size="14.5" font-weight="700" fill="#93C5FD">
+    সম্পর্ক:  α = β / 2 = γ / 3    ⇔    6α = 3β = 2γ    ⇔    α : β : γ = 1 : 2 : 3
+  </text>
+</svg>

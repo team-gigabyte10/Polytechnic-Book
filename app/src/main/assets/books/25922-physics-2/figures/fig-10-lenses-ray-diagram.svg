@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="fig10Title fig10Desc">
+  <title id="fig10Title">চিত্র ৮.২: উত্তল ও অবতল লেন্সে প্রতিবিম্ব গঠনের রশ্মিচিত্র</title>
+  <desc id="fig10Desc">বামে উত্তল (অভিসারী) লেন্সে বাস্তব ও উল্টো প্রতিবিম্ব গঠন এবং ডানে অবতল (অপসারী) লেন্সে অবাস্তব, সোজা ও খর্বিত প্রতিবিম্ব গঠন।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <marker id="lRed" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#DC2626"/>
+    </marker>
+    <marker id="lBlue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="lObj" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#0F766E"/>
+    </marker>
+    <marker id="lImg" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#9333EA"/>
+    </marker>
+  </defs>
+
+  <!-- Card -->
+  <rect x="4" y="4" width="852" height="392" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="4" y="4" width="852" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="852" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="856" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="430" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ৮.২: উত্তল ও অবতল লেন্সে প্রতিবিম্ব গঠন (Convex &amp; Concave Lens Ray Diagrams)
+  </text>
+
+  <!-- LEFT PANEL: Convex Lens -->
+  <rect x="20" y="66" width="404" height="278" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="52" y="76" width="340" height="24" rx="10" fill="#DBEAFE"/>
+  <text x="222" y="92" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#0B4DA2">
+    (ক) উত্তল লেন্স (Convex / অভিসারী) — বাস্তব ও উল্টো
+  </text>
+
+  <!-- Principal Axis -->
+  <line x1="34" y1="220" x2="410" y2="220" stroke="#475569" stroke-width="1.5"/>
+  <!-- Convex Lens centered at O(222, 220); F1=162, 2F1=102; F2=282, 2F2=342 -->
+  <path d="M222,126 Q240,220 222,314 Q204,220 222,126 Z" fill="#BFDBFE" fill-opacity="0.7" stroke="#0B4DA2" stroke-width="2.2"/>
+  <line x1="222" y1="120" x2="222" y2="320" stroke="#0B4DA2" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- Focus & 2F points -->
+  <g fill="#0F172A">
+    <circle cx="102" cy="220" r="3"/>
+    <circle cx="162" cy="220" r="3.2" fill="#DC2626"/>
+    <circle cx="222" cy="220" r="3.2" fill="#0B4DA2"/>
+    <circle cx="282" cy="220" r="3.2" fill="#DC2626"/>
+    <circle cx="342" cy="220" r="3"/>
+  </g>
+  <text x="102" y="238" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#334155">2F₁</text>
+  <text x="162" y="238" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#DC2626">F₁</text>
+  <text x="232" y="236" class="font-mono" font-size="11" font-weight="700" fill="#0B4DA2">O</text>
+  <text x="282" y="238" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#DC2626">F₂</text>
+  <text x="342" y="238" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#334155">2F₂</text>
+
+  <!-- Object AB at x=72 (u = 150, f = 60 => 1/v = 1/60 - 1/150 = 3/300 = 1/100 => v = 100 => image x = 222+100 = 322; m = 100/150 = 2/3; obj height=60 -> y=160; img height=40 -> y=260) -->
+  <line x1="72" y1="220" x2="72" y2="164" stroke="#0F766E" stroke-width="3.5" marker-end="url(#lObj)"/>
+  <text x="72" y="152" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#0F766E">A</text>
+  <text x="72" y="238" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#0F766E">B</text>
+
+  <!-- Ray 1: Parallel A(72,160) -> Lens(222,160) -> through F2(282,220) -> A'(322,260) -->
+  <line x1="72" y1="160" x2="218" y2="160" stroke="#DC2626" stroke-width="2" marker-end="url(#lRed)"/>
+  <line x1="222" y1="160" x2="344" y2="282" stroke="#DC2626" stroke-width="2" marker-end="url(#lRed)"/>
+
+  <!-- Ray 2: Straight through optical center O(222,220) to A'(322,260) -->
+  <line x1="72" y1="160" x2="346" y2="270" stroke="#2563EB" stroke-width="2" marker-end="url(#lBlue)"/>
+
+  <!-- Real Inverted Image A'B' at x=322, y=220 to 260 -->
+  <line x1="322" y1="220" x2="322" y2="257" stroke="#9333EA" stroke-width="3.5" marker-end="url(#lImg)"/>
+  <text x="322" y="213" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#9333EA">B'</text>
+  <text x="322" y="278" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#9333EA">A'</text>
+  <text x="322" y="302" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#7E22CE">বাস্তব প্রতিবিম্ব</text>
+
+  <!-- RIGHT PANEL: Concave Lens -->
+  <rect x="436" y="66" width="404" height="278" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="468" y="76" width="340" height="24" rx="10" fill="#FEF3C7"/>
+  <text x="638" y="92" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#92400E">
+    (খ) অবতল লেন্স (Concave / অপসারী) — অবাস্তব ও সোজা
+  </text>
+
+  <!-- Principal Axis -->
+  <line x1="450" y1="220" x2="826" y2="220" stroke="#475569" stroke-width="1.5"/>
+  <!-- Concave Lens centered at O(660, 220); F1=570, F2=750 -->
+  <path d="M648,126 L672,126 Q660,220 672,314 L648,314 Q660,220 648,126 Z" fill="#FDE68A" fill-opacity="0.7" stroke="#B45309" stroke-width="2.2"/>
+  <line x1="660" y1="120" x2="660" y2="320" stroke="#B45309" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- Focus Points -->
+  <circle cx="570" cy="220" r="3.2" fill="#DC2626"/>
+  <circle cx="660" cy="220" r="3.2" fill="#B45309"/>
+  <circle cx="750" cy="220" r="3.2" fill="#DC2626"/>
+  <text x="570" y="238" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#DC2626">F₁</text>
+  <text x="670" y="236" class="font-mono" font-size="11" font-weight="700" fill="#B45309">O</text>
+  <text x="750" y="238" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#DC2626">F₂</text>
+
+  <!-- Object AB at x=510 (u = 150, f = -90 => 1/v = -1/90 - 1/150 = -8/450 => v = -56.25 => image x = 660 - 56 = 604; m = 56.25/150 = 0.375; obj height=72 -> y=148; img height=27 -> y=193) -->
+  <line x1="510" y1="220" x2="510" y2="152" stroke="#0F766E" stroke-width="3.5" marker-end="url(#lObj)"/>
+  <text x="510" y="140" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#0F766E">A</text>
+  <text x="510" y="238" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#0F766E">B</text>
+
+  <!-- Ray 1: Parallel A(510,148) -> Lens(660,148) -> diverges upward along line from F1(570,220) through (660,148) -->
+  <line x1="510" y1="148" x2="656" y2="148" stroke="#DC2626" stroke-width="2" marker-end="url(#lRed)"/>
+  <line x1="660" y1="148" x2="735" y2="88" stroke="#DC2626" stroke-width="2" marker-end="url(#lRed)"/>
+  <line x1="570" y1="220" x2="660" y2="148" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="5,3"/>
+
+  <!-- Ray 2: Straight through O(660,220) -->
+  <line x1="510" y1="148" x2="780" y2="278" stroke="#2563EB" stroke-width="2" marker-end="url(#lBlue)"/>
+
+  <!-- Virtual Upright Image A'B' at x=604, y=220 to 193 -->
+  <line x1="604" y1="220" x2="604" y2="196" stroke="#9333EA" stroke-width="3" stroke-dasharray="4,2" marker-end="url(#lImg)"/>
+  <text x="604" y="186" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#9333EA">A'</text>
+  <text x="604" y="238" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="700" fill="#9333EA">B'</text>
+  <text x="604" y="274" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#7E22CE">অবাস্তব প্রতিবিম্ব</text>
+
+  <!-- Bottom Formula Strip -->
+  <rect x="20" y="356" width="820" height="30" rx="10" fill="#0F172A"/>
+  <text x="430" y="376" text-anchor="middle" class="font-mono" font-size="13" font-weight="700" fill="#93C5FD">
+    লেন্স সমীকরণ: 1/u + 1/v = 1/f   |   লেন্সের ক্ষমতা: P = 1/f(m) = 100/f(cm) D   |   1/f = (μ-1)(1/r₁ - 1/r₂)
+  </text>
+</svg>

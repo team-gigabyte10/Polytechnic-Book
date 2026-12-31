@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="860" height="410" role="img" aria-labelledby="fig9Title fig9Desc">
+  <title id="fig9Title">চিত্র ৮.১: ক্রান্তি কোণ, পূর্ণ অভ্যন্তরীণ প্রতিফলন ও প্রিজমে আলোর প্রতিসরণ</title>
+  <desc id="fig9Desc">বামে ঘন থেকে হালকা মাধ্যমে ক্রান্তি কোণ ও পূর্ণ অভ্যন্তরীণ প্রতিফলন এবং ডানে প্রিজমের মধ্য দিয়ে আলোর প্রতিসরণ ও বিচ্যুতি কোণ।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <marker id="rRed" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#DC2626"/>
+    </marker>
+    <marker id="rBlue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="rTeal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Card -->
+  <rect x="4" y="4" width="852" height="402" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="4" y="4" width="852" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="852" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="856" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="430" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ৮.১: ক্রান্তি কোণ, পূর্ণ অভ্যন্তরীণ প্রতিফলন ও প্রিজমে প্রতিসরণ (TIR &amp; Prism)
+  </text>
+
+  <!-- LEFT PANEL: Critical Angle & TIR -->
+  <rect x="20" y="66" width="404" height="288" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="52" y="76" width="340" height="24" rx="10" fill="#DBEAFE"/>
+  <text x="222" y="92" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#0B4DA2">
+    (ক) ক্রান্তি কোণ (θc) ও পূর্ণ অভ্যন্তরীণ প্রতিফলন (TIR)
+  </text>
+
+  <!-- Air (Top) and Dense Glass/Water (Bottom) -->
+  <rect x="34" y="198" width="376" height="142" rx="8" fill="#DBEAFE" opacity="0.72"/>
+  <line x1="34" y1="198" x2="410" y2="198" stroke="#1E40AF" stroke-width="2.2"/>
+  <text x="50" y="124" class="font-main" font-size="12" font-weight="700" fill="#475569">হালকা মাধ্যম (বায়ু, μ₂ = 1)</text>
+  <text x="50" y="328" class="font-main" font-size="12" font-weight="700" fill="#1E3A8A">ঘন মাধ্যম (কাচ/পানি, μ₁ &gt; μ₂)</text>
+
+  <!-- Light Source O at (110, 300) -->
+  <circle cx="110" cy="300" r="6" fill="#F59E0B" stroke="#B45309" stroke-width="1.5"/>
+  <text x="110" y="318" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#92400E">আলোক উৎস</text>
+
+  <!-- Normal 1 at x=165 (Normal Refraction) -->
+  <line x1="165" y1="130" x2="165" y2="270" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="110" y1="300" x2="163" y2="201" stroke="#0F766E" stroke-width="2" marker-end="url(#rTeal)"/>
+  <line x1="165" y1="198" x2="235" y2="124" stroke="#0F766E" stroke-width="2" marker-end="url(#rTeal)"/>
+  <text x="218" y="142" class="font-main" font-size="10.5" font-weight="700" fill="#0F766E">সাধারণ প্রতিসরণ</text>
+
+  <!-- Normal 2 at x=255 (Critical Angle θc -> grazing 90°) -->
+  <line x1="255" y1="145" x2="255" y2="275" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="110" y1="300" x2="251" y2="200" stroke="#2563EB" stroke-width="2.2" marker-end="url(#rBlue)"/>
+  <line x1="255" y1="198" x2="395" y2="198" stroke="#2563EB" stroke-width="2.5" marker-end="url(#rBlue)"/>
+  <text x="234" y="236" class="font-mono" font-size="11.5" font-weight="700" fill="#1D4ED8">θc</text>
+  <text x="332" y="186" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#1D4ED8">r = 90°</text>
+
+  <!-- Normal 3 at x=335 (TIR: i > θc) -->
+  <line x1="335" y1="158" x2="335" y2="275" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="110" y1="300" x2="331" y2="200" stroke="#DC2626" stroke-width="2.2" marker-end="url(#rRed)"/>
+  <line x1="335" y1="198" x2="398" y2="296" stroke="#DC2626" stroke-width="2.4" marker-end="url(#rRed)"/>
+  <text x="368" y="294" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#B91C1C">পূর্ণ অভ্যন্তরীণ</text>
+  <text x="368" y="308" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#B91C1C">প্রতিফলন</text>
+
+  <!-- RIGHT PANEL: Prism Refraction & Deviation -->
+  <rect x="436" y="66" width="404" height="288" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="468" y="76" width="340" height="24" rx="10" fill="#CCFBF1"/>
+  <text x="638" y="92" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#0F766E">
+    (খ) প্রিজমে প্রতিসরণ ও ন্যূনতম বিচ্যুতি কোণ (δm)
+  </text>
+
+  <!-- Glass Prism Triangle ABC: A(638,118), B(525,316), C(751,316) -->
+  <polygon points="638,118 525,316 751,316" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+  <text x="638" y="112" text-anchor="middle" class="font-mono" font-size="13" font-weight="700" fill="#0369A1">A</text>
+  <text x="514" y="324" text-anchor="end" class="font-mono" font-size="13" font-weight="700" fill="#0369A1">B</text>
+  <text x="762" y="324" text-anchor="start" class="font-mono" font-size="13" font-weight="700" fill="#0369A1">C</text>
+  <text x="638" y="156" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#0369A1">A</text>
+
+  <!-- Normals at Q(574,230) and R(702,230) -->
+  <line x1="534" y1="208" x2="626" y2="260" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="742" y1="208" x2="650" y2="260" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="4,3"/>
+
+  <!-- Incident Ray PQ -> Q(574,230) -->
+  <line x1="464" y1="266" x2="570" y2="231" stroke="#DC2626" stroke-width="2.5" marker-end="url(#rRed)"/>
+  <!-- Inside Prism QR (horizontal at minimum deviation) -->
+  <line x1="574" y1="230" x2="698" y2="230" stroke="#2563EB" stroke-width="2.5" marker-end="url(#rBlue)"/>
+  <!-- Emergent Ray RS from R(702,230) -->
+  <line x1="702" y1="230" x2="812" y2="266" stroke="#DC2626" stroke-width="2.5" marker-end="url(#rRed)"/>
+
+  <!-- Dashed extensions meeting at D(638,209) to show Deviation Angle δ -->
+  <line x1="574" y1="230" x2="684" y2="194" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <line x1="702" y1="230" x2="592" y2="194" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="5,3"/>
+
+  <!-- Angle Labels -->
+  <text x="536" y="236" class="font-mono" font-size="11.5" font-weight="700" fill="#B91C1C">i₁</text>
+  <text x="734" y="236" class="font-mono" font-size="11.5" font-weight="700" fill="#B91C1C">i₂</text>
+  <text x="606" y="224" class="font-mono" font-size="11" font-weight="700" fill="#1D4ED8">r₁</text>
+  <text x="668" y="224" class="font-mono" font-size="11" font-weight="700" fill="#1D4ED8">r₂</text>
+  <text x="638" y="198" text-anchor="middle" class="font-mono" font-size="13" font-weight="700" fill="#DC2626">δ</text>
+  <text x="488" y="282" text-anchor="middle" class="font-main" font-size="10.5" font-weight="700" fill="#B91C1C">আপতিত রশ্মি</text>
+  <text x="790" y="282" text-anchor="middle" class="font-main" font-size="10.5" font-weight="700" fill="#B91C1C">নির্গত রশ্মি</text>
+  <text x="638" y="302" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#0369A1">কাচের প্রিজম (μ)</text>
+
+  <!-- Bottom Formula Strip -->
+  <rect x="20" y="366" width="820" height="30" rx="10" fill="#0F172A"/>
+  <text x="430" y="386" text-anchor="middle" class="font-mono" font-size="13" font-weight="700" fill="#93C5FD">
+    স্নেলের সূত্র: μ = sin(i)/sin(r)   |   sin(θc) = 1/μ   |   প্রিজম: μ = sin[(A+δm)/2] / sin(A/2)
+  </text>
+</svg>

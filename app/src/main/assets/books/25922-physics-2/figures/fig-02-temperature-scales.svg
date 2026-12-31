@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" width="860" height="540" role="img" aria-labelledby="fig2Title fig2Desc">
+  <title id="fig2Title">চিত্র ১.২: সেলসিয়াস, ফারেনহাইট ও কেলভিন স্কেলের তুলনা</title>
+  <desc id="fig2Desc">পানির স্ফুটনাঙ্ক, গলনাঙ্ক, মৌলিক ব্যবধান এবং পরম শূন্য তাপমাত্রায় সেলসিয়াস, ফারেনহাইট ও কেলভিন স্কেলের তুলনামূলক চিত্র।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <linearGradient id="celsiusFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0B4DA2"/>
+    </linearGradient>
+    <linearGradient id="fahrenFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#B91C1C"/>
+    </linearGradient>
+    <linearGradient id="kelvinFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#007B8A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Academic Card -->
+  <rect x="4" y="4" width="852" height="532" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="4" y="4" width="852" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="852" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="856" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="430" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ১.২: সেলসিয়াস, ফারেনহাইট ও কেলভিন স্কেলের তুলনামূলক চিত্র (Temperature Scales)
+  </text>
+
+  <!-- Column Headers -->
+  <rect x="275" y="66" width="144" height="32" rx="10" fill="#DBEAFE"/>
+  <text x="347" y="87" text-anchor="middle" class="font-main" font-size="13.5" font-weight="700" fill="#0B4DA2">সেলসিয়াস (°C)</text>
+
+  <rect x="475" y="66" width="144" height="32" rx="10" fill="#FEE2E2"/>
+  <text x="547" y="87" text-anchor="middle" class="font-main" font-size="13.5" font-weight="700" fill="#B91C1C">ফারেনহাইট (°F)</text>
+
+  <rect x="675" y="66" width="144" height="32" rx="10" fill="#CCFBF1"/>
+  <text x="747" y="87" text-anchor="middle" class="font-main" font-size="13.5" font-weight="700" fill="#0F766E">কেলভিন (K)</text>
+
+  <!-- Horizontal Dashed Reference Lines -->
+  <!-- Steam Point y=145 -->
+  <line x1="28" y1="145" x2="830" y2="145" stroke="#DC2626" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <rect x="24" y="122" width="212" height="44" rx="10" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="130" y="141" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#991B1B">ঊর্ধ্ব স্থিরাঙ্ক (স্ফুটনাঙ্ক)</text>
+  <text x="130" y="158" text-anchor="middle" class="font-main" font-size="11" fill="#B91C1C">Upper Fixed / Steam Point</text>
+
+  <!-- Fundamental Interval Label y=215 -->
+  <rect x="24" y="196" width="212" height="44" rx="10" fill="#FEFCE8" stroke="#FDE68A" stroke-width="1"/>
+  <text x="130" y="215" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#92400E">মৌলিক ব্যবধান</text>
+  <text x="130" y="232" text-anchor="middle" class="font-main" font-size="11" fill="#B45309">Fundamental Interval</text>
+
+  <!-- Ice Point y=290 -->
+  <line x1="28" y1="290" x2="830" y2="290" stroke="#2563EB" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <rect x="24" y="268" width="212" height="44" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="130" y="287" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#1E40AF">নিম্ন স্থিরাঙ্ক (বরফ বিন্দু)</text>
+  <text x="130" y="304" text-anchor="middle" class="font-main" font-size="11" fill="#1D4ED8">Lower Fixed / Ice Point</text>
+
+  <!-- Absolute Zero y=405 -->
+  <line x1="28" y1="405" x2="830" y2="405" stroke="#475569" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <rect x="24" y="383" width="212" height="44" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="130" y="402" text-anchor="middle" class="font-main" font-size="12.5" font-weight="700" fill="#0F172A">পরম শূন্য তাপমাত্রা</text>
+  <text x="130" y="419" text-anchor="middle" class="font-main" font-size="11" fill="#475569">Absolute Zero</text>
+
+  <!-- THERMOMETER 1: CELSIUS (center x=315) -->
+  <rect x="303" y="114" width="24" height="314" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <rect x="309" y="145" width="12" height="283" rx="4" fill="url(#celsiusFill)"/>
+  <circle cx="315" cy="436" r="20" fill="url(#celsiusFill)" stroke="#1E3A8A" stroke-width="2"/>
+  <!-- Ticks -->
+  <line x1="327" y1="145" x2="342" y2="145" stroke="#0B4DA2" stroke-width="2"/>
+  <line x1="327" y1="217" x2="337" y2="217" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="327" y1="290" x2="342" y2="290" stroke="#0B4DA2" stroke-width="2"/>
+  <line x1="327" y1="405" x2="342" y2="405" stroke="#334155" stroke-width="2"/>
+  <!-- Values -->
+  <text x="348" y="149" class="font-mono" font-size="14" font-weight="700" fill="#0B4DA2">100°C</text>
+  <rect x="344" y="204" width="76" height="24" rx="6" fill="#DBEAFE"/>
+  <text x="382" y="220" text-anchor="middle" class="font-main" font-size="11.5" font-weight="700" fill="#1E40AF">১০০ ভাগ</text>
+  <text x="348" y="294" class="font-mono" font-size="14" font-weight="700" fill="#0B4DA2">0°C</text>
+  <text x="348" y="409" class="font-mono" font-size="13" font-weight="700" fill="#334155">-273.15°C</text>
+
+  <!-- THERMOMETER 2: FAHRENHEIT (center x=515) -->
+  <rect x="503" y="114" width="24" height="314" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <rect x="509" y="145" width="12" height="283" rx="4" fill="url(#fahrenFill)"/>
+  <circle cx="515" cy="436" r="20" fill="url(#fahrenFill)" stroke="#991B1B" stroke-width="2"/>
+  <!-- Ticks -->
+  <line x1="527" y1="145" x2="542" y2="145" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="527" y1="217" x2="537" y2="217" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="527" y1="290" x2="542" y2="290" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="527" y1="405" x2="542" y2="405" stroke="#334155" stroke-width="2"/>
+  <!-- Values -->
+  <text x="548" y="149" class="font-mono" font-size="14" font-weight="700" fill="#B91C1C">212°F</text>
+  <rect x="544" y="204" width="76" height="24" rx="6" fill="#FEE2E2"/>
+  <text x="582" y="220" text-anchor="middle" class="font-main" font-size="11.5" font-weight="700" fill="#991B1B">১৮০ ভাগ</text>
+  <text x="548" y="294" class="font-mono" font-size="14" font-weight="700" fill="#B91C1C">32°F</text>
+  <text x="548" y="409" class="font-mono" font-size="13" font-weight="700" fill="#334155">-459.67°F</text>
+
+  <!-- THERMOMETER 3: KELVIN (center x=715) -->
+  <rect x="703" y="114" width="24" height="314" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <rect x="709" y="145" width="12" height="283" rx="4" fill="url(#kelvinFill)"/>
+  <circle cx="715" cy="436" r="20" fill="url(#kelvinFill)" stroke="#115E59" stroke-width="2"/>
+  <!-- Ticks -->
+  <line x1="727" y1="145" x2="742" y2="145" stroke="#0F766E" stroke-width="2"/>
+  <line x1="727" y1="217" x2="737" y2="217" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="727" y1="290" x2="742" y2="290" stroke="#0F766E" stroke-width="2"/>
+  <line x1="727" y1="405" x2="742" y2="405" stroke="#334155" stroke-width="2"/>
+  <!-- Values -->
+  <text x="748" y="149" class="font-mono" font-size="14" font-weight="700" fill="#0F766E">373.15 K</text>
+  <rect x="744" y="204" width="76" height="24" rx="6" fill="#CCFBF1"/>
+  <text x="782" y="220" text-anchor="middle" class="font-main" font-size="11.5" font-weight="700" fill="#115E59">১০০ ভাগ</text>
+  <text x="748" y="294" class="font-mono" font-size="14" font-weight="700" fill="#0F766E">273.15 K</text>
+  <text x="748" y="409" class="font-mono" font-size="14" font-weight="700" fill="#334155">0 K</text>
+
+  <!-- Bottom Conversion Formula Strip -->
+  <rect x="24" y="474" width="812" height="44" rx="12" fill="#0F172A"/>
+  <text x="430" y="501" text-anchor="middle" class="font-mono" font-size="15" font-weight="700" fill="#93C5FD">
+    C / 5  =  (F - 32) / 9  =  (K - 273) / 5    |    ΔC : ΔF : ΔK  =  5 : 9 : 5
+  </text>
+</svg>

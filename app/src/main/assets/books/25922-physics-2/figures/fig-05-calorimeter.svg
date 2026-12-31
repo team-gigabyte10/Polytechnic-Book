@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" role="img" aria-labelledby="fig5Title fig5Desc">
+  <title id="fig5Title">চিত্র ৪.১: তামার ক্যালরিমিটারের প্রস্থচ্ছেদ</title>
+  <desc id="fig5Desc">বহিঃআবরণ, তাপ কুপরিবাহী স্তর, তামার অভ্যন্তরীণ পাত্র, তরল, আলোড়ক (Stirrer) ও থার্মোমিটারসহ একটি আদর্শ ক্যালরিমিটারের গঠন।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <linearGradient id="waterFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="copperWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <marker id="dotPtr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#0B4DA2"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="4" y="4" width="832" height="412" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="4" y="4" width="832" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="832" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="836" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="420" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ৪.১: তামার ক্যালরিমিটারের প্রস্থচ্ছেদ ও গঠন (Cross-Section of a Calorimeter)
+  </text>
+
+  <!-- Outer Wooden / Metallic Jacket -->
+  <rect x="280" y="138" width="260" height="224" rx="10" fill="#E2E8F0" stroke="#475569" stroke-width="2.5"/>
+  <!-- Insulating Material (Felt / Cotton / Air Gap) -->
+  <rect x="292" y="150" width="236" height="200" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,3"/>
+
+  <!-- Wooden Support Ring -->
+  <rect x="330" y="322" width="160" height="28" rx="4" fill="#A16207"/>
+
+  <!-- Inner Copper Vessel -->
+  <rect x="320" y="150" width="180" height="176" rx="6" fill="#FFFFFF" stroke="url(#copperWall)" stroke-width="6"/>
+  <!-- Liquid inside Calorimeter -->
+  <rect x="324" y="218" width="172" height="104" fill="url(#waterFill)" opacity="0.86"/>
+  <!-- Heated Solid dropped in liquid -->
+  <circle cx="432" cy="288" r="18" fill="#EF4444" stroke="#991B1B" stroke-width="2"/>
+  <text x="432" y="292" text-anchor="middle" class="font-main" font-size="10.5" font-weight="700" fill="#FFFFFF">বস্তু</text>
+
+  <!-- Insulating Lid -->
+  <rect x="272" y="130" width="276" height="16" rx="6" fill="#78350F" stroke="#451A03" stroke-width="1.5"/>
+
+  <!-- Thermometer Passing Through Lid -->
+  <rect x="372" y="70" width="12" height="218" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.8"/>
+  <rect x="376" y="154" width="4" height="130" fill="#DC2626"/>
+  <circle cx="378" cy="286" r="8" fill="#DC2626" stroke="#991B1B" stroke-width="1.2"/>
+
+  <!-- Copper Stirrer -->
+  <line x1="454" y1="84" x2="454" y2="302" stroke="#B45309" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="454" cy="302" rx="22" ry="6" fill="none" stroke="#B45309" stroke-width="3.5"/>
+  <rect x="444" y="72" width="20" height="14" rx="4" fill="#92400E"/>
+
+  <!-- Left Labels & Pointers -->
+  <text x="24" y="96" class="font-main" font-size="13" font-weight="700" fill="#0B4DA2">থার্মোমিটার (Thermometer)</text>
+  <line x1="196" y1="92" x2="366" y2="92" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <text x="24" y="142" class="font-main" font-size="13" font-weight="700" fill="#78350F">কুপরিবাহী ঢাকনা (Insulating Lid)</text>
+  <line x1="224" y1="138" x2="268" y2="138" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <text x="24" y="210" class="font-main" font-size="13" font-weight="700" fill="#334155">বহিঃআবরণ (Outer Jacket)</text>
+  <line x1="195" y1="206" x2="275" y2="206" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <text x="24" y="274" class="font-main" font-size="13" font-weight="700" fill="#B45309">তাপ নিরোধক স্তর (তুলা/ফেল্ট)</text>
+  <line x1="208" y1="270" x2="300" y2="270" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <text x="24" y="340" class="font-main" font-size="13" font-weight="700" fill="#78350F">কাঠের অন্তরক ব্লক (Wood Stand)</text>
+  <line x1="230" y1="336" x2="326" y2="336" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <!-- Right Labels & Pointers -->
+  <text x="580" y="96" class="font-main" font-size="13" font-weight="700" fill="#B45309">তামার আলোড়ক (Stirrer)</text>
+  <line x1="574" y1="92" x2="466" y2="92" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <text x="580" y="185" class="font-main" font-size="13" font-weight="700" fill="#B45309">তামার পাত্র (Copper Vessel)</text>
+  <line x1="574" y1="181" x2="506" y2="181" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <text x="580" y="246" class="font-main" font-size="13" font-weight="700" fill="#1D4ED8">পানি / তরল (Water / Liquid)</text>
+  <line x1="574" y1="242" x2="492" y2="242" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <text x="580" y="294" class="font-main" font-size="13" font-weight="700" fill="#DC2626">উত্তপ্ত কঠিন বস্তু (Hot Solid)</text>
+  <line x1="574" y1="290" x2="454" y2="290" stroke="#0B4DA2" stroke-width="1.5" marker-end="url(#dotPtr)"/>
+
+  <!-- Bottom Principle Strip -->
+  <rect x="24" y="372" width="792" height="32" rx="10" fill="#0F172A"/>
+  <text x="420" y="393" text-anchor="middle" class="font-main" font-size="13.5" font-weight="700" fill="#93C5FD">
+    ক্যালরিমিতির মূলনীতি: উত্তপ্ত বস্তু কর্তৃক বর্জিত তাপ = ক্যালরিমিটার ও পানি কর্তৃক গৃহীত তাপ
+  </text>
+</svg>
