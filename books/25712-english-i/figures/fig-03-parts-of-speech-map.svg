@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420">
+  <rect width="820" height="420" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#1E40AF"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">Functional Map of the 8 Parts of Speech</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">Identify Word Classes by Role &amp; Position in a Sentence</text>
+
+  <!-- Row 1: Core Content Words -->
+  <rect x="28" y="84" width="182" height="122" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="119" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">1. NOUN (বিশেষ্য)</text>
+  <text x="119" y="130" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Names person, place,</text>
+  <text x="119" y="148" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">thing, or quality</text>
+  <text x="119" y="178" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#2563EB">circuit, honesty, Dhaka</text>
+  <text x="119" y="196" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Suffix: -tion, -ment, -ness</text>
+
+  <rect x="222" y="84" width="182" height="122" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="313" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">2. PRONOUN (সর্বনাম)</text>
+  <text x="313" y="130" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Replaces a noun</text>
+  <text x="313" y="148" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">to avoid repetition</text>
+  <text x="313" y="178" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#059669">he, they, it, who, which</text>
+  <text x="313" y="196" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Subject / Object / Relative</text>
+
+  <rect x="416" y="84" width="182" height="122" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="507" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400E">3. ADJECTIVE (বিশেষণ)</text>
+  <text x="507" y="130" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Modifies / describes</text>
+  <text x="507" y="148" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">a Noun or Pronoun</text>
+  <text x="507" y="178" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#D97706">skilled, digital, clean</text>
+  <text x="507" y="196" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Suffix: -ful, -ous, -al, -ive</text>
+
+  <rect x="610" y="84" width="182" height="122" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="701" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#991B1B">4. VERB (ক্রিয়া)</text>
+  <text x="701" y="130" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Expresses action,</text>
+  <text x="701" y="148" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">event, or state</text>
+  <text x="701" y="178" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#DC2626">design, build, is, must</text>
+  <text x="701" y="196" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Heart of every clause</text>
+
+  <!-- Row 2: Modifiers & Connectors -->
+  <rect x="28" y="222" width="182" height="122" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <text x="119" y="246" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#5B21B6">5. ADVERB (ক্রিয়া-বিশেষণ)</text>
+  <text x="119" y="268" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Modifies Verb, Adj,</text>
+  <text x="119" y="286" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">or another Adverb</text>
+  <text x="119" y="316" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#7C3AED">carefully, very, always</text>
+  <text x="119" y="334" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Order: Manner-Place-Time</text>
+
+  <rect x="222" y="222" width="182" height="122" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+  <text x="313" y="246" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#115E59">6. PREPOSITION</text>
+  <text x="313" y="268" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Links Noun/Pronoun</text>
+  <text x="313" y="286" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">to time/place/relation</text>
+  <text x="313" y="316" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0D9488">in, on, at, under, with</text>
+  <text x="313" y="334" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Followed by Noun / V-ing</text>
+
+  <rect x="416" y="222" width="182" height="122" rx="12" fill="#FDF2F8" stroke="#DB2777" stroke-width="1.8"/>
+  <text x="507" y="246" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#9D174D">7. CONJUNCTION</text>
+  <text x="507" y="268" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Joins words, phrases,</text>
+  <text x="507" y="286" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">or clauses together</text>
+  <text x="507" y="316" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#DB2777">and, but, because, if</text>
+  <text x="507" y="334" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Coordinating / Subordinating</text>
+
+  <rect x="610" y="222" width="182" height="122" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="1.8"/>
+  <text x="701" y="246" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#334155">8. INTERJECTION</text>
+  <text x="701" y="268" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Expresses sudden</text>
+  <text x="701" y="286" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">emotion or exclamation</text>
+  <text x="701" y="316" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#475569">Bravo! Alas! Hurrah!</text>
+  <text x="701" y="334" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#64748B">Ends with ! mark</text>
+
+  <!-- Bottom Cloze Formula -->
+  <rect x="28" y="362" width="764" height="40" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="410" y="387" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">Cloze Shortcut: Article + [Adverb] + [Adjective] + [Noun]   |   Example: "a [highly] [efficient] [engine]"</text>
+</svg>

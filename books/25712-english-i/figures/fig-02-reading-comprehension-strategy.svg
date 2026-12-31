@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <rect width="820" height="380" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#0F172A"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">4-Step Reading Comprehension &amp; Summary Writing Strategy</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#94A3B8">Master Part A (15 Marks) in Any Seen or Unseen BTEB Exam Passage</text>
+
+  <!-- Step 1 -->
+  <rect x="28" y="90" width="174" height="190" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="115" cy="122" r="20" fill="#2563EB"/>
+  <text x="115" y="128" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">1</text>
+  <text x="115" y="162" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">Skim First</text>
+  <text x="115" y="186" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Read rapidly once to</text>
+  <text x="115" y="204" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">grasp central theme</text>
+  <text x="115" y="222" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">&amp; author's tone</text>
+  <text x="115" y="260" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1D4ED8">মূলভাব বোঝা (২ মিনিট)</text>
+
+  <line x1="204" y1="185" x2="224" y2="185" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="224,179 234,185 224,191" fill="#2563EB"/>
+
+  <!-- Step 2 -->
+  <rect x="234" y="90" width="174" height="190" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+  <circle cx="321" cy="122" r="20" fill="#0D9488"/>
+  <text x="321" y="128" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">2</text>
+  <text x="321" y="162" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#115E59">Scan Keywords</text>
+  <text x="321" y="186" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Read questions first,</text>
+  <text x="321" y="204" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">then locate dates,</text>
+  <text x="321" y="222" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">names &amp; causes</text>
+  <text x="321" y="260" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0F766E">তথ্য ও শব্দ খুঁজে বের করা</text>
+
+  <line x1="410" y1="185" x2="430" y2="185" stroke="#0D9488" stroke-width="2.5"/>
+  <polygon points="430,179 440,185 430,191" fill="#0D9488"/>
+
+  <!-- Step 3 -->
+  <rect x="440" y="90" width="174" height="190" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <circle cx="527" cy="122" r="20" fill="#D97706"/>
+  <text x="527" y="128" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">3</text>
+  <text x="527" y="162" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400E">Paraphrase Q&amp;A</text>
+  <text x="527" y="186" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Match question tense</text>
+  <text x="527" y="204" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">&amp; answer concisely in</text>
+  <text x="527" y="222" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">your own clear words</text>
+  <text x="527" y="260" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#B45309">নিজের ভাষায় সঠিক উত্তর</text>
+
+  <line x1="616" y1="185" x2="636" y2="185" stroke="#D97706" stroke-width="2.5"/>
+  <polygon points="636,179 646,185 636,191" fill="#D97706"/>
+
+  <!-- Step 4 -->
+  <rect x="646" y="90" width="146" height="190" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <circle cx="719" cy="122" r="20" fill="#7C3AED"/>
+  <text x="719" y="128" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">4</text>
+  <text x="719" y="162" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#5B21B6">1/3 Summary</text>
+  <text x="719" y="186" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Keep main points,</text>
+  <text x="719" y="204" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">drop examples &amp;</text>
+  <text x="719" y="222" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">never copy verbatim</text>
+  <text x="719" y="260" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#6D28D9">এক-তৃতীয়াংশ সারমর্ম</text>
+
+  <!-- Golden Rule Footer -->
+  <rect x="28" y="302" width="764" height="54" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="410" y="324" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Context Clue Rule for Vocabulary: Never panic on an unknown word!</text>
+  <text x="410" y="344" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Check surrounding contrast words (but, although), examples (such as), and prefixes/suffixes (un-, -less, -tion) to deduce meaning.</text>
+</svg>
