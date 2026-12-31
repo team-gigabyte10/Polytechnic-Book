@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410">
+  <rect x="8" y="8" width="784" height="394" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#065F46"/>
+  <rect x="8" y="46" width="784" height="16" fill="#065F46"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Rectifier Waveforms: AC Input vs Half-Wave vs Bridge DC</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#A7F3D0" text-anchor="middle">Half-Wave Efficiency: 40.6% (1 Diode)  |  Full-Wave Bridge Efficiency: 81.2% (4 Diodes)</text>
+
+  <!-- 1. AC Input -->
+  <rect x="34" y="80" width="732" height="88" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="52" y="106" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">1. AC Input (50 Hz)</text>
+  <line x1="230" y1="126" x2="730" y2="126" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="M 230 126 Q 270 82 310 126 Q 350 170 390 126 Q 430 82 470 126 Q 510 170 550 126 Q 590 82 630 126 Q 670 170 710 126" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <text x="130" y="132" font-family="Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Alternating (+ and -)</text>
+
+  <!-- 2. Half-Wave Output -->
+  <rect x="34" y="182" width="732" height="88" rx="10" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="52" y="208" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E">2. Half-Wave Output</text>
+  <text x="52" y="228" font-family="Arial, sans-serif" font-size="11" fill="#78350F">1 Diode | η = 40.6% | f_out = f_in</text>
+  <line x1="230" y1="246" x2="730" y2="246" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="M 230 246 Q 270 196 310 246 L 390 246 Q 430 196 470 246 L 550 246 Q 590 196 630 246 L 710 246" fill="none" stroke="#D97706" stroke-width="3"/>
+
+  <!-- 3. Bridge Full-Wave + Filter -->
+  <rect x="34" y="284" width="732" height="98" rx="10" fill="#ECFDF5" stroke="#10B981"/>
+  <text x="52" y="310" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46">3. Full-Wave Bridge Output</text>
+  <text x="52" y="330" font-family="Arial, sans-serif" font-size="11" fill="#047857">4 Diodes | η = 81.2% | f_out = 2f_in</text>
+  <text x="52" y="350" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#DC2626">Dashed Red: With Capacitor Filter</text>
+  <line x1="230" y1="354" x2="730" y2="354" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="M 230 354 Q 270 302 310 354 Q 350 302 390 354 Q 430 302 470 354 Q 510 302 550 354 Q 590 302 630 354 Q 670 302 710 354" fill="none" stroke="#059669" stroke-width="3"/>
+  <path d="M 270 306 L 348 318 L 350 306 L 428 318 L 430 306 L 508 318 L 510 306 L 588 318 L 590 306 L 668 318" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="5,3"/>
+</svg>

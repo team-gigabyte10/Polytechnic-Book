@@ -1,0 +1,99 @@
+{
+  "id": "26811",
+  "code": "26811",
+  "title": "বেসিক ইলেকট্রনিক্স (Basic Electronics)",
+  "englishTitle": "Basic Electronics",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST",
+    "ET",
+    "ENT",
+    "CT",
+    "MT",
+    "PT",
+    "RAC",
+    "AMT",
+    "TXT"
+  ],
+  "semester": "2nd Semester (CST, ET, MT, RAC) / 1st-3rd Semester (Other Techs)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "basic-electronics-26811-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: ইলেকট্রনিক কম্পোনেন্ট ও সোল্ডারিং (Components & Soldering)",
+      "file": "chapters/01-electronic-components-and-soldering.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: সেমিকন্ডাক্টর পদার্থবিজ্ঞান (Semiconductor Physics)",
+      "file": "chapters/02-semiconductor-physics.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: পি-এন জাংশন ডায়োড ও বায়াসিং (PN Junction Diode & Biasing)",
+      "file": "chapters/03-pn-junction-diode-and-biasing.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: বিশেষ ডায়োড ও অপটোইলেকট্রনিক্স (Special Diodes & Optoelectronics)",
+      "file": "chapters/04-special-diodes-and-optoelectronics.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: রেক্টিফায়ার ও ফিল্টার সার্কিট (Rectifiers & Filter Circuits)",
+      "file": "chapters/05-rectifiers-and-filter-circuits.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: বাইপোলার জাংশন ট্রানজিস্টর - BJT (Bipolar Junction Transistor)",
+      "file": "chapters/06-bipolar-junction-transistor-bjt.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: অ্যামপ্লিফায়ার ও মৌলিক লজিক গেট (Amplifiers & Basic Logic Gates)",
+      "file": "chapters/07-amplifiers-and-basic-logic-gates.md",
+      "status": "published"
+    },
+    {
+      "id": "08",
+      "number": 8,
+      "title": "অধ্যায় ৮: ব্যবহারিক ও বোর্ড মডেল প্রশ্নোত্তর (Practicals & Model Questions)",
+      "file": "chapters/08-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

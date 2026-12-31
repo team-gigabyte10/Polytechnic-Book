@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390">
+  <rect x="8" y="8" width="784" height="374" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#1E293B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#1E293B"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Bipolar Junction Transistor (BJT): NPN &amp; PNP Symbols</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">I_E = I_B + I_C  |  β = α / (1 - α)  |  Active Mode: E-B Forward, C-B Reverse</text>
+
+  <!-- NPN Symbol -->
+  <rect x="34" y="82" width="356" height="278" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="212" y="108" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">NPN Transistor</text>
+  <circle cx="212" cy="185" r="46" fill="#FFFFFF" stroke="#1E40AF" stroke-width="2.5"/>
+  <!-- Base bar -->
+  <line x1="196" y1="158" x2="196" y2="212" stroke="#0F172A" stroke-width="4"/>
+  <line x1="145" y1="185" x2="196" y2="185" stroke="#0F172A" stroke-width="2.5"/>
+  <!-- Collector -->
+  <line x1="196" y1="170" x2="240" y2="145" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="240" y1="145" x2="240" y2="125" stroke="#0F172A" stroke-width="2.5"/>
+  <!-- Emitter with outward arrow -->
+  <line x1="196" y1="200" x2="240" y2="225" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="236,216 244,227 230,226" fill="#DC2626"/>
+  <line x1="240" y1="225" x2="240" y2="245" stroke="#0F172A" stroke-width="2.5"/>
+
+  <text x="135" y="189" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="end">B</text>
+  <text x="252" y="140" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">C</text>
+  <text x="252" y="242" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626">E (Out)</text>
+
+  <text x="212" y="280" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Arrow points OUT from Base to Emitter</text>
+  <text x="212" y="304" font-family="Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Majority Carriers: Electrons</text>
+  <text x="212" y="326" font-family="Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Most widely used (faster switching)</text>
+
+  <!-- PNP Symbol -->
+  <rect x="410" y="82" width="356" height="278" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="588" y="108" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">PNP Transistor</text>
+  <circle cx="588" cy="185" r="46" fill="#FFFFFF" stroke="#065F46" stroke-width="2.5"/>
+  <!-- Base bar -->
+  <line x1="572" y1="158" x2="572" y2="212" stroke="#0F172A" stroke-width="4"/>
+  <line x1="521" y1="185" x2="572" y2="185" stroke="#0F172A" stroke-width="2.5"/>
+  <!-- Collector -->
+  <line x1="572" y1="200" x2="616" y2="225" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="616" y1="225" x2="616" y2="245" stroke="#0F172A" stroke-width="2.5"/>
+  <!-- Emitter with inward arrow -->
+  <line x1="616" y1="145" x2="572" y2="170" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="579,159 572,170 585,169" fill="#059669"/>
+  <line x1="616" y1="125" x2="616" y2="145" stroke="#0F172A" stroke-width="2.5"/>
+
+  <text x="511" y="189" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="end">B</text>
+  <text x="628" y="140" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669">E (In)</text>
+  <text x="628" y="242" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">C</text>
+
+  <text x="588" y="280" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Arrow points IN from Emitter to Base</text>
+  <text x="588" y="304" font-family="Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Majority Carriers: Holes</text>
+  <text x="588" y="326" font-family="Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Commonly paired with NPN in push-pull</text>
+</svg>
