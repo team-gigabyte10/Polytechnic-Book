@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F766E"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F766E"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Three-Schema Architecture, SQL Sub-Languages &amp; DBA</text>
+
+  <!-- Left: 3-Schema Architecture -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#115E59" text-anchor="middle">3-Schema Architecture</text>
+
+  <rect x="55" y="130" width="300" height="65" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="205" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. External / View Level</text>
+  <text x="205" y="175" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">End-user views (Hides irrelevant tables)</text>
+
+  <line x1="205" y1="195" x2="205" y2="215" stroke="#334155" stroke-width="2"/>
+  <rect x="55" y="215" width="300" height="72" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="205" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">2. Conceptual / Logical Level</text>
+  <text x="205" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Tables, Columns, Relationships &amp; Constraints</text>
+
+  <line x1="205" y1="287" x2="205" y2="307" stroke="#334155" stroke-width="2"/>
+  <rect x="55" y="307" width="300" height="72" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="205" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">3. Internal / Physical Level</text>
+  <text x="205" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Disk storage blocks, B+ Trees &amp; Indexes</text>
+
+  <!-- Right: SQL Languages & DBA -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">SQL Languages &amp; DBA Roles</text>
+
+  <rect x="425" y="128" width="325" height="45" rx="6" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="587" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="middle">DDL: CREATE, ALTER, DROP, TRUNCATE</text>
+
+  <rect x="425" y="182" width="325" height="45" rx="6" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="587" y="209" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">DML: SELECT, INSERT, UPDATE, DELETE</text>
+
+  <rect x="425" y="236" width="325" height="45" rx="6" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="587" y="263" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">DCL: GRANT, REVOKE (Permissions)</text>
+
+  <rect x="425" y="290" width="325" height="45" rx="6" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="587" y="317" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle">TCL: COMMIT, ROLLBACK, SAVEPOINT</text>
+
+  <rect x="425" y="344" width="325" height="52" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="587" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle">DBA: Schema, Security, Backup &amp; Tuning</text>
+  <text x="587" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Manages overall database reliability</text>
+</svg>

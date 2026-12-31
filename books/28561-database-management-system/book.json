@@ -1,0 +1,84 @@
+{
+  "id": "28561",
+  "code": "28561",
+  "title": "ডেটাবেস ম্যানেজমেন্ট সিস্টেম (Database Management System)",
+  "englishTitle": "Database Management System",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "6th Semester",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "database-management-system-28561-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: DBMS পরিচিতি, আর্কিটেকচার ও ভাষা (DBMS Intro, Architecture & DBA)",
+      "file": "chapters/01-dbms-intro-languages-and-dba.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: ER ডায়াগ্রাম, কী ও রিলেশনাল অ্যালজেব্রা (ER Model, Keys & Algebra)",
+      "file": "chapters/02-er-model-keys-and-relational-algebra.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: SQL কুয়েরি, জয়েন, ভিউ ও PL/SQL (SQL, Joins & PL/SQL)",
+      "file": "chapters/03-sql-joins-views-and-plsql.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: নরমালাইজেশন ও ডেটা ইন্টিগ্রিটি (Normalization & Data Integrity)",
+      "file": "chapters/04-normalization-and-integrity.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: ট্রানজেকশন, ACID ও কনকারেন্সি কন্ট্রোল (Transactions & ACID)",
+      "file": "chapters/05-transactions-acid-and-concurrency.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: স্টোরেজ, RAID ও ডেটাবেস আর্কিটেকচার (Storage, RAID & Architecture)",
+      "file": "chapters/06-storage-raid-and-db-architecture.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক ল্যাব ও মডেল প্রশ্নাবলি (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}
