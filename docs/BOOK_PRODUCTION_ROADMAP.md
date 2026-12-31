@@ -16,16 +16,16 @@ Master operational roadmap for sequentially authoring, illustrating (SVG), valid
 | :--- | :---: |
 | Total Curriculum Subject Rows (10 Technologies x 8 Semesters) | `513` |
 | **Unique Non-Practical Books to Create (`Theory` / `Theory & Practical`)** | **`204`** |
-| Completed & App-Integrated (`v1.0.0`) | `28` (`25711`, `25712`, `25911`, `25912`, `26711`, `25721`, `25722`, `25913`, `26811`, `28521`, `25811`, `25922`, `26831`, `28531`, `28533`, `25831`, `26841`, `28541`, `28542`, `28543`, `28544`, `29041`, `25841`, `28551`, `28552`, `28553`, `28554`, `28555`) |
-| Remaining Books in Queue | `174` (`2` skipped: `25921`, `25931`) |
+| Completed & App-Integrated (`v1.0.0`) | `29` (`25711`, `25712`, `25911`, `25912`, `26711`, `25721`, `25722`, `25913`, `26811`, `28521`, `25811`, `25922`, `26831`, `28531`, `28533`, `25831`, `26841`, `28541`, `28542`, `28543`, `28544`, `29041`, `25841`, `28551`, `28552`, `28553`, `28554`, `28555`, `25851`) |
+| Remaining Books in Queue | `173` (`2` skipped: `25921`, `25931`) |
 | Intentionally Skipped Practical-Only Subjects | `43` |
-| **Next Book in Sequence** | **`#031 -- 25851 Principles of Marketing` (CST 6th Semester)** |
+| **Next Book in Sequence** | **`#032 -- 25852 Industrial Management` (CST 6th Semester)** |
 
 ### Phase Overview by Technology
 
 | Phase | Technology (First Appearance) | Short | New Unique Books | Completed | Remaining |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 28 | 12 |
+| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 29 | 11 |
 | Phase 2 | Electrical Technology (Code: 67) | `ET` | 22 | 0 | 22 |
 | Phase 3 | Electronics Technology (Code: 68) | `ENT` | 13 | 0 | 13 |
 | Phase 4 | Civil Technology (Code: 64) | `CT` | 25 | 0 | 25 |
@@ -83,7 +83,7 @@ Whenever you start a new session to build the next book(s), simply use:
 
 Ordered strictly from [`docs/POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md:L115`](POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md#51-computer-science--technology-code-85) downward, skipping all practical-only subjects and deduplicating shared codes on their first appearance.
 
-### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 28 done)
+### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 29 done)
 
 #### 1st Semester
 | Status | Seq | Code | Subject Name | Type | Shared Across | Target Folder |
@@ -138,7 +138,7 @@ Ordered strictly from [`docs/POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md:L115`](POL
 #### 6th Semester
 | Status | Seq | Code | Subject Name | Type | Shared Across | Target Folder |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| [ ] Pending | `#031` | `25851` | Principles of Marketing | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/25851-principles-of-marketing/` |
+| [x] Done (`v1.0.0`) | `#031` | `25851` | Principles of Marketing | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | [`books/25851-principles-of-marketing/`](../books/25851-principles-of-marketing/book.json) |
 | [ ] Pending | `#032` | `25852` | Industrial Management | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/25852-industrial-management/` |
 | [ ] Pending | `#033` | `28561` | Database Management System | Theory & Practical | CST | `books/28561-database-management-system/` |
 | [ ] Pending | `#034` | `28562` | Computer Networking | Theory & Practical | CST | `books/28562-computer-networking/` |
