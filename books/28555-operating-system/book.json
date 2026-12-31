@@ -1,0 +1,84 @@
+{
+  "id": "28555",
+  "code": "28555",
+  "title": "অপারেটিং সিস্টেম (Operating System)",
+  "englishTitle": "Operating System",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "5th Semester",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "operating-system-28555-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: অপারেটিং সিস্টেম পরিচিতি ও কাঠামো (OS Introduction & Structures)",
+      "file": "chapters/01-os-introduction-and-structures.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: প্রসেস ম্যানেজমেন্ট ও CPU শিডিউলিং (Process & CPU Scheduling)",
+      "file": "chapters/02-process-and-cpu-scheduling.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: প্রসেস সিনক্রোনাইজেশন ও ডেডলক (Synchronization & Deadlock)",
+      "file": "chapters/03-synchronization-and-deadlock.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: মেমোরি ম্যানেজমেন্ট ও ভার্চুয়াল মেমোরি (Memory & Virtual Memory)",
+      "file": "chapters/04-memory-management-and-virtual-memory.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: ফাইল সিস্টেম ও ডিস্ক শিডিউলিং (File System & Disk Scheduling)",
+      "file": "chapters/05-file-system-and-disk-scheduling.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: OS নিরাপত্তা, সুরক্ষা ও লিনাক্স শেল (Security & Linux Shell)",
+      "file": "chapters/06-protection-security-and-linux.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক ল্যাব ও মডেল প্রশ্নাবলি (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

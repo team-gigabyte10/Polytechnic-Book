@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F766E"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F766E"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">OS Types, User vs Kernel Mode &amp; System Calls</text>
+
+  <!-- Left: OS Types -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#115E59" text-anchor="middle">5 Major Types of Operating Systems</text>
+
+  <rect x="50" y="126" width="310" height="48" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="205" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F766E" text-anchor="middle">1. Batch OS</text>
+  <text x="205" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Groups similar jobs; no direct user interaction</text>
+
+  <rect x="50" y="182" width="310" height="48" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="205" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F766E" text-anchor="middle">2. Multiprogrammed OS</text>
+  <text x="205" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Keeps multiple jobs in RAM to maximize CPU use</text>
+
+  <rect x="50" y="238" width="310" height="48" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="205" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">3. Time-Sharing / Multitasking OS</text>
+  <text x="205" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Fast CPU switching (Linux, Windows, macOS)</text>
+
+  <rect x="50" y="294" width="310" height="48" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="205" y="314" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F766E" text-anchor="middle">4. Real-Time OS (RTOS)</text>
+  <text x="205" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Strict time deadlines (Robotics, Medical, Flight)</text>
+
+  <rect x="50" y="350" width="310" height="48" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="205" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F766E" text-anchor="middle">5. Distributed OS</text>
+  <text x="205" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Networked nodes act as a single system</text>
+
+  <!-- Right: User Mode -> Kernel Mode -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">System Call &amp; Kernel Architecture</text>
+
+  <rect x="435" y="130" width="305" height="65" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="587" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">User Mode (Applications)</text>
+  <text x="587" y="177" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Calls open(), read(), fork() -&gt; Trap</text>
+
+  <line x1="587" y1="195" x2="587" y2="225" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="587,233 580,221 594,221" fill="#1E293B"/>
+
+  <rect x="435" y="233" width="305" height="75" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="587" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">Kernel Mode (OS Core)</text>
+  <text x="587" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Monolithic (Linux) vs Microkernel (Modular)</text>
+  <text x="587" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Executes privileged hardware instructions</text>
+
+  <rect x="435" y="328" width="305" height="65" rx="8" fill="#E2E8F0" stroke="#475569"/>
+  <text x="587" y="355" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Hardware Layer</text>
+  <text x="587" y="375" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">CPU, RAM, Disk, Network Interface</text>
+</svg>
