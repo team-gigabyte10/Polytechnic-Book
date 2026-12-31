@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#4338CA"/>
+  <rect x="0" y="42" width="800" height="16" fill="#4338CA"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ER Diagram Symbols, Database Keys &amp; Relational Algebra</text>
+
+  <!-- Top: ER Diagram Example -->
+  <rect x="30" y="78" width="740" height="145" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#312E81" text-anchor="middle">Entity-Relationship (ER) Model Notation</text>
+
+  <rect x="65" y="135" width="135" height="50" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="132" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">STUDENT</text>
+
+  <line x1="200" y1="160" x2="320" y2="160" stroke="#1E293B" stroke-width="2"/>
+  <text x="255" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">N</text>
+
+  <polygon points="400,122 480,160 400,198 320,160" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="400" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">Belongs To</text>
+
+  <line x1="480" y1="160" x2="600" y2="160" stroke="#1E293B" stroke-width="2"/>
+  <text x="540" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">1</text>
+
+  <rect x="600" y="135" width="140" height="50" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="670" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">DEPARTMENT</text>
+
+  <!-- Bottom Left: Keys -->
+  <rect x="30" y="240" width="360" height="180" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="210" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">RDBMS Keys Hierarchy</text>
+  <text x="210" y="296" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Super Key: Any unique column combination</text>
+  <text x="210" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Candidate Key: Minimal Super Key</text>
+  <text x="210" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">• Primary Key: Chosen Unique &amp; NOT NULL</text>
+  <text x="210" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">• Foreign Key: Links to Parent Primary Key</text>
+
+  <!-- Bottom Right: Relational Algebra -->
+  <rect x="410" y="240" width="360" height="180" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="590" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">Relational Algebra Operators</text>
+  <text x="590" y="296" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Select (sigma): Filters Rows</text>
+  <text x="590" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Project (pi): Selects Columns</text>
+  <text x="590" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Union (U), Difference (-), Cartesian (x)</text>
+  <text x="590" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">• Join (bowtie): Combines Related Tables</text>
+</svg>

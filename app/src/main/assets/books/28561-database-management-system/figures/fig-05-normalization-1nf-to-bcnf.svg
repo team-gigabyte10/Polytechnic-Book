@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#047857"/>
+  <rect x="0" y="42" width="800" height="16" fill="#047857"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Database Normalization (1NF to BCNF) &amp; Integrity</text>
+
+  <!-- 4 Normalization Steps -->
+  <rect x="35" y="80" width="170" height="185" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="120" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">1NF</text>
+  <text x="120" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Atomic Values</text>
+  <text x="120" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Each cell holds</text>
+  <text x="120" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">single value only;</text>
+  <text x="120" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">no repeating groups</text>
+
+  <line x1="208" y1="172" x2="220" y2="172" stroke="#1E293B" stroke-width="2"/>
+
+  <rect x="222" y="80" width="170" height="185" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="307" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">2NF</text>
+  <text x="307" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">No Partial Dep.</text>
+  <text x="307" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Must be in 1NF +</text>
+  <text x="307" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">non-key depends on</text>
+  <text x="307" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">full Primary Key</text>
+
+  <line x1="395" y1="172" x2="407" y2="172" stroke="#1E293B" stroke-width="2"/>
+
+  <rect x="408" y="80" width="170" height="185" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="493" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#92400E" text-anchor="middle">3NF</text>
+  <text x="493" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">No Transitive Dep.</text>
+  <text x="493" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Must be in 2NF +</text>
+  <text x="493" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">no A -&gt; B -&gt; C</text>
+  <text x="493" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">between non-keys</text>
+
+  <line x1="581" y1="172" x2="593" y2="172" stroke="#1E293B" stroke-width="2"/>
+
+  <rect x="595" y="80" width="170" height="185" rx="10" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="680" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#5B21B6" text-anchor="middle">BCNF</text>
+  <text x="680" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Stronger 3NF</text>
+  <text x="680" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">For every X -&gt; Y,</text>
+  <text x="680" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">X must be a</text>
+  <text x="680" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="middle">Super Key</text>
+
+  <!-- Bottom: Anomalies & Integrity -->
+  <rect x="35" y="285" width="730" height="135" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="400" y="314" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Why Normalize? Eliminating Anomalies &amp; Enforcing Integrity</text>
+  <text x="400" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#991B1B" text-anchor="middle">• Prevents Insertion, Update &amp; Deletion Anomalies caused by Redundancy</text>
+  <text x="400" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#065F46" text-anchor="middle">• Entity Integrity (PK != NULL)  |  Referential Integrity (FK matches Parent PK)</text>
+  <text x="400" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E40AF" text-anchor="middle">• Domain Constraints: CHECK, UNIQUE, NOT NULL, DEFAULT</text>
+</svg>

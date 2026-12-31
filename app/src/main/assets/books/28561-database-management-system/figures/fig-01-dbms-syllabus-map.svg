@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="60" rx="16" fill="#1E3A8A"/>
+  <rect x="0" y="44" width="800" height="16" fill="#1E3A8A"/>
+  <text x="400" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Database Management System (28561) — Syllabus Map</text>
+
+  <rect x="30" y="80" width="740" height="52" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="400" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">BTEB Probidhan-2022 | CST 6th Semester | T-P-C: 2-3-3 | Total Marks: 150</text>
+  <text x="400" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Theory: 100 (TC 40 + TF 60) | Practical: 50 (PC 25 + PF 25)</text>
+
+  <!-- 3 Core Pillars -->
+  <rect x="35" y="152" width="230" height="135" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="150" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Design &amp; Model (Ch 1-2)</text>
+  <text x="150" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• 3-Schema Architecture</text>
+  <text x="150" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• DDL, DML, DCL, TCL, DBA</text>
+  <text x="150" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• ER Diagram &amp; Keys</text>
+  <text x="150" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Relational Algebra</text>
+
+  <rect x="285" y="152" width="230" height="135" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="400" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">SQL &amp; Quality (Ch 3-4)</text>
+  <text x="400" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Joins, Views, Indexes</text>
+  <text x="400" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• PL/SQL &amp; Triggers</text>
+  <text x="400" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• 1NF, 2NF, 3NF, BCNF</text>
+  <text x="400" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Integrity &amp; Security</text>
+
+  <rect x="535" y="152" width="230" height="135" rx="10" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="650" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle">Engine &amp; Scale (Ch 5-7)</text>
+  <text x="650" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Transactions &amp; ACID</text>
+  <text x="650" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• 2PL &amp; Deadlock Control</text>
+  <text x="650" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• RAID 0/1/5/10 Storage</text>
+  <text x="650" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Distributed DB &amp; SQL Lab</text>
+
+  <!-- Bottom Box -->
+  <rect x="35" y="305" width="730" height="115" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <text x="400" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Database Engineering Lifecycle</text>
+  <text x="400" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle">Requirements  -&gt;  ER Model  -&gt;  Relational Schema  -&gt;  3NF Normalization  -&gt;  SQL + ACID Deployment</text>
+  <text x="400" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Covers All 10 BTEB Syllabus Modules (150 Marks)</text>
+</svg>
