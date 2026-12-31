@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330">
+  <rect x="8" y="8" width="784" height="314" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F766E"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F766E"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Environmental Lab Testing Methods (50 Marks)</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CCFBF1" text-anchor="middle">Water pH, Arsenic Field Kit, Sound Level (dB) Meter &amp; ETP Model Observation</text>
+
+  <rect x="34" y="96" width="166" height="136" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="117" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Lab 1: Water pH</text>
+  <text x="117" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Digital pH Meter</text>
+  <text x="117" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Ideal: 6.5 – 8.5</text>
+  <text x="117" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Calibration</text>
+
+  <line x1="200" y1="164" x2="218" y2="164" stroke="#475569" stroke-width="2"/>
+  <polygon points="218,159 226,164 218,169" fill="#475569"/>
+
+  <rect x="228" y="96" width="166" height="136" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="311" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#991B1B" text-anchor="middle">Lab 2: Arsenic</text>
+  <text x="311" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Field Test Kit</text>
+  <text x="311" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Tubewell Sample</text>
+  <text x="311" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Limit: ≤ 0.05 mg/L</text>
+
+  <line x1="394" y1="164" x2="412" y2="164" stroke="#475569" stroke-width="2"/>
+  <polygon points="412,159 420,164 412,169" fill="#475569"/>
+
+  <rect x="422" y="96" width="166" height="136" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="505" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#92400E" text-anchor="middle">Lab 3: Sound (dB)</text>
+  <text x="505" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Decibel Meter</text>
+  <text x="505" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Campus &amp; Road</text>
+  <text x="505" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Zone Limits</text>
+
+  <line x1="588" y1="164" x2="606" y2="164" stroke="#475569" stroke-width="2"/>
+  <polygon points="606,159 614,164 606,169" fill="#475569"/>
+
+  <rect x="616" y="96" width="150" height="136" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="691" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#065F46" text-anchor="middle">Lab 4: ETP Flow</text>
+  <text x="691" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Plant Visit</text>
+  <text x="691" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• 5-Stage Chart</text>
+  <text x="691" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Waste Sorting</text>
+
+  <rect x="34" y="256" width="732" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="281" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Practical Assessment: Continuous (25 Marks) + Final Lab Exam &amp; Viva (25 Marks) = 50 Marks</text>
+</svg>
