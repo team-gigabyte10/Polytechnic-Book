@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#312E81"/>
+  <rect x="8" y="46" width="784" height="16" fill="#312E81"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Linear Structures: Stack (LIFO) vs Queue (FIFO)</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">Stack: PUSH &amp; POP at TOP  |  Queue: Enqueue at REAR, Dequeue at FRONT</text>
+
+  <!-- Left: Stack (LIFO) -->
+  <rect x="34" y="80" width="356" height="264" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="212" y="106" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Stack (LIFO - Last In, First Out)</text>
+
+  <!-- Stack Container -->
+  <polyline points="145,155 145,315 265,315 265,155" fill="none" stroke="#1E40AF" stroke-width="3"/>
+  <rect x="155" y="272" width="100" height="34" rx="4" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="205" y="294" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">10</text>
+  <rect x="155" y="232" width="100" height="34" rx="4" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="205" y="254" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">20</text>
+  <rect x="155" y="192" width="100" height="34" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="205" y="214" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">30 (TOP)</text>
+
+  <!-- PUSH / POP Arrows -->
+  <line x1="110" y1="126" x2="175" y2="176" stroke="#16A34A" stroke-width="2.5"/>
+  <polygon points="175,170 180,180 169,178" fill="#16A34A"/>
+  <text x="86" y="140" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A">PUSH</text>
+
+  <line x1="235" y1="176" x2="300" y2="126" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="295,123 305,122 301,132" fill="#DC2626"/>
+  <text x="310" y="140" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626">POP</text>
+
+  <!-- Right: Queue (FIFO) -->
+  <rect x="410" y="80" width="356" height="264" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="588" y="106" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#065F46" text-anchor="middle">Queue (FIFO - First In, First Out)</text>
+
+  <!-- Queue Pipe -->
+  <line x1="470" y1="175" x2="710" y2="175" stroke="#065F46" stroke-width="3"/>
+  <line x1="470" y1="235" x2="710" y2="235" stroke="#065F46" stroke-width="3"/>
+
+  <rect x="485" y="185" width="60" height="40" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="515" y="210" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">10</text>
+  <rect x="558" y="185" width="60" height="40" rx="4" fill="#D1FAE5" stroke="#059669"/>
+  <text x="588" y="210" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">20</text>
+  <rect x="631" y="185" width="60" height="40" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="661" y="210" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">30</text>
+
+  <!-- Dequeue / Enqueue -->
+  <line x1="475" y1="205" x2="430" y2="205" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="430,200 422,205 430,210" fill="#DC2626"/>
+  <text x="452" y="160" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626" text-anchor="middle">Dequeue</text>
+  <text x="515" y="256" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626" text-anchor="middle">FRONT</text>
+
+  <line x1="748" y1="205" x2="703" y2="205" stroke="#16A34A" stroke-width="2.5"/>
+  <polygon points="703,200 695,205 703,210" fill="#16A34A"/>
+  <text x="726" y="160" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#16A34A" text-anchor="middle">Enqueue</text>
+  <text x="661" y="256" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#92400E" text-anchor="middle">REAR</text>
+
+  <text x="588" y="310" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Circular Queue: REAR = (REAR + 1) % MAX</text>
+</svg>

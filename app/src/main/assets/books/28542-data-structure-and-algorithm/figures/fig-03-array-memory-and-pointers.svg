@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+  <rect x="8" y="8" width="784" height="344" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#1E293B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#1E293B"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Contiguous Array Memory Layout &amp; Pointer Reference</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">LOC(A[k]) = Base(A) + w × (k - LB)  |  Example: Base = 1000, w = 4 bytes</text>
+
+  <!-- Array Cells -->
+  <rect x="90" y="106" width="120" height="68" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="210" y="106" width="120" height="68" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="330" y="106" width="120" height="68" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="450" y="106" width="120" height="68" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="570" y="106" width="120" height="68" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+
+  <!-- Values -->
+  <text x="150" y="146" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">10</text>
+  <text x="270" y="146" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">20</text>
+  <text x="390" y="146" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">30</text>
+  <text x="510" y="146" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">40</text>
+  <text x="630" y="146" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#92400E" text-anchor="middle">50</text>
+
+  <!-- Indices -->
+  <text x="150" y="96" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">A[0]</text>
+  <text x="270" y="96" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">A[1]</text>
+  <text x="390" y="96" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">A[2]</text>
+  <text x="510" y="96" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">A[3]</text>
+  <text x="630" y="96" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#D97706" text-anchor="middle">A[4]</text>
+
+  <!-- Addresses -->
+  <text x="150" y="194" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#475569" text-anchor="middle">1000</text>
+  <text x="270" y="194" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#475569" text-anchor="middle">1004</text>
+  <text x="390" y="194" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#475569" text-anchor="middle">1008</text>
+  <text x="510" y="194" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#475569" text-anchor="middle">1012</text>
+  <text x="630" y="194" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="middle">1016</text>
+
+  <!-- Pointer Box -->
+  <rect x="90" y="226" width="260" height="96" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="220" y="252" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">Pointer: int *p = A;</text>
+  <text x="220" y="276" font-family="Courier New, monospace" font-size="12" fill="#0F172A" text-anchor="middle">p holds 1000 (Base)</text>
+  <text x="220" y="298" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">*(p + 4) == 50</text>
+
+  <line x1="220" y1="226" x2="150" y2="202" stroke="#16A34A" stroke-width="2"/>
+
+  <!-- Formula Box -->
+  <rect x="380" y="226" width="310" height="96" rx="10" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="535" y="252" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Address Calculation</text>
+  <text x="535" y="276" font-family="Courier New, monospace" font-size="11.5" fill="#334155" text-anchor="middle">LOC(A[4]) = 1000 + 4 × 4</text>
+  <text x="535" y="298" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#DC2626" text-anchor="middle">= 1016</text>
+</svg>
