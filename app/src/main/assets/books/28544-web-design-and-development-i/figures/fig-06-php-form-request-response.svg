@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350">
+  <rect x="8" y="8" width="784" height="334" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#312E81"/>
+  <rect x="8" y="46" width="784" height="16" fill="#312E81"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PHP Server-Side Form Processing ($_GET vs $_POST)</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">HTML Form Submission → PHP Engine (Apache) → Sanitized Dynamic HTML Output</text>
+
+  <!-- Step 1: HTML Form -->
+  <rect x="34" y="92" width="210" height="176" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="139" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. HTML Form</text>
+  <text x="50" y="150" font-family="Courier New, monospace" font-size="11" fill="#0F172A">&lt;form method="POST"</text>
+  <text x="50" y="168" font-family="Courier New, monospace" font-size="11" fill="#0F172A"> action="save.php"&gt;</text>
+  <text x="50" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• $_GET: Visible in URL</text>
+  <text x="50" y="218" font-family="Arial, sans-serif" font-size="11.5" fill="#065F46" font-weight="bold">• $_POST: Hidden in Body</text>
+  <text x="50" y="240" font-family="Arial, sans-serif" font-size="11" fill="#475569">(Secure for Passwords)</text>
+
+  <line x1="244" y1="180" x2="284" y2="180" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="284,175 292,180 284,185" fill="#2563EB"/>
+
+  <!-- Step 2: PHP Script -->
+  <rect x="294" y="92" width="224" height="176" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="406" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">2. PHP Server (save.php)</text>
+  <text x="310" y="152" font-family="Courier New, monospace" font-size="11" fill="#0F172A">&lt;?php</text>
+  <text x="310" y="172" font-family="Courier New, monospace" font-size="11" fill="#065F46">$e = htmlspecialchars(</text>
+  <text x="310" y="190" font-family="Courier New, monospace" font-size="11" fill="#065F46">  $_POST["email"]);</text>
+  <text x="310" y="210" font-family="Courier New, monospace" font-size="11" fill="#0F172A">echo "Saved: $e";</text>
+  <text x="310" y="228" font-family="Courier New, monospace" font-size="11" fill="#0F172A">?&gt;</text>
+
+  <line x1="518" y1="180" x2="558" y2="180" stroke="#10B981" stroke-width="2.5"/>
+  <polygon points="558,175 566,180 558,185" fill="#10B981"/>
+
+  <!-- Step 3: Output -->
+  <rect x="568" y="92" width="198" height="176" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="667" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">3. Dynamic Output</text>
+  <text x="667" y="158" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Browser receives pure</text>
+  <text x="667" y="178" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">Rendered HTML</text>
+  <text x="667" y="212" font-family="Arial, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">PHP source code stays</text>
+  <text x="667" y="230" font-family="Arial, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">hidden on the server</text>
+
+  <!-- Bottom Note -->
+  <rect x="34" y="286" width="732" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="309" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Security Tip: Always sanitize user inputs with htmlspecialchars() to prevent XSS attacks.</text>
+</svg>

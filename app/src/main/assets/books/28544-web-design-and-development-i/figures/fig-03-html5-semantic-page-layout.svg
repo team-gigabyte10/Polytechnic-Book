@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390">
+  <rect x="8" y="8" width="784" height="374" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#312E81"/>
+  <rect x="8" y="46" width="784" height="16" fill="#312E81"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">HTML5 Semantic Page Layout Structure</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">Meaningful Tags for Accessibility, Clean Architecture &amp; SEO</text>
+
+  <!-- Outer Page Frame -->
+  <rect x="110" y="78" width="580" height="286" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+
+  <!-- <header> -->
+  <rect x="126" y="90" width="548" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="400" y="117" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">&lt;header&gt; — Logo &amp; Site Title</text>
+
+  <!-- <nav> -->
+  <rect x="126" y="142" width="548" height="36" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="400" y="165" font-family="Courier New, monospace" font-size="13.5" font-weight="bold" fill="#166534" text-anchor="middle">&lt;nav&gt; — Home | Books | About | Contact</text>
+
+  <!-- <main> container -->
+  <rect x="126" y="186" width="370" height="122" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="311" y="206" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">&lt;main&gt;</text>
+
+  <rect x="140" y="216" width="342" height="40" rx="6" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="311" y="240" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">&lt;section&gt; — Featured Content</text>
+
+  <rect x="140" y="262" width="342" height="38" rx="6" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="311" y="285" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">&lt;article&gt; — Independent Post</text>
+
+  <!-- <aside> -->
+  <rect x="506" y="186" width="168" height="122" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="590" y="242" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">&lt;aside&gt;</text>
+  <text x="590" y="262" font-family="Arial, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">(Sidebar / Links)</text>
+
+  <!-- <footer> -->
+  <rect x="126" y="316" width="548" height="36" rx="6" fill="#F3E8FF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="400" y="339" font-family="Courier New, monospace" font-size="13.5" font-weight="bold" fill="#5B21B6" text-anchor="middle">&lt;footer&gt; — Copyright &amp; Quick Links</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330">
+  <rect x="8" y="8" width="784" height="314" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F766E"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F766E"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Web Project Development &amp; Live Hosting Workflow (100 Marks)</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CCFBF1" text-anchor="middle">Wireframe → HTML5/CSS3 → JS/jQuery → PHP/DB → Live Deployment</text>
+
+  <rect x="34" y="96" width="166" height="136" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="117" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. UI/UX Design</text>
+  <text x="117" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Wireframe</text>
+  <text x="117" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• HTML5 Semantics</text>
+  <text x="117" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Accessibility</text>
+
+  <line x1="200" y1="164" x2="218" y2="164" stroke="#475569" stroke-width="2"/>
+  <polygon points="218,159 226,164 218,169" fill="#475569"/>
+
+  <rect x="228" y="96" width="166" height="136" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="311" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#065F46" text-anchor="middle">2. Responsive UI</text>
+  <text x="311" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• CSS3 Flexbox</text>
+  <text x="311" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Bootstrap Grid</text>
+  <text x="311" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Media Queries</text>
+
+  <line x1="394" y1="164" x2="412" y2="164" stroke="#475569" stroke-width="2"/>
+  <polygon points="412,159 420,164 412,169" fill="#475569"/>
+
+  <rect x="422" y="96" width="166" height="136" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="505" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#92400E" text-anchor="middle">3. Dynamic Logic</text>
+  <text x="505" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• JS / jQuery DOM</text>
+  <text x="505" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• PHP + MySQL</text>
+  <text x="505" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• AJAX / JSON</text>
+
+  <line x1="588" y1="164" x2="606" y2="164" stroke="#475569" stroke-width="2"/>
+  <polygon points="606,159 614,164 606,169" fill="#475569"/>
+
+  <rect x="616" y="96" width="150" height="136" rx="12" fill="#F3E8FF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="691" y="124" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#5B21B6" text-anchor="middle">4. Host &amp; Demo</text>
+  <text x="691" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• GitHub Pages</text>
+  <text x="691" y="174" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Live cPanel/VPS</text>
+  <text x="691" y="196" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Project Viva</text>
+
+  <rect x="34" y="256" width="732" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="281" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Practical Assessment: Continuous (50 Marks) + Final Project Demo &amp; Viva (50 Marks) = 100 Marks</text>
+</svg>
