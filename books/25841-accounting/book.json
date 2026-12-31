@@ -1,0 +1,93 @@
+{
+  "id": "25841",
+  "code": "25841",
+  "title": "অ্যাকাউন্টিং (Accounting)",
+  "englishTitle": "Accounting",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 0,
+    "credit": 2
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "departments": [
+    "CST",
+    "ET",
+    "ENT",
+    "CT",
+    "MT",
+    "PT",
+    "AT",
+    "RAC",
+    "AMT",
+    "TXT"
+  ],
+  "semester": "5th Semester (CST) / 4th-7th Semester (Other Techs)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "accounting-25841-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: হিসাববিজ্ঞানের ধারণা ও লেনদেন বিশ্লেষণ (Concept & Transaction Analysis)",
+      "file": "chapters/01-concept-and-transaction-analysis.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: দুতরফা দাখিলা পদ্ধতি ও হিসাবের শ্রেণিবিভাগ (Double Entry & Golden Rules)",
+      "file": "chapters/02-double-entry-and-golden-rules.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: জাবেদা ও খতিয়ান (Journal & Ledger)",
+      "file": "chapters/03-journal-and-ledger.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: নগদান বই — একঘরা, দুঘরা ও তিনঘরা (Cash Book)",
+      "file": "chapters/04-cash-book-and-bank-reconciliation.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: রেওয়ামিল ও ভুল সংশোধন (Trial Balance & Errors)",
+      "file": "chapters/05-trial-balance-and-errors.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: চূড়ান্ত হিসাব ও উদ্বৃত্তপত্র (Final Accounts & Balance Sheet)",
+      "file": "chapters/06-final-accounts-and-balance-sheet.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: আয়কর পরিচিতি, গাণিতিক উদাহরণ ও মডেল প্রশ্নাবলি (Income Tax & Model Questions)",
+      "file": "chapters/07-income-tax-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

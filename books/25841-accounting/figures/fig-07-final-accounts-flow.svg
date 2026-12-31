@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#B91C1C"/>
+  <rect x="0" y="42" width="800" height="16" fill="#B91C1C"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Final Accounts Flow: Trading, P&amp;L &amp; Balance Sheet</text>
+
+  <!-- Step 1: Trading Account -->
+  <rect x="30" y="85" width="225" height="235" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="142" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. Trading Account</text>
+  <text x="142" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">(ক্রয়-বিক্রয় হিসাব)</text>
+  <line x1="45" y1="146" x2="240" y2="146" stroke="#93C5FD"/>
+  <text x="142" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Dr: Opening Stock + Net</text>
+  <text x="142" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Purchases + Wages + Carriage In</text>
+  <text x="142" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Cr: Net Sales + Closing Stock</text>
+  <rect x="50" y="245" width="185" height="50" rx="8" fill="#DBEAFE" stroke="#1D4ED8"/>
+  <text x="142" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">Result:</text>
+  <text x="142" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Gross Profit (মোট লাভ)</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="262" y1="202" x2="282" y2="202" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="290,202 278,195 278,209" fill="#1E293B"/>
+
+  <!-- Step 2: Profit & Loss Account -->
+  <rect x="295" y="85" width="225" height="235" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <text x="407" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">2. Profit &amp; Loss A/c</text>
+  <text x="407" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">(লাভ-ক্ষতি হিসাব)</text>
+  <line x1="310" y1="146" x2="505" y2="146" stroke="#6EE7B7"/>
+  <text x="407" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Cr: Gross Profit (b/d) +</text>
+  <text x="407" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Indirect Incomes (Interest)</text>
+  <text x="407" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Dr: Salaries, Rent, Depreciation</text>
+  <rect x="315" y="245" width="185" height="50" rx="8" fill="#D1FAE5" stroke="#047857"/>
+  <text x="407" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#064E3B" text-anchor="middle">Result:</text>
+  <text x="407" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">Net Profit (নিট লাভ)</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="527" y1="202" x2="547" y2="202" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="555,202 543,195 543,209" fill="#1E293B"/>
+
+  <!-- Step 3: Balance Sheet -->
+  <rect x="560" y="85" width="210" height="235" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="665" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#92400E" text-anchor="middle">3. Balance Sheet</text>
+  <text x="665" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">(উদ্বৃত্তপত্র / আর্থিক বিবরণী)</text>
+  <line x1="575" y1="146" x2="755" y2="146" stroke="#FCD34D"/>
+  <text x="665" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Assets: Fixed + Current</text>
+  <text x="665" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Equity: Capital + Net Profit</text>
+  <text x="665" y="215" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">- Drawings</text>
+  <text x="665" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Liabilities: Long + Current</text>
+  <rect x="575" y="245" width="180" height="50" rx="8" fill="#FDE68A" stroke="#B45309"/>
+  <text x="665" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle">Check:</text>
+  <text x="665" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">Assets = Liabilities + Equity</text>
+
+  <!-- Bottom Note -->
+  <rect x="30" y="340" width="740" height="80" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="400" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Key Adjustment Rule (সমন্বয় নীতি)</text>
+  <text x="400" y="395" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Every adjustment outside the Trial Balance (e.g., Closing Stock, Depreciation, Outstanding Expenses) appears TWICE in Final Accounts!</text>
+</svg>
