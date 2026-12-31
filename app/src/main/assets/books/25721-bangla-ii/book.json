@@ -1,0 +1,159 @@
+{
+  "bookId": "25721-bangla-ii",
+  "subjectCode": "25721",
+  "titleBn": "বাংলা-২",
+  "titleEn": "Bangla-II",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology",
+    "Textile Engineering"
+  ],
+  "semester": "2nd Semester",
+  "applicableSemesters": [
+    "2nd Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 140,
+  "pageCount": 230,
+  "rating": 4.9,
+  "coverResKey": "computer",
+  "isFeatured": true,
+  "description": "বিটিইবি প্রবিধান-২০২২ অনুযায়ী সকল টেকনোলজির ২য় সেমিস্টারের আবশ্যিক বাংলা-২ (বিষয় কোড: ২৫৭২১) পাঠ্যবই। বাংলা একাডেমির প্রমিত বানানরীতি, ণ-ত্ব ও ষ-ত্ব বিধান, পারিভাষিক শব্দ, সমাস-কারক, প্রতিবেদন, দাপ্তরিক আবেদন, সারমর্ম, ভাবসম্প্রসারণ, অনুবাদ ও প্রবন্ধ রচনা, ৭টি ভেক্টর SVG চার্ট এবং ২ সেট ৬০ নম্বরের বোর্ড মডেল প্রশ্নপত্রসহ।",
+  "credit": 2,
+  "theoryHoursPerWeek": 2,
+  "practicalHoursPerWeek": 0,
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "language": "bn-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "bangla-2-25721-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, বিটিইবি সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, BTEB Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-bangla2-syllabus-map.svg"
+      ]
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-bangla-banan-o-uccharon.md",
+      "titleBn": "অধ্যায় ১: বাংলা একাডেমির প্রমিত বানানরীতি ও শুদ্ধ প্রয়োগ",
+      "titleEn": "Chapter 1: Standard Bangla Spelling & Pronunciation",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-02-banan-rules-matrix.svg"
+      ]
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-natwa-o-shatwa-bidhan.md",
+      "titleBn": "অধ্যায় ২: ণ-ত্ব ও ষ-ত্ব বিধান",
+      "titleEn": "Chapter 2: Rules of Retroflex N & Sh",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-natwa-shatwa-chart.svg"
+      ]
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-shobdo-gothon-shondhi-shomash-karok.md",
+      "titleBn": "অধ্যায় ৩: শব্দগঠন, সন্ধি, সমাস ও কারক-বিভক্তি",
+      "titleEn": "Chapter 3: Word Formation, Sandhi, Samas & Case",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-shomash-karok-map.svg"
+      ]
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-paribhashik-shobdo.md",
+      "titleBn": "অধ্যায় ৪: দাপ্তরিক ও কারিগরি পারিভাষিক শব্দ",
+      "titleEn": "Chapter 4: Official & Technical Terminological Words",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-protibedon-likhon.md",
+      "titleBn": "অধ্যায় ৫: প্রতিবেদন লিখন (প্রাতিষ্ঠানিক ও সংবাদপত্র)",
+      "titleEn": "Chapter 5: Institutional & Newspaper Report Writing",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-protibedon-structure.svg"
+      ]
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-abedonpotro-o-daptorik-potro.md",
+      "titleBn": "অধ্যায় ৬: দাপ্তরিক পত্র, চাকরির আবেদন ও স্মারকলিপি",
+      "titleEn": "Chapter 6: Official Letters, Applications & Memoranda",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-daptorik-potro-layout.svg"
+      ]
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-sarmormo-o-bhabshomprosharon.md",
+      "titleBn": "অধ্যায় ৭: সারমর্ম, সারসংক্ষেপ ও ভাবসম্প্রসারণ",
+      "titleEn": "Chapter 7: Precis, Summary & Expansion of Ideas",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-onubad-o-probondho.md",
+      "titleBn": "অধ্যায় ৮: ইংরেজি থেকে বাংলা অনুবাদ ও প্রবন্ধ রচনা",
+      "titleEn": "Chapter 8: English-to-Bangla Translation & Essay Writing",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-07-probondho-blueprint.svg"
+      ]
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র (২ সেট)",
+      "titleEn": "Appendix: BTEB Board Model Question Papers (60 Marks)",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}

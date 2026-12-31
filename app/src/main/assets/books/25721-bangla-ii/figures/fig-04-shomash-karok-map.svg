@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370">
+  <rect width="820" height="370" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#312E81"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">সমাস (৬ প্রকার) ও কারক (৬ প্রকার) নির্ণয়ের সহজ মানচিত্র</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#C7D2FE">অধ্যায় ৩ — প্রধান অর্থের অবস্থান ও ক্রিয়াকে প্রশ্ন করে দ্রুত শনাক্তকরণ</text>
+
+  <!-- Left: 6 Samas -->
+  <rect x="28" y="82" width="372" height="266" rx="12" fill="#EEF2FF" stroke="#4338CA" stroke-width="1.8"/>
+  <text x="214" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#312E81">১. সমাস চেনার সূত্র (পদের অর্থ অনুযায়ী)</text>
+  <text x="44" y="136" font-family="sans-serif" font-size="11.5" fill="#1E293B">• দ্বন্দ্ব: উভয় পদ প্রধান (মাতাপিতা)</text>
+  <text x="44" y="166" font-family="sans-serif" font-size="11.5" fill="#1E293B">• কর্মধারয়: বিশেষণ+বিশেষ্য, পরপদ প্রধান (নীলাকাশ)</text>
+  <text x="44" y="196" font-family="sans-serif" font-size="11.5" fill="#1E293B">• তৎপুরুষ: বিভক্তি লোপ, পরপদ প্রধান (দুঃখপ্রাপ্ত)</text>
+  <text x="44" y="226" font-family="sans-serif" font-size="11.5" fill="#1E293B">• বহুব্রীহি: ভিন্ন তৃতীয় অর্থ প্রধান (নীলকণ্ঠ)</text>
+  <text x="44" y="256" font-family="sans-serif" font-size="11.5" fill="#1E293B">• দ্বিগু: শুরুতে সংখ্যা + সমাহার (ত্রিফলা)</text>
+  <text x="44" y="286" font-family="sans-serif" font-size="11.5" fill="#1E293B">• অব্যয়ীভাব: শুরুতে উপসর্গ/অব্যয় (উপকূল)</text>
+  <text x="214" y="324" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#4338CA">সন্ধিতে ধ্বনির মিলন; সমাসে পদের মিলন</text>
+
+  <!-- Right: 6 Karok -->
+  <rect x="420" y="82" width="372" height="266" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="606" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#065F46">২. কারক চেনার প্রশ্ন-কৌশল (ক্রিয়াকে প্রশ্ন)</text>
+  <text x="436" y="136" font-family="sans-serif" font-size="11.5" fill="#1E293B">• কর্তৃকারক: কে / কারা? (ছেলেরা খেলে)</text>
+  <text x="436" y="166" font-family="sans-serif" font-size="11.5" fill="#1E293B">• কর্মকারক: কী / কাকে? (সে বই পড়ে)</text>
+  <text x="436" y="196" font-family="sans-serif" font-size="11.5" fill="#1E293B">• করণ কারক: কীসের দ্বারা / উপায়ে? (কলমে লেখা)</text>
+  <text x="436" y="226" font-family="sans-serif" font-size="11.5" fill="#1E293B">• সম্প্রদান: স্বত্ব ত্যাগ করে দান (ভিক্ষুককে দাও)</text>
+  <text x="436" y="256" font-family="sans-serif" font-size="11.5" fill="#1E293B">• অপাদান: কোথা হতে / ভয়? (গাছ থেকে পাতা পড়ে)</text>
+  <text x="436" y="286" font-family="sans-serif" font-size="11.5" fill="#1E293B">• অধিকরণ: কোথায় / কখন? (পুকুরে মাছ আছে)</text>
+  <text x="606" y="324" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#047857">প্রথমা/শূন্য, দ্বিতীয়া(কে/রে), তৃতীয়া(দ্বারা), সপ্তমী(এ/য়/তে)</text>
+</svg>

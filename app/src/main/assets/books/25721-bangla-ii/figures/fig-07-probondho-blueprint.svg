@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350">
+  <rect width="820" height="350" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#065F46"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">প্রবন্ধ রচনার কাঠামো ব্লুপ্রিন্ট ও নম্বর-অর্জন কৌশল</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#A7F3D0">অধ্যায় ৮ — সুশৃঙ্খল পয়েন্ট, তথ্য-উপাত্ত ও প্রমিত ভাষায় রচনা উপস্থাপন</text>
+
+  <!-- 4 Steps -->
+  <rect x="28" y="88" width="174" height="190" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="115" y="114" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">১. ভূমিকা</text>
+  <text x="115" y="144" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">বিষয়ের সংক্ষিপ্ত পরিচয়</text>
+  <text x="115" y="166" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">ও আকর্ষণীয় সূচনা</text>
+  <text x="115" y="246" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#047857">(১–২ অনুচ্ছেদ)</text>
+
+  <line x1="204" y1="183" x2="224" y2="183" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="224,177 234,183 224,189" fill="#059669"/>
+
+  <rect x="234" y="88" width="174" height="190" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="321" y="114" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">২. মূল আলোচনা</text>
+  <text x="321" y="144" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">পটভূমি, গুরুত্ব, সুবিধা,</text>
+  <text x="321" y="166" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">বিজ্ঞান ও পরিসংখ্যান</text>
+  <text x="321" y="246" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1D4ED8">(৫–৬টি উপশিরোনাম)</text>
+
+  <line x1="410" y1="183" x2="430" y2="183" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="430,177 440,183 430,189" fill="#2563EB"/>
+
+  <rect x="440" y="88" width="174" height="190" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="527" y="114" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400E">৩. সমস্যা ও সমাধান</text>
+  <text x="527" y="144" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">বাস্তব প্রতিবন্ধকতা ও</text>
+  <text x="527" y="166" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">করণীয় দিকসমূহ</text>
+  <text x="527" y="246" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#B45309">(যৌক্তিক সুপারিশ)</text>
+
+  <line x1="616" y1="183" x2="636" y2="183" stroke="#D97706" stroke-width="2.5"/>
+  <polygon points="636,177 646,183 636,189" fill="#D97706"/>
+
+  <rect x="646" y="88" width="146" height="190" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <text x="719" y="114" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#5B21B6">৪. উপসংহার</text>
+  <text x="719" y="144" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">সারসংক্ষেপ ও</text>
+  <text x="719" y="166" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">আশাবাদী সমাপ্তি</text>
+  <text x="719" y="246" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#6D28D9">(দৃঢ় বার্তা)</text>
+
+  <rect x="28" y="298" width="764" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="410" y="319" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">টিপস: প্রাসঙ্গিক কবিতার পঙ্‌ক্তি বা মনীষীর উক্তি যুক্ত করলে প্রবন্ধের মান ও নম্বর বাড়ে</text>
+</svg>

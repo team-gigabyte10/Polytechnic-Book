@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390">
+  <rect width="820" height="390" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="50" rx="10" fill="#1E3A8A"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">বাংলা-২ (২৫৭২১) — বিটিইবি প্রবিধান-২০২২ সিলেবাস মানচিত্র</text>
+  <text x="410" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#BFDBFE">T-P-C: 2-0-2 | ধারাবাহিক: ৪০ + চূড়ান্ত পরীক্ষা: ৬০ = মোট ১০০ নম্বর</text>
+
+  <!-- Left: Grammar -->
+  <rect x="30" y="86" width="370" height="252" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="30" y="86" width="370" height="34" rx="12" fill="#2563EB"/>
+  <text x="215" y="108" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF">খণ্ড-ক: প্রায়োগিক ব্যাকরণ (অধ্যায় ১–৪)</text>
+  <text x="48" y="148" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">১. বাংলা একাডেমির প্রমিত বানানরীতি</text>
+  <text x="58" y="166" font-family="sans-serif" font-size="10.5" fill="#475569">তৎসম-অতৎসম বানান, শব্দ ও বাক্যশুদ্ধি</text>
+  <text x="48" y="196" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">২. ণ-ত্ব ও ষ-ত্ব বিধান</text>
+  <text x="58" y="214" font-family="sans-serif" font-size="10.5" fill="#475569">তৎসম প্রয়োগ ও বিদেশি শব্দে ব্যতিক্রম</text>
+  <text x="48" y="244" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">৩. শব্দগঠন, সন্ধি, সমাস ও কারক</text>
+  <text x="58" y="262" font-family="sans-serif" font-size="10.5" fill="#475569">৬টি সমাস ও ৬টি কারকের প্রায়োগিক বিশ্লেষণ</text>
+  <text x="48" y="292" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">৪. দাপ্তরিক ও কারিগরি পারিভাষিক শব্দ</text>
+  <text x="58" y="310" font-family="sans-serif" font-size="10.5" fill="#475569">৬০+ বোর্ড-কমন ইংরেজি-বাংলা পরিভাষা</text>
+
+  <!-- Right: Composition -->
+  <rect x="420" y="86" width="370" height="252" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <rect x="420" y="86" width="370" height="34" rx="12" fill="#059669"/>
+  <text x="605" y="108" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF">খণ্ড-খ: দাপ্তরিক ও সৃজনশীল নির্মিতি (অধ্যায় ৫–৮)</text>
+  <text x="438" y="148" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">৫. প্রতিবেদন লিখন</text>
+  <text x="448" y="166" font-family="sans-serif" font-size="10.5" fill="#475569">প্রাতিষ্ঠানিক ও সংবাদপত্র প্রতিবেদন</text>
+  <text x="438" y="196" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">৬. দাপ্তরিক পত্র ও চাকরির আবেদন</text>
+  <text x="448" y="214" font-family="sans-serif" font-size="10.5" fill="#475569">জীবনবৃত্তান্ত (CV), স্মারকলিপি ও আবেদন</text>
+  <text x="438" y="244" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">৭. সারমর্ম, সারাংশ ও ভাবসম্প্রসারণ</text>
+  <text x="448" y="262" font-family="sans-serif" font-size="10.5" fill="#475569">মূলভাব, সম্প্রসারিত ভাব ও মন্তব্য</text>
+  <text x="438" y="292" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">৮. অনুবাদ ও প্রবন্ধ রচনা</text>
+  <text x="448" y="310" font-family="sans-serif" font-size="10.5" fill="#475569">ইংরেজি থেকে বাংলা ভাবানুবাদ ও প্রযুক্তি প্রবন্ধ</text>
+
+  <rect x="30" y="350" width="760" height="26" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="410" y="368" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">সকল টেকনোলজি — ২য় সেমিস্টার | চূড়ান্ত পরীক্ষা: ৬০ নম্বর</text>
+</svg>

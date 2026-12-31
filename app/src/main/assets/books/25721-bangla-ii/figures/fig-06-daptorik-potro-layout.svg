@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360">
+  <rect width="820" height="360" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#1E40AF"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">প্রমিত বাংলা দাপ্তরিক পত্র ও চাকরির আবেদনপত্রের লেআউট</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">অধ্যায় ৬ — সব অংশ বাম মার্জিন ঘেঁষে সুন্দরভাবে বিন্যস্ত</text>
+
+  <rect x="60" y="80" width="700" height="258" rx="12" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="84" y="96" width="180" height="24" rx="4" fill="#DBEAFE"/>
+  <text x="94" y="112" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">১. তারিখ (২০ মার্চ ২০২৬)</text>
+
+  <rect x="84" y="128" width="280" height="44" rx="4" fill="#E0F2FE"/>
+  <text x="94" y="145" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0369A1">২. প্রাপকের পদবি ও ঠিকানা:</text>
+  <text x="94" y="162" font-family="sans-serif" font-size="10.5" fill="#334155">বরাবর, অধ্যক্ষ / ব্যবস্থাপনা পরিচালক...</text>
+
+  <rect x="84" y="180" width="460" height="24" rx="4" fill="#FEF3C7"/>
+  <text x="94" y="196" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#92400E">৩. বিষয়: এক লাইনে সুস্পষ্ট উদ্দেশ্য উল্লেখ</text>
+
+  <rect x="84" y="212" width="652" height="68" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-dasharray="4,3"/>
+  <text x="94" y="232" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">৪. সম্বোধন (জনাব / মহোদয়,) ও মূল বক্তব্য:</text>
+  <text x="94" y="250" font-family="sans-serif" font-size="10.5" fill="#475569">• ১ম অংশ: সূত্র ও উদ্দেশ্য  |  ২য় অংশ: জীবনবৃত্তান্ত ও যোগ্যতা  |  ৩য় অংশ: বিনীত প্রার্থনা</text>
+  <text x="94" y="268" font-family="sans-serif" font-size="10.5" fill="#047857">• শিক্ষাগত যোগ্যতা অবশ্যই ছক (Table) আকারে দেবে</text>
+
+  <rect x="84" y="288" width="380" height="36" rx="4" fill="#DCFCE7"/>
+  <text x="94" y="310" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#166534">৫. সমাপ্তি: বিনীত নিবেদক, স্বাক্ষর, নাম ও সংযুক্তি</text>
+</svg>
