@@ -1,0 +1,84 @@
+{
+  "id": "28554",
+  "code": "28554",
+  "title": "ডেটা কমিউনিকেশন (Data Communication)",
+  "englishTitle": "Data Communication",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 3,
+    "practical": 3,
+    "credit": 4
+  },
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "5th Semester",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "data-communication-28554-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: ডেটা কমিউনিকেশনের ভিত্তি ও ট্রান্সমিশন মোড (Foundations & Transmission)",
+      "file": "chapters/01-foundations-and-transmission-modes.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: ট্রান্সমিশন মিডিয়া ও কানেক্টর (Transmission Media & Connectors)",
+      "file": "chapters/02-transmission-media-and-connectors.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: অ্যানালগ-ডিজিটাল কমিউনিকেশন ও মাল্টিপ্লেক্সিং (Modulation & Multiplexing)",
+      "file": "chapters/03-analog-digital-modulation-and-multiplexing.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: ফ্লো কন্ট্রোল ও ইরর ডিটেকশন-কারেকশন (Flow & Error Control)",
+      "file": "chapters/04-flow-control-and-error-handling.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: OSI ও TCP/IP মডেল এবং সুইচিং কৌশল (OSI, TCP/IP & Switching)",
+      "file": "chapters/05-osi-tcpip-and-switching.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: নেটওয়ার্ক ডিভাইস, অ্যাড্রেসিং ও ওয়্যারলেস (Devices, IP & Wireless)",
+      "file": "chapters/06-devices-protocols-addressing-wireless.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক ল্যাব ও মডেল প্রশ্নাবলি (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}
