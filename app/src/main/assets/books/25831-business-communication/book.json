@@ -1,0 +1,100 @@
+{
+  "id": "25831",
+  "code": "25831",
+  "title": "বিজনেস কমিউনিকেশন (Business Communication)",
+  "englishTitle": "Business Communication",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 0,
+    "credit": 2
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "departments": [
+    "CST",
+    "ET",
+    "ENT",
+    "CT",
+    "MT",
+    "PT",
+    "AT",
+    "RAC",
+    "AMT",
+    "TXT"
+  ],
+  "semester": "4th Semester (CST, CT, MT, AT) / 3rd-7th Semester (Other Techs)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "business-communication-25831-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: বিজনেস কমিউনিকেশনের মৌলিক ধারণা ও প্রক্রিয়া (Fundamentals & Process)",
+      "file": "chapters/01-fundamentals-and-process.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: যোগাযোগের ধরন, চ্যানেল ও প্রতিবন্ধকতা (Types, Channels & Barriers)",
+      "file": "chapters/02-types-channels-and-barriers.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: যোগাযোগের ৭-সি এবং কার্যকর শ্রবণ (7 Cs & Effective Listening)",
+      "file": "chapters/03-seven-cs-and-listening.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: ব্যবসায়িক পত্র, চাকরির আবেদন ও সিভি (Business Letters & CV)",
+      "file": "chapters/04-business-letters-and-cv.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: মেমো, নোটিশ, সার্কুলার ও কার্যবিবরণী (Memos, Notices & Minutes)",
+      "file": "chapters/05-memos-notices-and-minutes.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: ব্যবসায়িক ও কারিগরি প্রতিবেদন রচনা (Business & Technical Reports)",
+      "file": "chapters/06-technical-report-writing.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: আধুনিক আইসিটি ও প্রেজেন্টেশন দক্ষতা (Modern ICT & Presentations)",
+      "file": "chapters/07-modern-ict-and-presentations.md",
+      "status": "published"
+    },
+    {
+      "id": "08",
+      "number": 8,
+      "title": "অধ্যায় ৮: বোর্ড পরীক্ষার মডেল প্রশ্নোত্তর (BTEB Model Questions)",
+      "file": "chapters/08-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

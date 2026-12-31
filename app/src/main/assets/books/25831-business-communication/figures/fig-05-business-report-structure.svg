@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F172A"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F172A"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Standard Formal Business &amp; Technical Report Structure</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">Front Matter → Main Body (IMRaD) → Back Matter</text>
+
+  <!-- 1. Front Matter -->
+  <rect x="34" y="86" width="228" height="252" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="34" y="86" width="228" height="36" rx="12" fill="#3B82F6"/>
+  <rect x="34" y="110" width="228" height="12" fill="#3B82F6"/>
+  <text x="148" y="109" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1. Front Matter</text>
+  <text x="50" y="148" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">• Cover &amp; Title Page</text>
+  <text x="50" y="176" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">• Letter of Transmittal</text>
+  <text x="50" y="204" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">• Table of Contents</text>
+  <text x="50" y="232" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">• Executive Summary</text>
+  <text x="50" y="254" font-family="Arial, sans-serif" font-size="11" fill="#475569">(1-paragraph overview of</text>
+  <text x="50" y="270" font-family="Arial, sans-serif" font-size="11" fill="#475569">key findings &amp; actions)</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="262" y1="212" x2="280" y2="212" stroke="#475569" stroke-width="2"/>
+  <polygon points="280,207 288,212 280,217" fill="#475569"/>
+
+  <!-- 2. Main Body -->
+  <rect x="290" y="86" width="228" height="252" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <rect x="290" y="86" width="228" height="36" rx="12" fill="#10B981"/>
+  <rect x="290" y="110" width="228" height="12" fill="#10B981"/>
+  <text x="404" y="109" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2. Main Body</text>
+  <text x="306" y="148" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46">• Introduction &amp; Scope</text>
+  <text x="306" y="178" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46">• Methodology</text>
+  <text x="306" y="208" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46">• Findings &amp; Analysis</text>
+  <text x="306" y="226" font-family="Arial, sans-serif" font-size="11" fill="#475569">(Charts, tables, data)</text>
+  <text x="306" y="256" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46">• Conclusion</text>
+  <text x="306" y="286" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46">• Recommendations</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="518" y1="212" x2="536" y2="212" stroke="#475569" stroke-width="2"/>
+  <polygon points="536,207 544,212 536,217" fill="#475569"/>
+
+  <!-- 3. Back Matter -->
+  <rect x="546" y="86" width="220" height="252" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="546" y="86" width="220" height="36" rx="12" fill="#F59E0B"/>
+  <rect x="546" y="110" width="220" height="12" fill="#F59E0B"/>
+  <text x="656" y="109" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3. Back Matter</text>
+  <text x="562" y="148" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E">• References / Bibliography</text>
+  <text x="562" y="178" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E">• Appendices (A, B...)</text>
+  <text x="562" y="198" font-family="Arial, sans-serif" font-size="11" fill="#78350F">(Raw data, survey forms)</text>
+  <text x="562" y="228" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E">• Glossary / Index</text>
+</svg>

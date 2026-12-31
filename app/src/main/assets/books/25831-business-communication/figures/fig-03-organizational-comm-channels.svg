@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <rect x="8" y="8" width="784" height="364" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#312E81"/>
+  <rect x="8" y="46" width="784" height="16" fill="#312E81"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Organizational Communication Channels</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">Downward, Upward, Horizontal (Lateral) &amp; Informal (Grapevine)</text>
+
+  <!-- Hierarchy Nodes -->
+  <rect x="300" y="84" width="200" height="44" rx="8" fill="#1E3A8A"/>
+  <text x="400" y="111" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Top Management (MD / GM)</text>
+
+  <!-- Downward Arrow (Left) -->
+  <line x1="340" y1="128" x2="340" y2="188" stroke="#DC2626" stroke-width="3"/>
+  <polygon points="335,188 340,198 345,188" fill="#DC2626"/>
+  <text x="325" y="166" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626" text-anchor="end">Downward (Orders)</text>
+
+  <!-- Upward Arrow (Right) -->
+  <line x1="460" y1="198" x2="460" y2="138" stroke="#16A34A" stroke-width="3"/>
+  <polygon points="455,138 460,128 465,138" fill="#16A34A"/>
+  <text x="475" y="166" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#16A34A">Upward (Reports)</text>
+
+  <!-- Middle Managers -->
+  <rect x="90" y="200" width="180" height="48" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="180" y="229" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Engineering Manager</text>
+
+  <rect x="530" y="200" width="180" height="48" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="620" y="229" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Marketing Manager</text>
+
+  <!-- Horizontal Arrow -->
+  <line x1="278" y1="224" x2="522" y2="224" stroke="#D97706" stroke-width="3"/>
+  <polygon points="278,219 270,224 278,229" fill="#D97706"/>
+  <polygon points="522,219 530,224 522,229" fill="#D97706"/>
+  <text x="400" y="216" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#92400E" text-anchor="middle">Horizontal / Lateral (Coordination)</text>
+
+  <!-- Bottom: Grapevine -->
+  <rect x="90" y="280" width="620" height="66" rx="10" fill="#F3E8FF" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="400" y="306" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#5B21B6" text-anchor="middle">Informal / Grapevine Network (গ্রেপভাইন যোগাযোগ)</text>
+  <text x="400" y="328" font-family="Arial, sans-serif" font-size="11.5" fill="#4C1D95" text-anchor="middle">Fast, unofficial social communication among employees across departments</text>
+</svg>
