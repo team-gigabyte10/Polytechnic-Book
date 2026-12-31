@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#1E293B"/>
+  <rect x="0" y="42" width="800" height="16" fill="#1E293B"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Java Lab &amp; CRUD Project Pipeline (Practical 50 Marks)</text>
+
+  <!-- 3 Practical Tracks -->
+  <rect x="35" y="82" width="230" height="150" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="150" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Labs 1-2: OOP Core</text>
+  <text x="150" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• JDK Setup &amp; CLI Compile</text>
+  <text x="150" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Class &amp; Inheritance</text>
+  <text x="150" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Interface Polymorphism</text>
+
+  <rect x="285" y="82" width="230" height="150" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <text x="400" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Labs 3-4: Streams &amp; Threads</text>
+  <text x="400" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Custom Exception Class</text>
+  <text x="400" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Multi-threaded Timer</text>
+  <text x="400" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• File Read/Write + HashMap</text>
+
+  <rect x="535" y="82" width="230" height="150" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="650" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">Labs 5-6: Swing + JDBC</text>
+  <text x="650" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• JFrame Form &amp; JTable</text>
+  <text x="650" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• MySQL CRUD Operations</text>
+  <text x="650" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Student Management App</text>
+
+  <!-- CRUD Flow -->
+  <rect x="35" y="255" width="730" height="165" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="400" y="285" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Capstone Mini-Project: CRUD Operations</text>
+
+  <rect x="65" y="310" width="140" height="75" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="135" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">CREATE</text>
+  <text x="135" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">INSERT INTO</text>
+
+  <rect x="235" y="310" width="140" height="75" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="305" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">READ</text>
+  <text x="305" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">SELECT * FROM</text>
+
+  <rect x="405" y="310" width="140" height="75" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="475" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">UPDATE</text>
+  <text x="475" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">UPDATE SET</text>
+
+  <rect x="575" y="310" width="160" height="75" rx="8" fill="#FEE2E2" stroke="#DC2626"/>
+  <text x="655" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">DELETE</text>
+  <text x="655" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">DELETE FROM</text>
+</svg>

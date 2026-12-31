@@ -1,0 +1,84 @@
+{
+  "id": "28551",
+  "code": "28551",
+  "title": "অ্যাপ্লিকেশন ডেভেলপমেন্ট ইউজিং জাভা (Application Development Using Java)",
+  "englishTitle": "Application Development Using Java",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "5th Semester",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "application-development-using-java-28551-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: জাভা আর্কিটেকচার, JVM ও মৌলিক সিনট্যাক্স (Java Architecture & Basics)",
+      "file": "chapters/01-java-architecture-and-basics.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: অবজেক্ট-ওরিয়েন্টেড প্রোগ্রামিং (OOP: Classes, Inheritance & Interfaces)",
+      "file": "chapters/02-oop-classes-inheritance-polymorphism.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: এক্সসেপশন হ্যান্ডলিং ও মাল্টিথ্রেডিং (Exception Handling & Multithreading)",
+      "file": "chapters/03-exception-handling-and-multithreading.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: ফাইল I/O ও কালেকশন ফ্রেমওয়ার্ক (File I/O & Collections Framework)",
+      "file": "chapters/04-file-io-and-collections.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: সুইং (Swing) GUI ও ইভেন্ট হ্যান্ডলিং (Swing GUI & Event Handling)",
+      "file": "chapters/05-gui-swing-and-event-handling.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: JDBC ও ডেটাবেস অ্যাপ্লিকেশন ডেভেলপমেন্ট (JDBC & Database Apps)",
+      "file": "chapters/06-jdbc-and-database-apps.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক ল্যাব, প্রজেক্ট ও মডেল প্রশ্নাবলি (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

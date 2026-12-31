@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#047857"/>
+  <rect x="0" y="42" width="800" height="16" fill="#047857"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Java I/O Streams &amp; Collections Framework Hierarchy</text>
+
+  <!-- Left: I/O Streams -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">Java I/O Streams (java.io)</text>
+
+  <rect x="50" y="130" width="310" height="125" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="205" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#047857" text-anchor="middle">Byte Streams (8-bit Binary)</text>
+  <text x="205" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• InputStream -&gt; FileInputStream</text>
+  <text x="205" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• OutputStream -&gt; FileOutputStream</text>
+  <text x="205" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Used for Images, Audio, PDF, Binary Files</text>
+
+  <rect x="50" y="272" width="310" height="125" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="205" y="297" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#047857" text-anchor="middle">Character Streams (16-bit Unicode)</text>
+  <text x="205" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Reader -&gt; FileReader, BufferedReader</text>
+  <text x="205" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Writer -&gt; FileWriter, BufferedWriter</text>
+  <text x="205" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Used for Text, CSV, Logs &amp; Bangla Text</text>
+
+  <!-- Right: Collections -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">Collections Framework (java.util)</text>
+
+  <rect x="425" y="130" width="325" height="60" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="587" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">List (Ordered, Duplicates OK)</text>
+  <text x="587" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">ArrayList  |  LinkedList  |  Vector</text>
+
+  <rect x="425" y="202" width="325" height="60" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="587" y="226" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">Set (Unique Elements Only)</text>
+  <text x="587" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">HashSet  |  LinkedHashSet  |  TreeSet</text>
+
+  <rect x="425" y="274" width="325" height="55" rx="8" fill="#EDE9FE" stroke="#7C3AED"/>
+  <text x="587" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">Queue (FIFO Order)</text>
+  <text x="587" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">PriorityQueue  |  ArrayDeque</text>
+
+  <rect x="425" y="341" width="325" height="56" rx="8" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="587" y="365" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">Map (Key -&gt; Value Pairs)</text>
+  <text x="587" y="383" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">HashMap  |  TreeMap  (Unique Keys)</text>
+</svg>
