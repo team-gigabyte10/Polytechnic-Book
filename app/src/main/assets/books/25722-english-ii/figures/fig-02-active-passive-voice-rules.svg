@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect x="8" y="8" width="784" height="434" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="58" rx="16" fill="#0F172A"/>
+  <rect x="8" y="50" width="784" height="16" fill="#0F172A"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Active to Passive Voice Transformation Matrix</text>
+  <text x="400" y="56" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">Core Formula: Object (as Subject) + Auxiliary (be) + Past Participle (V3) + [by + Agent]</text>
+
+  <!-- Flow Diagram at Top -->
+  <rect x="50" y="82" width="140" height="42" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="120" y="107" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">Active: S + V + O</text>
+
+  <line x1="195" y1="103" x2="245" y2="103" stroke="#475569" stroke-width="2"/>
+  <polygon points="245,98 255,103 245,108" fill="#475569"/>
+
+  <rect x="260" y="82" width="230" height="42" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="375" y="107" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">Object becomes New Subject</text>
+
+  <line x1="495" y1="103" x2="545" y2="103" stroke="#475569" stroke-width="2"/>
+  <polygon points="545,98 555,103 545,108" fill="#475569"/>
+
+  <rect x="560" y="82" width="190" height="42" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="655" y="107" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">be + V3 (+ by S)</text>
+
+  <!-- Table Header -->
+  <rect x="32" y="142" width="736" height="34" rx="6" fill="#1E293B"/>
+  <text x="115" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Tense / Structure</text>
+  <text x="345" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Active Voice Pattern</text>
+  <text x="615" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Passive Voice Pattern (Technical)</text>
+
+  <!-- Row 1 -->
+  <rect x="32" y="178" width="736" height="40" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="48" y="202" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Present Simple</text>
+  <text x="220" y="202" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">S + V1(s/es) + O (e.g., tests the circuit)</text>
+  <text x="485" y="202" font-family="Arial, sans-serif" font-size="11.5" fill="#065F46">O + am/is/are + V3 (The circuit is tested.)</text>
+
+  <!-- Row 2 -->
+  <rect x="32" y="218" width="736" height="40" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="48" y="242" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Past Simple</text>
+  <text x="220" y="242" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">S + V2 + O (e.g., calibrated the meter)</text>
+  <text x="485" y="242" font-family="Arial, sans-serif" font-size="11.5" fill="#065F46">O + was/were + V3 (The meter was calibrated.)</text>
+
+  <!-- Row 3 -->
+  <rect x="32" y="258" width="736" height="40" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="48" y="282" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Continuous</text>
+  <text x="220" y="282" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">is/was + V-ing + O (is compiling data)</text>
+  <text x="485" y="282" font-family="Arial, sans-serif" font-size="11.5" fill="#065F46">is/was + being + V3 (Data is being compiled.)</text>
+
+  <!-- Row 4 -->
+  <rect x="32" y="298" width="736" height="40" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="48" y="322" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Perfect</text>
+  <text x="220" y="322" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">has/have/had + V3 + O (has checked)</text>
+  <text x="485" y="322" font-family="Arial, sans-serif" font-size="11.5" fill="#065F46">has/have/had + been + V3 (has been checked)</text>
+
+  <!-- Row 5 -->
+  <rect x="32" y="338" width="736" height="40" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="48" y="362" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Modal Verbs</text>
+  <text x="220" y="362" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">can/must/should + V1 + O</text>
+  <text x="485" y="362" font-family="Arial, sans-serif" font-size="11.5" fill="#065F46">can/must/should + be + V3 (must be grounded)</text>
+
+  <!-- Footer Note -->
+  <rect x="32" y="390" width="736" height="36" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="400" y="412" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Lab Report Tip: Omit "by the technician" when the process or result is more important than the doer.</text>
+</svg>

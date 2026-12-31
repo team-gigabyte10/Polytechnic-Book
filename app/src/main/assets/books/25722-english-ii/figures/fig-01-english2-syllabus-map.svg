@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <rect x="8" y="8" width="784" height="424" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="64" rx="16" fill="#1E3A8A"/>
+  <rect x="8" y="56" width="784" height="16" fill="#1E3A8A"/>
+  <text x="400" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BTEB Probidhan-2022: 25722 English-II Syllabus Map</text>
+  <text x="400" y="59" font-family="Arial, sans-serif" font-size="13" fill="#BFDBFE" text-anchor="middle">T-P-C: 2-0-2 | Total Marks: 100 (Theory Continuous: 40 + Theory Final: 60)</text>
+
+  <!-- Central Evaluation Bar -->
+  <rect x="40" y="92" width="280" height="58" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="180" y="116" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Theory Continuous (TC): 40 Marks</text>
+  <text x="180" y="136" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Class Test, Quiz, Attendance &amp; Assignment</text>
+
+  <rect x="340" y="92" width="420" height="58" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="550" y="116" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Theory Final (TF): 60 Marks (Board Exam)</text>
+  <text x="550" y="136" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Part A: Reading (15) + Part B: Grammar (15) + Part C: Composition (30)</text>
+
+  <!-- Part A -->
+  <rect x="40" y="172" width="224" height="236" rx="12" fill="#F8FAFC" stroke="#6366F1" stroke-width="2"/>
+  <rect x="40" y="172" width="224" height="38" rx="12" fill="#6366F1"/>
+  <rect x="40" y="198" width="224" height="12" fill="#6366F1"/>
+  <text x="152" y="196" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Part A: Reading (15 Marks)</text>
+  <text x="56" y="234" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Units 01 - 03 (Comprehension)</text>
+  <text x="56" y="258" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• 1971 &amp; Nelson Mandela</text>
+  <text x="56" y="278" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Etiquette, Manners &amp; Rights</text>
+  <text x="56" y="298" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Diaspora, Peace &amp; Conflict</text>
+  <text x="56" y="318" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Hakaluki Haor &amp; Kuakata</text>
+  <text x="56" y="338" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Myths &amp; Higher Education</text>
+  <rect x="56" y="358" width="192" height="36" rx="6" fill="#EEF2FF"/>
+  <text x="152" y="380" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#4338CA" text-anchor="middle">MCQ, Short Q&amp;A, Cloze Test</text>
+
+  <!-- Part B -->
+  <rect x="288" y="172" width="224" height="236" rx="12" fill="#F8FAFC" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="288" y="172" width="224" height="38" rx="12" fill="#0EA5E9"/>
+  <rect x="288" y="198" width="224" height="12" fill="#0EA5E9"/>
+  <text x="400" y="196" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Part B: Grammar (15 Marks)</text>
+  <text x="304" y="234" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Units 04 - 06 (Applied Rules)</text>
+  <text x="304" y="258" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Active &amp; Technical Passive Voice</text>
+  <text x="304" y="278" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Simple, Complex &amp; Compound</text>
+  <text x="304" y="298" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Sentence Completing (Clauses)</text>
+  <text x="304" y="318" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Prepositions &amp; Connectors</text>
+  <text x="304" y="338" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Punctuation &amp; Idioms/Phrases</text>
+  <rect x="304" y="358" width="192" height="36" rx="6" fill="#E0F2FE"/>
+  <text x="400" y="380" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#0369A1" text-anchor="middle">Transformation &amp; Gap Filling</text>
+
+  <!-- Part C -->
+  <rect x="536" y="172" width="224" height="236" rx="12" fill="#F8FAFC" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="536" y="172" width="224" height="38" rx="12" fill="#F59E0B"/>
+  <rect x="536" y="198" width="224" height="12" fill="#F59E0B"/>
+  <text x="648" y="196" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Part C: Composition (30 Marks)</text>
+  <text x="552" y="234" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Units 07 - 08 (Writing Skills)</text>
+  <text x="552" y="258" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Technical &amp; Lab Reports</text>
+  <text x="552" y="278" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Formal Emails &amp; Notices</text>
+  <text x="552" y="298" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Technical &amp; Social Essays</text>
+  <text x="552" y="318" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Pie Chart &amp; Bar Graph Analysis</text>
+  <text x="552" y="338" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">• Data Trend Description</text>
+  <rect x="552" y="358" width="192" height="36" rx="6" fill="#FEF3C7"/>
+  <text x="648" y="380" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#B45309" text-anchor="middle">Highest Weightage (50% of TF)</text>
+</svg>

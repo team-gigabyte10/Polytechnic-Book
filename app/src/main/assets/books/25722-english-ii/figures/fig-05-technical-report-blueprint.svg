@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <rect x="8" y="8" width="784" height="414" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="56" rx="16" fill="#1E293B"/>
+  <rect x="8" y="48" width="784" height="16" fill="#1E293B"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Technical &amp; Workplace Report Blueprint (IMRaD / Memo Format)</text>
+  <text x="400" y="55" font-family="Arial, sans-serif" font-size="12" fill="#CBD5E1" text-anchor="middle">Standard BTEB Examination Structure for Formal Investigation &amp; Lab Reports</text>
+
+  <!-- Step 1: Memo Header -->
+  <rect x="44" y="82" width="340" height="84" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="60" y="104" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF">1. Header Block (To / From / Date / Subject)</text>
+  <text x="60" y="124" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">To: The Principal / Chief Engineer</text>
+  <text x="60" y="140" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">From: Diploma Engineer / Lab Team</text>
+  <text x="60" y="156" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">Subject: Clear, action-oriented title</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="384" y1="124" x2="412" y2="124" stroke="#64748B" stroke-width="2"/>
+  <polygon points="412,119 422,124 412,129" fill="#64748B"/>
+
+  <!-- Step 2: Introduction & Scope -->
+  <rect x="424" y="82" width="332" height="84" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="440" y="104" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46">2. Introduction &amp; Objectives</text>
+  <text x="440" y="124" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Purpose of investigation or experiment</text>
+  <text x="440" y="140" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Scope, site/lab location, and date</text>
+  <text x="440" y="156" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Background context in 2-3 sentences</text>
+
+  <!-- Step 3: Methodology & Apparatus -->
+  <rect x="44" y="186" width="340" height="96" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="60" y="208" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E">3. Methodology &amp; Apparatus (Passive Voice)</text>
+  <text x="60" y="228" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Tools, instruments, or software used</text>
+  <text x="60" y="245" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Step-by-step inspection/test procedure</text>
+  <text x="60" y="262" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Example: "Voltage was measured at 3 nodes."</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="384" y1="234" x2="412" y2="234" stroke="#64748B" stroke-width="2"/>
+  <polygon points="412,229 422,234 412,239" fill="#64748B"/>
+
+  <!-- Step 4: Findings / Data -->
+  <rect x="424" y="186" width="332" height="96" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="1.5"/>
+  <text x="440" y="208" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6B21A8">4. Findings &amp; Data Analysis</text>
+  <text x="440" y="228" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Objective observations (bulleted/tabled)</text>
+  <text x="440" y="245" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Root causes identified with evidence</text>
+  <text x="440" y="262" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Avoid personal opinions or exaggeration</text>
+
+  <!-- Step 5: Conclusion & Recommendations -->
+  <rect x="44" y="302" width="712" height="98" rx="10" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="60" y="326" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A">5. Conclusion, Recommendations &amp; Sign-off</text>
+  <text x="60" y="348" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold">Conclusion:</tspan> Brief summary of the overall status or test outcome.</text>
+  <text x="60" y="366" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold">Recommendations:</tspan> Actionable numbered steps (e.g., "1. Replace damaged MCBs immediately.").</text>
+  <text x="60" y="384" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold">Sign-off:</tspan> Submitted by [Name], Roll/ID, Department, Date.</text>
+</svg>
