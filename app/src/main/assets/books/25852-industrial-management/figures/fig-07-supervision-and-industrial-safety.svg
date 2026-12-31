@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#991B1B"/>
+  <rect x="0" y="42" width="800" height="16" fill="#991B1B"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Delegation, 5S Workplace &amp; Industrial Safety</text>
+
+  <!-- Left: Delegation & Troubleshooting -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle">Delegation &amp; Problem Solving</text>
+
+  <rect x="50" y="130" width="310" height="125" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="205" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B91C1C" text-anchor="middle">Delegation of Authority (3 Elements)</text>
+  <text x="205" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">1. Authority (Power to decide)</text>
+  <text x="205" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">2. Responsibility (Duty to perform)</text>
+  <text x="205" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">3. Accountability (Answerability)</text>
+
+  <rect x="50" y="270" width="310" height="125" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="205" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B91C1C" text-anchor="middle">Troubleshooting &amp; PPE</text>
+  <text x="205" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Root Cause: Fishbone &amp; 5-Why</text>
+  <text x="205" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• PPE: Helmet, Goggles, Gloves,</text>
+  <text x="205" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">  Earplugs, Safety Shoes</text>
+
+  <!-- Right: 5S Methodology -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">Japanese 5S Methodology</text>
+
+  <rect x="425" y="128" width="325" height="46" rx="6" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="587" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">1. Sort (Seiri) — Remove unneeded items</text>
+
+  <rect x="425" y="182" width="325" height="46" rx="6" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="587" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">2. Set in Order (Seiton) — Place for everything</text>
+
+  <rect x="425" y="236" width="325" height="46" rx="6" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="587" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">3. Shine (Seiso) — Clean &amp; inspect</text>
+
+  <rect x="425" y="290" width="325" height="46" rx="6" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="587" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">4. Standardize (Seiketsu) — SOP rules</text>
+
+  <rect x="425" y="344" width="325" height="52" rx="6" fill="#D1FAE5" stroke="#059669"/>
+  <text x="587" y="375" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">5. Sustain (Shitsuke) — Maintain habit</text>
+</svg>
