@@ -1,0 +1,84 @@
+{
+  "id": "28553",
+  "code": "28553",
+  "title": "কম্পিউটার আর্কিটেকচার অ্যান্ড মাইক্রোপ্রসেসর (Computer Architecture & Microprocessor)",
+  "englishTitle": "Computer Architecture & Microprocessor",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 3,
+    "practical": 3,
+    "credit": 4
+  },
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "5th Semester",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "computer-architecture-and-microprocessor-28553-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: SAP-1 আর্কিটেকচার ও কম্পিউটার সংগঠন (SAP-1 & Computer Organization)",
+      "file": "chapters/01-sap1-and-computer-organization.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: CPU ডিজাইন, কন্ট্রোল ইউনিট ও অ্যাড্রেসিং মোড (CPU Design & Addressing Modes)",
+      "file": "chapters/02-cpu-design-and-addressing-modes.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: মেমোরি হায়ারার্কি, ক্যাশ ও I/O সংগঠন (Memory & I/O Organization)",
+      "file": "chapters/03-memory-and-io-organization.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: ৮০৮৬ মাইক্রোপ্রসেসর আর্কিটেকচার (8086 Microprocessor Architecture)",
+      "file": "chapters/04-8086-microprocessor-architecture.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: ৮০৮৬ অ্যাসেম্বলি ল্যাঙ্গুয়েজ প্রোগ্রামিং (8086 Assembly Programming)",
+      "file": "chapters/05-8086-assembly-programming.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: মেমোরি, I/O ইন্টারফেসিং ও ইন্টারাপ্ট (Interfacing & Interrupts)",
+      "file": "chapters/06-memory-io-and-interrupt-interfacing.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: আধুনিক প্রসেসর, ব্যবহারিক ল্যাব ও মডেল প্রশ্নাবলি (Advanced CPUs & Model Questions)",
+      "file": "chapters/07-advanced-processors-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

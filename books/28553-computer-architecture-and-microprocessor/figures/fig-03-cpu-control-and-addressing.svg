@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#4338CA"/>
+  <rect x="0" y="42" width="800" height="16" fill="#4338CA"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CPU Control Unit Design &amp; Addressing Modes</text>
+
+  <!-- Left: Hardwired vs Microprogrammed -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#312E81" text-anchor="middle">Control Unit Design Types</text>
+
+  <rect x="50" y="128" width="310" height="128" rx="8" fill="#FFFFFF" stroke="#818CF8"/>
+  <text x="205" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. Hardwired Control (RISC)</text>
+  <text x="205" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Uses Logic Gates &amp; Flip-Flops</text>
+  <text x="205" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Very Fast Execution Speed</text>
+  <text x="205" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">• Difficult to Modify Hardware</text>
+
+  <rect x="50" y="272" width="310" height="128" rx="8" fill="#FFFFFF" stroke="#818CF8"/>
+  <text x="205" y="296" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle">2. Microprogrammed (CISC)</text>
+  <text x="205" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Control Memory (ROM) Microcode</text>
+  <text x="205" y="342" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Flexible &amp; Easy to Update</text>
+  <text x="205" y="364" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">• Slightly Slower than Hardwired</text>
+
+  <!-- Right: Addressing Modes -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">5 Key Addressing Modes</text>
+
+  <rect x="425" y="126" width="325" height="48" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="587" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Immediate: MOV AX, 25H</text>
+  <text x="587" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Data is directly inside the instruction</text>
+
+  <rect x="425" y="182" width="325" height="48" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="587" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">Register: MOV AX, BX</text>
+  <text x="587" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Operand is inside CPU register (Fastest)</text>
+
+  <rect x="425" y="238" width="325" height="48" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="587" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">Direct: MOV AX, [1200H]</text>
+  <text x="587" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Memory offset is given directly</text>
+
+  <rect x="425" y="294" width="325" height="48" rx="8" fill="#FCE7F3" stroke="#DB2777"/>
+  <text x="587" y="314" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9D174D" text-anchor="middle">Register Indirect: MOV AX, [BX]</text>
+  <text x="587" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Address is held in pointer register BX</text>
+
+  <rect x="425" y="350" width="325" height="48" rx="8" fill="#EDE9FE" stroke="#7C3AED"/>
+  <text x="587" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle">Indexed: MOV AX, [BX+SI+05H]</text>
+  <text x="587" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Effective Address = Base + Index + Offset</text>
+</svg>

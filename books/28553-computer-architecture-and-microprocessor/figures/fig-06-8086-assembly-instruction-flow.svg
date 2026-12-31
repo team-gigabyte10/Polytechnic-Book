@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#047857"/>
+  <rect x="0" y="42" width="800" height="16" fill="#047857"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8086 Assembly Program Structure &amp; Instruction Groups</text>
+
+  <!-- Left: Program Segments -->
+  <rect x="30" y="80" width="335" height="335" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="197" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">emu8086 / MASM Structure</text>
+
+  <rect x="50" y="128" width="295" height="48" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="197" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">.MODEL SMALL / .STACK 100H</text>
+  <text x="197" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Memory Model &amp; 256-Byte Stack</text>
+
+  <rect x="50" y="186" width="295" height="55" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="197" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">.DATA Segment</text>
+  <text x="197" y="226" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Variables: DB (8-bit), DW (16-bit)</text>
+
+  <rect x="50" y="251" width="295" height="90" rx="8" fill="#FFFFFF" stroke="#059669"/>
+  <text x="197" y="273" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">.CODE Segment (MAIN PROC)</text>
+  <text x="197" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">MOV AX, @DATA  ; Init DS</text>
+  <text x="197" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">MOV DS, AX     ; Logic Instructions</text>
+  <text x="197" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">MOV AH, 4CH / INT 21H ; Exit</text>
+
+  <text x="197" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">Assembler -&gt; Object (.OBJ) -&gt; .EXE</text>
+
+  <!-- Right: Instruction Groups -->
+  <rect x="390" y="80" width="380" height="335" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="580" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">6 Core 8086 Instruction Groups</text>
+
+  <rect x="410" y="128" width="340" height="40" rx="6" fill="#EFF6FF" stroke="#3B82F6"/>
+  <text x="580" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. Data Transfer: MOV, PUSH, POP, XCHG, LEA</text>
+
+  <rect x="410" y="176" width="340" height="40" rx="6" fill="#ECFDF5" stroke="#10B981"/>
+  <text x="580" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">2. Arithmetic: ADD, SUB, MUL, DIV, INC, CMP</text>
+
+  <rect x="410" y="224" width="340" height="40" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="580" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">3. Logical &amp; Shift: AND, OR, XOR, SHL, ROL</text>
+
+  <rect x="410" y="272" width="340" height="40" rx="6" fill="#FCE7F3" stroke="#DB2777"/>
+  <text x="580" y="296" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9D174D" text-anchor="middle">4. Branching: JMP, JZ, JNZ, CALL, RET, LOOP</text>
+
+  <rect x="410" y="320" width="340" height="40" rx="6" fill="#EDE9FE" stroke="#7C3AED"/>
+  <text x="580" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle">5. String: MOVSB, CMPSB, SCASB, REP</text>
+
+  <rect x="410" y="368" width="340" height="36" rx="6" fill="#E2E8F0" stroke="#64748B"/>
+  <text x="580" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">6. Control: CLC, STC, CLI, STI, HLT, NOP</text>
+</svg>

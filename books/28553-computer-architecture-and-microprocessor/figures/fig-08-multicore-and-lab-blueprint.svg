@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#1E293B"/>
+  <rect x="0" y="42" width="800" height="16" fill="#1E293B"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Modern Multi-Core CPU Architecture &amp; Lab Blueprint</text>
+
+  <!-- Left: Multi-Core CPU Die -->
+  <rect x="30" y="80" width="370" height="335" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="215" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Quad-Core Processor Die (64-bit)</text>
+
+  <rect x="50" y="126" width="155" height="82" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="127" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">Core 0 (2 Threads)</text>
+  <text x="127" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">ALU + FPU + L1/L2</text>
+
+  <rect x="225" y="126" width="155" height="82" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="302" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">Core 1 (2 Threads)</text>
+  <text x="302" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">ALU + FPU + L1/L2</text>
+
+  <rect x="50" y="220" width="155" height="82" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="127" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">Core 2 (2 Threads)</text>
+  <text x="127" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">ALU + FPU + L1/L2</text>
+
+  <rect x="225" y="220" width="155" height="82" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="302" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">Core 3 (2 Threads)</text>
+  <text x="302" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">ALU + FPU + L1/L2</text>
+
+  <rect x="50" y="316" width="330" height="44" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="215" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">Shared L3 Cache + Memory Controller</text>
+
+  <text x="215" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="middle">SMT / Hyper-Threading + SIMD (AVX / NEON)</text>
+
+  <!-- Right: Lab & Exam Blueprint -->
+  <rect x="420" y="80" width="350" height="335" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="595" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">Practical Lab &amp; Exam Blueprint</text>
+
+  <rect x="440" y="128" width="310" height="120" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="595" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8" text-anchor="middle">emu8086 &amp; Hardware Labs (50 Marks)</text>
+  <text x="595" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">• 8/16-bit Arithmetic &amp; Flag Check</text>
+  <text x="595" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">• Array Min/Max &amp; Bubble Sort</text>
+  <text x="595" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">• DOS INT 21H I/O &amp; 8255 LED Control</text>
+
+  <rect x="440" y="264" width="310" height="132" rx="8" fill="#DBEAFE" stroke="#3B82F6"/>
+  <text x="595" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">BTEB Written Exam (90 Marks)</text>
+  <text x="595" y="314" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Part A: Very Short (2 x 10 = 20 Marks)</text>
+  <text x="595" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Part B: Short Questions (4 x 10 = 40 Marks)</text>
+  <text x="595" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Part C: Essay &amp; Diagrams (10 x 3 = 30 Marks)</text>
+</svg>
