@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F172A"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F172A"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Laser Printer 6-Step Electrophotographic (EP) Process</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">Charging → Exposing → Developing → Transferring → Fusing → Cleaning</text>
+
+  <!-- 6 Steps Grid -->
+  <rect x="44" y="86" width="215" height="96" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="151" y="114" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. Charging</text>
+  <text x="151" y="138" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Primary Corona applies</text>
+  <text x="151" y="156" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">uniform -600V to Drum</text>
+
+  <line x1="259" y1="134" x2="285" y2="134" stroke="#475569" stroke-width="2"/>
+  <polygon points="285,129 293,134 285,139" fill="#475569"/>
+
+  <rect x="295" y="86" width="215" height="96" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="402" y="114" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#065F46" text-anchor="middle">2. Exposing</text>
+  <text x="402" y="138" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Laser beam writes latent</text>
+  <text x="402" y="156" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">electrostatic image on Drum</text>
+
+  <line x1="510" y1="134" x2="536" y2="134" stroke="#475569" stroke-width="2"/>
+  <polygon points="536,129 544,134 536,139" fill="#475569"/>
+
+  <rect x="546" y="86" width="210" height="96" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="651" y="114" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#92400E" text-anchor="middle">3. Developing</text>
+  <text x="651" y="138" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Toner powder adheres to</text>
+  <text x="651" y="156" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">laser-exposed drum areas</text>
+
+  <!-- Step 4, 5, 6 -->
+  <rect x="44" y="210" width="215" height="96" rx="10" fill="#F3E8FF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="151" y="238" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#5B21B6" text-anchor="middle">4. Transferring</text>
+  <text x="151" y="262" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Transfer roller pulls toner</text>
+  <text x="151" y="280" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">from Drum onto Paper</text>
+
+  <line x1="259" y1="258" x2="285" y2="258" stroke="#475569" stroke-width="2"/>
+  <polygon points="285,253 293,258 285,263" fill="#475569"/>
+
+  <rect x="295" y="210" width="215" height="96" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="402" y="238" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#991B1B" text-anchor="middle">5. Fusing</text>
+  <text x="402" y="262" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Heated rollers (~200°C)</text>
+  <text x="402" y="280" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">melt &amp; bond toner permanently</text>
+
+  <line x1="510" y1="258" x2="536" y2="258" stroke="#475569" stroke-width="2"/>
+  <polygon points="536,253 544,258 536,263" fill="#475569"/>
+
+  <rect x="546" y="210" width="210" height="96" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2"/>
+  <text x="651" y="238" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F766E" text-anchor="middle">6. Cleaning</text>
+  <text x="651" y="262" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">Rubber blade wipes excess</text>
+  <text x="651" y="280" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">toner for the next page</text>
+
+  <!-- Footer -->
+  <text x="400" y="336" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#475569" text-anchor="middle">Inkjet uses liquid CMYK droplets; Laser uses dry toner; Plotters draw large CAD vector blueprints.</text>
+</svg>
