@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#991B1B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#991B1B"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Greenhouse Effect, Ozone Layer &amp; Acid Rain</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#FECACA" text-anchor="middle">CO₂/CH₄ Trap Heat (Global Warming)  |  CFCs Deplete O₃ (UV Shield)  |  SO₂/NOₓ Cause Acid Rain</text>
+
+  <!-- 1. Greenhouse Effect -->
+  <rect x="34" y="82" width="234" height="260" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="151" y="108" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#991B1B" text-anchor="middle">1. Greenhouse Effect</text>
+  <circle cx="151" cy="146" r="20" fill="#FACC15"/>
+  <line x1="151" y1="168" x2="151" y2="236" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="60" y="196" width="182" height="18" rx="4" fill="#FCA5A5" fill-opacity="0.7"/>
+  <text x="151" y="209" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#7F1D1D" text-anchor="middle">CO₂, CH₄, N₂O Blanket</text>
+  <rect x="54" y="240" width="194" height="24" rx="4" fill="#065F46"/>
+  <text x="151" y="256" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Earth Surface Warms</text>
+  <text x="151" y="294" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Traps infrared heat →</text>
+  <text x="151" y="312" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#DC2626" text-anchor="middle">Sea-Level Rise &amp; Floods</text>
+
+  <!-- 2. Ozone Depletion -->
+  <rect x="283" y="82" width="234" height="260" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="400" y="108" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">2. Ozone Layer (O₃)</text>
+  <rect x="303" y="142" width="194" height="28" rx="6" fill="#93C5FD" stroke="#2563EB"/>
+  <text x="400" y="160" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A" text-anchor="middle">Stratosphere O₃ Shield</text>
+  <text x="400" y="200" font-family="Arial, sans-serif" font-size="11.5" fill="#DC2626" font-weight="bold" text-anchor="middle">CFCs destroy O₃ → UV-B enters</text>
+  <rect x="303" y="230" width="194" height="58" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="400" y="254" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#065F46" text-anchor="middle">Montreal Protocol (1987)</text>
+  <text x="400" y="274" font-family="Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Phased out CFC refrigerants</text>
+
+  <!-- 3. Acid Rain -->
+  <rect x="532" y="82" width="234" height="260" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="649" y="108" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#92400E" text-anchor="middle">3. Acid Rain (pH &lt; 5.6)</text>
+  <rect x="552" y="138" width="194" height="44" rx="8" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="649" y="158" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#92400E" text-anchor="middle">SO₂ + NOₓ + H₂O (Rain)</text>
+  <text x="649" y="174" font-family="Arial, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">→ H₂SO₄ &amp; HNO₃</text>
+  <text x="649" y="218" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Damages crops &amp; soil</text>
+  <text x="649" y="242" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Corrodes marble/concrete</text>
+  <text x="649" y="266" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Harms aquatic life</text>
+</svg>

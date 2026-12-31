@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#312E81"/>
+  <rect x="8" y="46" width="784" height="16" fill="#312E81"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Noise Pollution Standards (dB) &amp; Soil Remediation</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">Bangladesh Zone-wise Sound Limits (Day/Night)  |  Soil Pollution &amp; Bioremediation</text>
+
+  <!-- Left: Noise Levels -->
+  <rect x="34" y="82" width="356" height="260" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="212" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Bangladesh Noise Standards (dB)</text>
+
+  <rect x="52" y="128" width="320" height="44" rx="6" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="212" y="148" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">Silent Zone (Hospital/School)</text>
+  <text x="212" y="164" font-family="Arial, sans-serif" font-size="11" fill="#14532D" text-anchor="middle">Day: 50 dB  |  Night: 40 dB</text>
+
+  <rect x="52" y="180" width="320" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="212" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Residential Area (আবাসিক)</text>
+  <text x="212" y="216" font-family="Arial, sans-serif" font-size="11" fill="#1E3A8A" text-anchor="middle">Day: 55 dB  |  Night: 45 dB</text>
+
+  <rect x="52" y="232" width="320" height="44" rx="6" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="212" y="252" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">Commercial Area (বাণিজ্যিক)</text>
+  <text x="212" y="268" font-family="Arial, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">Day: 70 dB  |  Night: 60 dB</text>
+
+  <rect x="52" y="284" width="320" height="44" rx="6" fill="#FEE2E2" stroke="#DC2626"/>
+  <text x="212" y="304" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">Industrial Area (শিল্প)</text>
+  <text x="212" y="320" font-family="Arial, sans-serif" font-size="11" fill="#7F1D1D" text-anchor="middle">Day: 75 dB  |  Night: 70 dB</text>
+
+  <!-- Right: Soil Pollution -->
+  <rect x="410" y="82" width="356" height="260" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="588" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Soil Pollution &amp; Control</text>
+
+  <rect x="430" y="128" width="316" height="92" rx="8" fill="#FFFFFF" stroke="#DC2626"/>
+  <text x="588" y="152" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#991B1B" text-anchor="middle">Major Soil Pollutants</text>
+  <text x="448" y="176" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Non-biodegradable Plastics &amp; Polythene</text>
+  <text x="448" y="198" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• Heavy Metals (Pb, Hg, Cd) from E-Waste</text>
+
+  <rect x="430" y="234" width="316" height="92" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="588" y="258" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">Remediation &amp; Prevention</text>
+  <text x="448" y="282" font-family="Arial, sans-serif" font-size="11.5" fill="#047857">• Organic Compost instead of excess urea</text>
+  <text x="448" y="304" font-family="Arial, sans-serif" font-size="11.5" fill="#047857">• Bioremediation (Microbes clean soil)</text>
+</svg>
