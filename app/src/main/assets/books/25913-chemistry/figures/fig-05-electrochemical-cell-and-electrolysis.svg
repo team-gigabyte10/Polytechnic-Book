@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <rect x="8" y="8" width="784" height="404" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#1E293B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#1E293B"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Electrolysis Cell &amp; Faraday's Law Principles</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">Anode = Oxidation (+)  |  Cathode = Reduction (-)  |  W = Z·I·t (1F = 96,500 C)</text>
+
+  <!-- DC Battery at Top -->
+  <rect x="330" y="80" width="140" height="40" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="400" y="105" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">DC Power (+ | -)</text>
+
+  <!-- Wires -->
+  <polyline points="330,100 220,100 220,155" fill="none" stroke="#DC2626" stroke-width="3"/>
+  <polyline points="470,100 580,100 580,155" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <text x="275" y="92" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626" text-anchor="middle">e⁻ flow ←</text>
+  <text x="525" y="92" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2563EB" text-anchor="middle">e⁻ flow →</text>
+
+  <!-- Beaker / Tank -->
+  <rect x="130" y="150" width="540" height="200" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+  <text x="400" y="334" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0369A1" text-anchor="middle">Electrolyte Solution (e.g., CuSO₄ / NaCl aq.)</text>
+
+  <!-- Anode (+) -->
+  <rect x="195" y="155" width="50" height="145" rx="4" fill="#FCA5A5" stroke="#DC2626" stroke-width="2"/>
+  <text x="220" y="220" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">ANODE</text>
+  <text x="220" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">(+)</text>
+
+  <!-- Cathode (-) -->
+  <rect x="555" y="155" width="50" height="145" rx="4" fill="#93C5FD" stroke="#2563EB" stroke-width="2"/>
+  <text x="580" y="220" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle">CATHODE</text>
+  <text x="580" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle">(-)</text>
+
+  <!-- Ions Moving -->
+  <circle cx="340" cy="210" r="18" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="340" y="215" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="middle">A⁻</text>
+  <line x1="316" y1="210" x2="260" y2="210" stroke="#DC2626" stroke-width="2"/>
+  <polygon points="260,205 250,210 260,215" fill="#DC2626"/>
+
+  <circle cx="460" cy="255" r="18" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="460" y="260" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB" text-anchor="middle">C⁺</text>
+  <line x1="484" y1="255" x2="540" y2="255" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="540,250 550,255 540,260" fill="#2563EB"/>
+
+  <!-- Bottom Summary -->
+  <rect x="40" y="362" width="350" height="36" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="215" y="384" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">Anode: Oxidation (Loss of e⁻) → Anions attracted</text>
+
+  <rect x="410" y="362" width="350" height="36" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="585" y="384" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Cathode: Reduction (Gain of e⁻) → Metal deposited</text>
+</svg>

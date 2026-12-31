@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <rect x="8" y="8" width="784" height="404" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#1E3A8A"/>
+  <rect x="8" y="46" width="784" height="16" fill="#1E3A8A"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Bohr's Atomic Model &amp; Orbital Shapes (s, p)</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="12" fill="#BFDBFE" text-anchor="middle">Energy Shells (K, L, M) with Max Electrons 2n² &amp; Subshell Geometry</text>
+
+  <!-- Left: Bohr Model -->
+  <rect x="30" y="80" width="380" height="310" rx="12" fill="#F8FAFC" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="220" y="106" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Bohr's Energy Shells (2n² Rule)</text>
+
+  <!-- Concentric Orbits -->
+  <circle cx="220" cy="238" r="115" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="220" cy="238" r="80" fill="none" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="220" cy="238" r="45" fill="none" stroke="#3B82F6" stroke-width="2"/>
+  <!-- Nucleus -->
+  <circle cx="220" cy="238" r="16" fill="#EF4444" stroke="#991B1B" stroke-width="1.5"/>
+  <text x="220" y="242" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+Ze</text>
+
+  <!-- Electrons -->
+  <circle cx="220" cy="193" r="5" fill="#2563EB"/>
+  <circle cx="220" cy="283" r="5" fill="#2563EB"/>
+  <circle cx="300" cy="238" r="5" fill="#059669"/>
+  <circle cx="140" cy="238" r="5" fill="#059669"/>
+  <circle cx="335" cy="238" r="5" fill="#D97706"/>
+
+  <!-- Labels -->
+  <text x="255" y="192" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">K (n=1): 2e⁻</text>
+  <text x="275" y="162" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#059669">L (n=2): 8e⁻</text>
+  <text x="295" y="130" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#B45309">M (n=3): 18e⁻</text>
+
+  <text x="220" y="374" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#334155" text-anchor="middle">Angular Momentum: mvr = nh / 2π</text>
+
+  <!-- Right: Orbital Shapes -->
+  <rect x="430" y="80" width="340" height="310" rx="12" fill="#F8FAFC" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="600" y="106" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Subshell Orbital Shapes</text>
+
+  <!-- s-orbital -->
+  <circle cx="515" cy="185" r="42" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <line x1="460" y1="185" x2="570" y2="185" stroke="#94A3B8" stroke-width="1"/>
+  <line x1="515" y1="130" x2="515" y2="240" stroke="#94A3B8" stroke-width="1"/>
+  <text x="515" y="254" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">s-orbital (l = 0)</text>
+  <text x="515" y="270" font-family="Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Spherical (Max 2e⁻)</text>
+
+  <!-- p-orbital -->
+  <ellipse cx="685" cy="158" rx="18" ry="28" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <ellipse cx="685" cy="212" rx="18" ry="28" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <line x1="635" y1="185" x2="735" y2="185" stroke="#94A3B8" stroke-width="1"/>
+  <line x1="685" y1="125" x2="685" y2="245" stroke="#94A3B8" stroke-width="1"/>
+  <text x="685" y="254" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">p-orbital (l = 1)</text>
+  <text x="685" y="270" font-family="Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Dumbbell (Max 6e⁻)</text>
+
+  <!-- Aufbau Order Box -->
+  <rect x="452" y="294" width="296" height="76" rx="8" fill="#EEF2FF" stroke="#6366F1"/>
+  <text x="600" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#4338CA" text-anchor="middle">Aufbau Filling Order (n + l Rule)</text>
+  <text x="600" y="338" font-family="Arial, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="middle">1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d &lt; 4p</text>
+  <text x="600" y="356" font-family="Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Exception: Cr(24) = 3d⁵ 4s¹, Cu(29) = 3d¹⁰ 4s¹</text>
+</svg>
