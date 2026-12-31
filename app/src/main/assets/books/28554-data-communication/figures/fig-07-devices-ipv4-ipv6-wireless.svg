@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#6D28D9"/>
+  <rect x="0" y="42" width="800" height="16" fill="#6D28D9"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Networking Devices, IPv4 / IPv6 &amp; Wireless Technologies</text>
+
+  <!-- Left: Networking Devices -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#4C1D95" text-anchor="middle">Communication Devices by OSI Layer</text>
+
+  <rect x="50" y="128" width="310" height="60" rx="8" fill="#FFFFFF" stroke="#A78BFA"/>
+  <text x="205" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">Hub / Repeater (Layer 1)</text>
+  <text x="205" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Broadcasts electrical bits to all ports</text>
+
+  <rect x="50" y="198" width="310" height="60" rx="8" fill="#FFFFFF" stroke="#A78BFA"/>
+  <text x="205" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">Switch / Bridge (Layer 2)</text>
+  <text x="205" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Forwards frames using 48-bit MAC Address</text>
+
+  <rect x="50" y="268" width="310" height="60" rx="8" fill="#FFFFFF" stroke="#A78BFA"/>
+  <text x="205" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">Router (Layer 3)</text>
+  <text x="205" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Routes packets across networks using IP</text>
+
+  <rect x="50" y="338" width="310" height="60" rx="8" fill="#FFFFFF" stroke="#A78BFA"/>
+  <text x="205" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">Gateway &amp; MODEM</text>
+  <text x="205" y="380" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Protocol Translator &amp; Digital&lt;-&gt;Analog</text>
+
+  <!-- Right: IPv4/IPv6 & Wireless -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">IP Addressing &amp; Wireless</text>
+
+  <rect x="425" y="128" width="325" height="125" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="587" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8" text-anchor="middle">IPv4 (32-bit) vs IPv6 (128-bit)</text>
+  <text x="587" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• IPv4: Dotted Decimal (192.168.1.1)</text>
+  <text x="587" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">  Classes: A (1-126), B (128-191), C (192-223)</text>
+  <text x="587" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">• IPv6: Hexadecimal (2001:0db8::1)</text>
+
+  <rect x="425" y="268" width="325" height="130" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text x="587" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">Wireless &amp; Mobile Evolution</text>
+  <text x="587" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Wi-Fi (802.11) | Bluetooth (802.15.1)</text>
+  <text x="587" y="342" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• 1G (Voice) -&gt; 2G (GSM) -&gt; 3G (Data)</text>
+  <text x="587" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">• 4G (LTE All-IP) -&gt; 5G (Ultra-Low Latency)</text>
+</svg>

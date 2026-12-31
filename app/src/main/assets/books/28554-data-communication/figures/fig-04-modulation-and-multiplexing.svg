@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#7C3AED"/>
+  <rect x="0" y="42" width="800" height="16" fill="#7C3AED"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Modulation, PCM Steps &amp; Multiplexing (FDM / TDM / WDM)</text>
+
+  <!-- Top Left: Analog & Digital -->
+  <rect x="30" y="80" width="355" height="165" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="207" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle">Analog Modulation &amp; PCM</text>
+  <text x="207" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• AM: Amplitude varies | FM: Frequency varies</text>
+  <text x="207" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• PM: Phase varies</text>
+  <rect x="50" y="170" width="315" height="60" rx="8" fill="#FFFFFF" stroke="#A78BFA"/>
+  <text x="207" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle">PCM (Analog -&gt; Digital):</text>
+  <text x="207" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">1. Sampling (fs &gt;= 2*fmax) -&gt; 2. Quantization -&gt; 3. Encoding</text>
+
+  <!-- Top Right: Line Coding -->
+  <rect x="410" y="80" width="360" height="165" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="590" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Digital Line Coding</text>
+  <text x="590" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• NRZ (Non-Return to Zero): Constant voltage</text>
+  <text x="590" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• RZ (Return to Zero): Returns to 0 mid-bit</text>
+  <text x="590" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="middle">• Manchester: Mid-bit transition (Ethernet)</text>
+  <text x="590" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Converts binary 0/1 into electrical signal</text>
+
+  <!-- Bottom: Multiplexing -->
+  <rect x="30" y="265" width="740" height="155" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <text x="400" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">Multiplexing (Many Signals -&gt; One Shared Link)</text>
+
+  <rect x="55" y="312" width="215" height="90" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="162" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">FDM (Analog)</text>
+  <text x="162" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Divides bandwidth into</text>
+  <text x="162" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">frequency bands (Radio/TV)</text>
+
+  <rect x="292" y="312" width="215" height="90" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="400" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">TDM (Digital)</text>
+  <text x="400" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Assigns fixed time slots</text>
+  <text x="400" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">to each channel (T1/E1)</text>
+
+  <rect x="530" y="312" width="215" height="90" rx="8" fill="#FFFFFF" stroke="#34D399"/>
+  <text x="637" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">WDM (Optical Fiber)</text>
+  <text x="637" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Combines multiple light</text>
+  <text x="637" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">wavelengths (Colors)</text>
+</svg>

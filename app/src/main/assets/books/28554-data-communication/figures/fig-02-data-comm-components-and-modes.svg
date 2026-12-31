@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F766E"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F766E"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5 Components of Data Communication &amp; Transmission Modes</text>
+
+  <!-- Top: 5 Components -->
+  <rect x="35" y="78" width="730" height="135" rx="12" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2"/>
+  <text x="400" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#115E59" text-anchor="middle">5 Fundamental Components</text>
+
+  <rect x="55" y="122" width="135" height="72" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="122" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. Sender</text>
+  <text x="122" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">(PC / Mobile)</text>
+
+  <rect x="260" y="122" width="280" height="72" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="400" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">3. Transmission Medium</text>
+  <text x="400" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">2. Message (Data) + 5. Protocol (Rules)</text>
+  <text x="400" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Cable / Fiber / Wireless</text>
+
+  <rect x="610" y="122" width="135" height="72" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="677" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">4. Receiver</text>
+  <text x="677" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">(Server / Device)</text>
+
+  <line x1="192" y1="158" x2="252" y2="158" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="258,158 248,152 248,164" fill="#1E293B"/>
+  <line x1="542" y1="158" x2="602" y2="158" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="608,158 598,152 598,164" fill="#1E293B"/>
+
+  <!-- Bottom: 3 Modes -->
+  <rect x="35" y="232" width="230" height="185" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="150" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">1. Simplex (One-Way)</text>
+  <text x="150" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563EB" text-anchor="middle">Sender --------&gt; Receiver</text>
+  <text x="150" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Only one device can transmit</text>
+  <text x="150" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">Ex: Radio, TV, Keyboard</text>
+
+  <rect x="285" y="232" width="230" height="185" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="400" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">2. Half-Duplex (Alternate)</text>
+  <text x="400" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#D97706" text-anchor="middle">A --------&gt; B (Time 1)</text>
+  <text x="400" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#D97706" text-anchor="middle">A &lt;-------- B (Time 2)</text>
+  <text x="400" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Both transmit, not at same time</text>
+  <text x="400" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">Ex: Walkie-Talkie</text>
+
+  <rect x="535" y="232" width="230" height="185" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="650" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">3. Full-Duplex (Simultaneous)</text>
+  <text x="650" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">A &lt;==========&gt; B</text>
+  <text x="650" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Both transmit at same time</text>
+  <text x="650" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">Ex: Telephone, Ethernet</text>
+</svg>
