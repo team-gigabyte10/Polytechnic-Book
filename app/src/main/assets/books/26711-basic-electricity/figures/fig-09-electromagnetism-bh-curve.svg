@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370">
+  <rect width="820" height="370" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#312E81"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">সলিনয়েডের তড়িৎচুম্বকত্ব ও B–H হিস্টেরেসিস লুপ</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#C7D2FE">অধ্যায় ১৩ — MMF = N·I, ফ্লাক্স Φ = MMF / S এবং চৌম্বক শৈথিল্য (Hysteresis)</text>
+
+  <!-- Left: Solenoid & Magnetic Circuit -->
+  <rect x="28" y="82" width="366" height="264" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="211" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#1E3A8A">১. সলিনয়েড ও চৌম্বক সার্কিট</text>
+  <rect x="116" y="150" width="190" height="46" rx="6" fill="#CBD5E1" stroke="#475569" stroke-width="1.8"/>
+  <text x="211" y="178" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">লোহার কোর (Core)</text>
+  <!-- Windings -->
+  <path d="M 136 146 Q 146 130, 156 146 M 166 146 Q 176 130, 186 146 M 196 146 Q 206 130, 216 146 M 226 146 Q 236 130, 246 146 M 256 146 Q 266 130, 276 146" fill="none" stroke="#DC2626" stroke-width="3"/>
+  <text x="92" y="178" font-family="sans-serif" font-size="14" font-weight="bold" fill="#DC2626">S</text>
+  <text x="322" y="178" font-family="sans-serif" font-size="14" font-weight="bold" fill="#059669">N</text>
+  <text x="211" y="232" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">MMF = N × I (AT)</text>
+  <text x="211" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">চৌম্বক ফ্লাক্স: Φ = MMF / S (Wb)</text>
+  <text x="211" y="280" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">ফ্লাক্স ঘনত্ব B = Φ / A (Tesla)</text>
+  <text x="211" y="302" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">রিল্যাক্ট্যান্স S = l / (μ₀ μ_r A)</text>
+
+  <!-- Right: B-H Hysteresis Loop -->
+  <rect x="412" y="82" width="380" height="264" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="602" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A">২. B–H হিস্টেরেসিস লুপ (Hysteresis Loop)</text>
+  <line x1="462" y1="216" x2="742" y2="216" stroke="#334155" stroke-width="1.8"/>
+  <line x1="602" y1="316" x2="602" y2="122" stroke="#334155" stroke-width="1.8"/>
+  <text x="736" y="232" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">+H</text>
+  <text x="612" y="132" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">+B</text>
+  <!-- Hysteresis loop -->
+  <path d="M 500 286 C 540 286, 560 154, 704 146 C 664 146, 644 278, 500 286 Z" fill="#DBEAFE" fill-opacity="0.55" stroke="#2563EB" stroke-width="2.8"/>
+  <text x="602" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A">লুপের ক্ষেত্রফল = প্রতি চক্রে হিস্টেরেসিস অপচয় (Loss)</text>
+</svg>
