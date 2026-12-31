@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400">
+  <rect width="820" height="400" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#6D28D9"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">‘অর্ধাঙ্গী’ প্রবন্ধ — সমাজ-শকটের দুই চাকা ও নারী-পুরুষ সমতা মডেল</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DDD6FE">বেগম রোকেয়া সাখাওয়াত হোসেন (মতিচূর ১ম খণ্ড, ১৯০৪)</text>
+
+  <!-- Left Panel: Unbalanced Chariot -->
+  <rect x="30" y="86" width="366" height="240" rx="14" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+  <text x="213" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991B1B">অসম সমাজ-শকট (বাস্তব অবনতি)</text>
+
+  <!-- Chariot Frame Left -->
+  <line x1="110" y1="215" x2="310" y2="235" stroke="#475569" stroke-width="5"/>
+  <rect x="145" y="150" width="130" height="48" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="210" y="179" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#991B1B">স্থবির সমাজ-রথ</text>
+
+  <!-- Big Wheel (Man) -->
+  <circle cx="120" cy="220" r="46" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="4"/>
+  <circle cx="120" cy="220" r="8" fill="#1D4ED8"/>
+  <text x="120" y="210" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">পুরুষ</text>
+  <text x="120" y="244" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1E40AF">(শিক্ষিত ও বড় চাকা)</text>
+
+  <!-- Small Wheel (Woman) -->
+  <circle cx="305" cy="242" r="24" fill="#FECACA" stroke="#DC2626" stroke-width="3.5"/>
+  <circle cx="305" cy="242" r="5" fill="#DC2626"/>
+  <text x="305" y="286" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#991B1B">নারী (অশিক্ষিত ও ছোট চাকা)</text>
+
+  <text x="213" y="314" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">ফলাফল: গাড়ি সামনে এগোয় না, একই স্থানে ঘুরপাক খায়</text>
+
+  <!-- Right Panel: Balanced Chariot -->
+  <rect x="424" y="86" width="366" height="240" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8"/>
+  <text x="607" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065F46">সুষম সমাজ-শকট (রোকেয়ার আদর্শ)</text>
+
+  <!-- Chariot Frame Right -->
+  <line x1="510" y1="220" x2="704" y2="220" stroke="#047857" stroke-width="5"/>
+  <rect x="542" y="146" width="130" height="48" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
+  <text x="607" y="175" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">প্রগতিশীল সমাজ →</text>
+
+  <!-- Equal Wheel Left (Man) -->
+  <circle cx="518" cy="220" r="44" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="4"/>
+  <circle cx="518" cy="220" r="8" fill="#1D4ED8"/>
+  <text x="518" y="210" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A">পুরুষ</text>
+  <text x="518" y="244" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1E40AF">(সমান চাকা)</text>
+
+  <!-- Equal Wheel Right (Woman) -->
+  <circle cx="696" cy="220" r="44" fill="#EDE9FE" stroke="#7C3AED" stroke-width="4"/>
+  <circle cx="696" cy="220" r="8" fill="#7C3AED"/>
+  <text x="696" y="210" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#5B21B6">নারী</text>
+  <text x="696" y="244" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6D28D9">(সুশিক্ষিত ও সমান চাকা)</text>
+
+  <text x="607" y="314" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#047857">ফলাফল: উভয়ের সমান শিক্ষা ও মর্যাদায় জাতির দ্রুত অগ্রগতি</text>
+
+  <!-- Footer -->
+  <rect x="30" y="344" width="760" height="38" rx="8" fill="#F5F3FF" stroke="#DDD6FE"/>
+  <text x="410" y="368" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#4C1D95">রোকেয়ার মূল সূত্র: মানসিক দাসত্ব ও অলংকারের শৃঙ্খল ত্যাগ → সুশিক্ষা + আত্মনির্ভরতা = প্রকৃত ‘অর্ধাঙ্গী’</text>
+</svg>

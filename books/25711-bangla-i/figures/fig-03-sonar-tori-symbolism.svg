@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420">
+  <rect width="820" height="420" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#1E40AF"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">‘সোনার তরী’ কবিতার দ্বিস্তর অর্থ: দৃশ্যমান রূপ বনাম প্রতীকী দর্শন</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">রবীন্দ্রনাথ ঠাকুর — ব্যক্তি-স্রষ্টার নশ্বরতা বনাম সৃষ্টিকর্মের অমরত্ব</text>
+
+  <!-- Left Column: Literal -->
+  <rect x="34" y="86" width="230" height="262" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="34" y="86" width="230" height="34" rx="12" fill="#D97706"/>
+  <text x="149" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">দৃশ্যমান উপাদান (Literal)</text>
+
+  <rect x="50" y="134" width="198" height="36" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="149" y="157" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400E">ছোটো ধানখেত ও বাঁকা জল</text>
+
+  <rect x="50" y="182" width="198" height="36" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="149" y="205" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400E">নিঃসঙ্গ কৃষক</text>
+
+  <rect x="50" y="230" width="198" height="36" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="149" y="253" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400E">রাশি রাশি সোনার ধান</text>
+
+  <rect x="50" y="278" width="198" height="54" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="149" y="301" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400E">সোনার তরী ও অচেনা মাঝি</text>
+  <text x="149" y="320" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#B45309">(ধান নিয়ে চলে যায়)</text>
+
+  <!-- Arrows -->
+  <line x1="268" y1="152" x2="314" y2="152" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="314,146 326,152 314,158" fill="#2563EB"/>
+
+  <line x1="268" y1="200" x2="314" y2="200" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="314,194 326,200 314,206" fill="#2563EB"/>
+
+  <line x1="268" y1="248" x2="314" y2="248" stroke="#16A34A" stroke-width="2.2"/>
+  <polygon points="314,242 326,248 314,254" fill="#16A34A"/>
+
+  <line x1="268" y1="305" x2="314" y2="305" stroke="#7C3AED" stroke-width="2.2"/>
+  <polygon points="314,299 326,305 314,311" fill="#7C3AED"/>
+
+  <!-- Middle Column: Symbolic -->
+  <rect x="330" y="86" width="246" height="262" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="330" y="86" width="246" height="34" rx="12" fill="#2563EB"/>
+  <text x="453" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">প্রতীকী তাৎপর্য (Symbolic)</text>
+
+  <rect x="346" y="134" width="214" height="36" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="453" y="157" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1E3A8A">সীমিত মানবজীবন ও মহাকালস্রোত</text>
+
+  <rect x="346" y="182" width="214" height="36" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="453" y="205" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1E3A8A">নশ্বর ব্যক্তি-মানুষ / কবি-স্রষ্টা</text>
+
+  <rect x="346" y="230" width="214" height="36" rx="8" fill="#ECFDF5" stroke="#34D399"/>
+  <text x="453" y="253" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#065F46">শিল্পীর অমর সৃষ্টিকর্ম ও সাধনা</text>
+
+  <rect x="346" y="278" width="214" height="54" rx="8" fill="#F5F3FF" stroke="#A78BFA"/>
+  <text x="453" y="301" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#5B21B6">মহাকাল ও নিরাসক্ত নিয়তি</text>
+  <text x="453" y="320" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6D28D9">(ব্যক্তিগত মায়া-মমতা শূন্য)</text>
+
+  <!-- Right Column: Final Outcome -->
+  <rect x="598" y="86" width="188" height="262" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="1.8"/>
+  <rect x="598" y="86" width="188" height="34" rx="12" fill="#334155"/>
+  <text x="692" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">চূড়ান্ত পরিণতি</text>
+
+  <rect x="612" y="138" width="160" height="84" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="692" y="162" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#14532D">গৃহীত ও অমর</text>
+  <text x="692" y="183" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#166534">সোনার ধান (সৃষ্টিকর্ম)</text>
+  <text x="692" y="202" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#166534">মহাকালের তরীতে স্থান পায়</text>
+
+  <rect x="612" y="242" width="160" height="88" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="692" y="266" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#991B1B">বর্জিত ও নশ্বর</text>
+  <text x="692" y="287" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#B91C1C">ব্যক্তি-স্রষ্টা (কৃষক)</text>
+  <text x="692" y="306" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#B91C1C">শূন্য নদীর তীরে একা থাকে</text>
+
+  <!-- Bottom Motto -->
+  <rect x="34" y="364" width="752" height="36" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="410" y="387" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">মূল বাণী: “ঠাঁই নাই, ঠাঁই নাই! ছোটো সে তরী — আমারি সোনার ধানে গিয়েছে ভরি।”</text>
+</svg>

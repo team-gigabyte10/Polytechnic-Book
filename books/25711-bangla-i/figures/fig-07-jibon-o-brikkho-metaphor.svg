@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400">
+  <rect width="820" height="400" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#14532D"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">‘জীবন ও বৃক্ষ’ — বৃক্ষের সাধনা বনাম মানবজীবনের সার্থকতা</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#BBF7D0">মোতাহের হোসেন চৌধুরী (সংস্কৃতি কথা, ১৯৫৮) — প্রাপ্তি নয়, নিঃস্বার্থ দানই জীবনের চূড়ান্ত লক্ষ্য</text>
+
+  <!-- 4 Stages Flow -->
+  <!-- Stage 1 -->
+  <rect x="28" y="92" width="174" height="176" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.8"/>
+  <circle cx="115" cy="124" r="20" fill="#16A34A"/>
+  <text x="115" y="130" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">১</text>
+  <text x="115" y="166" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#14532D">নীরব অঙ্কুরোদগম</text>
+  <text x="115" y="192" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">মাটি থেকে রস গ্রহণ</text>
+  <text x="115" y="212" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">কোনো কোলাহল নেই</text>
+  <text x="115" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#15803D">মানবশিক্ষা: একনিষ্ঠ জ্ঞানসাধনা</text>
+
+  <line x1="204" y1="180" x2="224" y2="180" stroke="#16A34A" stroke-width="2.5"/>
+  <polygon points="224,174 234,180 224,186" fill="#16A34A"/>
+
+  <!-- Stage 2 -->
+  <rect x="234" y="92" width="174" height="176" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <circle cx="321" cy="124" r="20" fill="#059669"/>
+  <text x="321" y="130" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">২</text>
+  <text x="321" y="166" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">পরিপক্বতা ও বিকাশ</text>
+  <text x="321" y="192" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">রোদ-বৃষ্টি সহ্য করে বৃদ্ধি</text>
+  <text x="321" y="212" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">দম্ভ ও অহংকারহীন স্থিরতা</text>
+  <text x="321" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#047857">মানবশিক্ষা: নৈতিক চরিত্র গঠন</text>
+
+  <line x1="410" y1="180" x2="430" y2="180" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="430,174 440,180 430,186" fill="#059669"/>
+
+  <!-- Stage 3 -->
+  <rect x="440" y="92" width="174" height="176" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <circle cx="527" cy="124" r="20" fill="#D97706"/>
+  <text x="527" y="130" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">৩</text>
+  <text x="527" y="166" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400E">ফুলে-ফলে বিনম্রতা</text>
+  <text x="527" y="192" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">ফলের ভারে ডাল নুয়ে পড়ে</text>
+  <text x="527" y="212" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">প্রকৃত সমৃদ্ধি বিনয় আনে</text>
+  <text x="527" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#B45309">মানবশিক্ষা: বিনয় ও সৌন্দর্যবোধ</text>
+
+  <line x1="616" y1="180" x2="636" y2="180" stroke="#D97706" stroke-width="2.5"/>
+  <polygon points="636,174 646,180 636,186" fill="#D97706"/>
+
+  <!-- Stage 4 -->
+  <rect x="646" y="92" width="146" height="176" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="719" cy="124" r="20" fill="#2563EB"/>
+  <text x="719" y="130" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">৪</text>
+  <text x="719" y="166" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">নিঃস্বার্থ দান</text>
+  <text x="719" y="192" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">ফল, ফুল ও ছায়া</text>
+  <text x="719" y="212" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">অকাতরে বিলিয়ে দেওয়া</text>
+  <text x="719" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1D4ED8">জীবনের চূড়ান্ত সার্থকতা</text>
+
+  <!-- Bottom Contrast Bar -->
+  <rect x="28" y="290" width="370" height="88" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="213" y="315" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#991B1B">‘মোটামুটি মানুষ’ (বর্জিত আদর্শ)</text>
+  <text x="213" y="338" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">কেবল ভোগ, অর্থ-সঞ্চয়, অহংকার ও কোলাহল</text>
+  <text x="213" y="358" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#B91C1C">সৌন্দর্য ও মানবকল্যাণবোধের অনুপস্থিতি</text>
+
+  <rect x="422" y="290" width="370" height="88" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text x="607" y="315" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">‘তপোবন ও বৃক্ষের আদর্শ’ (অনুসরণীয়)</text>
+  <text x="607" y="338" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">নীরব আত্মবিকাশ, প্রেম, বিনয় ও কল্যাণব্রত</text>
+  <text x="607" y="358" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#047857">“বৃক্ষের দিকে তাকালে জীবনের তাৎপর্য উপলব্ধি সহজ হয়”</text>
+</svg>

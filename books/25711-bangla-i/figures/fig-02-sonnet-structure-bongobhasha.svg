@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400">
+  <rect width="820" height="400" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#0F172A"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">বঙ্গভাষা — চতুর্দশপদী কবিতা (Sonnet)-এর গঠন ও মিলবিন্যাস</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#94A3B8">মোট ১৪ চরণ • প্রতি চরণে ১৪ মাত্রা (অক্ষরবৃত্ত ছন্দ) • ইতালীয় পেত্রার্কীয় রীতি</text>
+
+  <!-- Octave Box -->
+  <rect x="34" y="88" width="356" height="250" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="34" y="88" width="356" height="40" rx="14" fill="#2563EB"/>
+  <text x="212" y="113" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">অষ্টক (Octave) — প্রথম ৮ চরণ</text>
+
+  <text x="212" y="152" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">ভাবের প্রবর্তনা (অনুশোচনা ও ভুলের উপলব্ধি)</text>
+  <rect x="56" y="166" width="312" height="44" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="212" y="186" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">মিলবিন্যাস: ক খ ক খ  |  ক খ খ ক</text>
+  <text x="212" y="203" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">চরণ ১–৮ (প্রতিটি ১৪ মাত্রা)</text>
+
+  <text x="56" y="236" font-family="sans-serif" font-size="12" fill="#1E293B">• বাংলার রত্নভাণ্ডার অবহেলা করার স্বীকারোক্তি</text>
+  <text x="56" y="260" font-family="sans-serif" font-size="12" fill="#1E293B">• পরধন-লোভে বিদেশি ভাষায় ভিক্ষাবৃত্তি</text>
+  <text x="56" y="284" font-family="sans-serif" font-size="12" fill="#1E293B">• অনিদ্রা ও অনাহারে ব্যর্থ তপস্যার আক্ষেপ</text>
+  <text x="56" y="308" font-family="sans-serif" font-size="12" fill="#1E293B">• কমল-কানন ভুলে শৈবালদামে খেলার উপমা</text>
+
+  <!-- Transition Arrow -->
+  <line x1="392" y1="213" x2="424" y2="213" stroke="#D97706" stroke-width="3"/>
+  <polygon points="424,205 436,213 424,221" fill="#D97706"/>
+  <text x="410" y="196" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#B45309">ভাব-পরিণতি</text>
+
+  <!-- Sestet Box -->
+  <rect x="436" y="88" width="350" height="250" rx="14" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <rect x="436" y="88" width="350" height="40" rx="14" fill="#16A34A"/>
+  <text x="611" y="113" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">ষটক (Sestet) — শেষ ৬ চরণ</text>
+
+  <text x="611" y="152" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#14532D">ভাবের পরিণতি (স্বপ্নাদেশ ও ঘরে ফেরা)</text>
+  <rect x="458" y="166" width="306" height="44" rx="8" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.2"/>
+  <text x="611" y="186" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#15803D">মিলবিন্যাস: গ ঘ গ ঘ  |  ঙ ঙ</text>
+  <text x="611" y="203" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">চরণ ৯–১৪ (চূড়ান্ত সমাধান ও অঙ্গীকার)</text>
+
+  <text x="458" y="236" font-family="sans-serif" font-size="12" fill="#1E293B">• স্বপ্নে বঙ্গ-কুললক্ষ্মীর আবির্ভাব ও সতর্কবাণী</text>
+  <text x="458" y="260" font-family="sans-serif" font-size="12" fill="#1E293B">• “মাতৃকোষে রতনের রাজি” — ঐশ্বর্যের স্মরণ</text>
+  <text x="458" y="284" font-family="sans-serif" font-size="12" fill="#1E293B">• “যা ফিরে, অজ্ঞান তুই, যা রে ফিরি ঘরে!”</text>
+  <text x="458" y="308" font-family="sans-serif" font-size="12" fill="#1E293B">• মাতৃভাষা-রূপ খনিতে অমূল্য মণিরত্ন প্রাপ্তি</text>
+
+  <!-- Footer -->
+  <rect x="34" y="352" width="752" height="32" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="410" y="373" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155">সনেট সূত্র: ৮ চরণ (অষ্টক: ভাবের প্রবর্তনা) + ৬ চরণ (ষটক: ভাবের পরিণতি) = ১৪ চরণ × ১৪ মাত্রা</text>
+</svg>

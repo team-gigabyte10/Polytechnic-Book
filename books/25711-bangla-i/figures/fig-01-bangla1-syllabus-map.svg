@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420">
+  <rect width="820" height="420" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="52" rx="10" fill="#1E3A8A"/>
+  <text x="410" y="42" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">বাংলা-১ (২৫৭১১) — বিটিইবি প্রবিধান-২০২২ সিলেবাস ও নম্বর বণ্টন</text>
+  <text x="410" y="61" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#BFDBFE">T-P-C: 2-0-2 | ধারাবাহিক: ৪০ + চূড়ান্ত পরীক্ষা: ৬০ = মোট ১০০ নম্বর (১২টি সাহিত্যকর্ম)</text>
+
+  <!-- Central Node -->
+  <rect x="280" y="92" width="260" height="46" rx="23" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="410" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">চূড়ান্ত পরীক্ষা: ৬০ নম্বর</text>
+  <text x="410" y="131" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#3B82F6">৫টি সাহিত্য বিভাগ • ১২টি পাঠ্য রচনা</text>
+
+  <!-- Connector Lines -->
+  <line x1="410" y1="138" x2="410" y2="164" stroke="#64748B" stroke-width="2"/>
+  <line x1="94" y1="164" x2="726" y2="164" stroke="#64748B" stroke-width="2"/>
+  <line x1="94" y1="164" x2="94" y2="184" stroke="#2563EB" stroke-width="2"/>
+  <line x1="252" y1="164" x2="252" y2="184" stroke="#0D9488" stroke-width="2"/>
+  <line x1="410" y1="164" x2="410" y2="184" stroke="#D97706" stroke-width="2"/>
+  <line x1="568" y1="164" x2="568" y2="184" stroke="#DC2626" stroke-width="2"/>
+  <line x1="726" y1="164" x2="726" y2="184" stroke="#7C3AED" stroke-width="2"/>
+
+  <!-- Card 1: Poetry -->
+  <rect x="24" y="184" width="140" height="196" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="24" y="184" width="140" height="34" rx="12" fill="#2563EB"/>
+  <text x="94" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">কবিতা (২০ নম্বর)</text>
+  <text x="94" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">৫টি কবিতা</text>
+  <text x="34" y="260" font-family="sans-serif" font-size="11" fill="#1E293B">১. বঙ্গভাষা</text>
+  <text x="34" y="282" font-family="sans-serif" font-size="11" fill="#1E293B">২. সোনার তরী</text>
+  <text x="34" y="304" font-family="sans-serif" font-size="11" fill="#1E293B">৩. খেয়া-পারের তরণী</text>
+  <text x="34" y="326" font-family="sans-serif" font-size="11" fill="#1E293B">৪. আবার আসিব ফিরে</text>
+  <text x="34" y="348" font-family="sans-serif" font-size="11" fill="#1E293B">৫. প্রত্যাবর্তনের লজ্জা</text>
+  <text x="94" y="370" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2563EB">৩৩.৩% নম্বর</text>
+
+  <!-- Card 2: Short Story -->
+  <rect x="182" y="184" width="140" height="196" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+  <rect x="182" y="184" width="140" height="34" rx="12" fill="#0D9488"/>
+  <text x="252" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">ছোটগল্প (১২ নম্বর)</text>
+  <text x="252" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#115E59">৩টি ছোটগল্প</text>
+  <text x="192" y="266" font-family="sans-serif" font-size="11" fill="#1E293B">১. অপরিচিতা</text>
+  <text x="192" y="294" font-family="sans-serif" font-size="11" fill="#1E293B">২. বিলাসী</text>
+  <text x="192" y="322" font-family="sans-serif" font-size="11" fill="#1E293B">৩. জাহাজী</text>
+  <text x="252" y="370" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0D9488">২০.০% নম্বর</text>
+
+  <!-- Card 3: Essay -->
+  <rect x="340" y="184" width="140" height="196" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="340" y="184" width="140" height="34" rx="12" fill="#D97706"/>
+  <text x="410" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">প্রবন্ধ (১০ নম্বর)</text>
+  <text x="410" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400E">২টি প্রবন্ধ</text>
+  <text x="350" y="272" font-family="sans-serif" font-size="11" fill="#1E293B">১. অর্ধাঙ্গী</text>
+  <text x="358" y="288" font-family="sans-serif" font-size="10" fill="#64748B">(বেগম রোকেয়া)</text>
+  <text x="350" y="318" font-family="sans-serif" font-size="11" fill="#1E293B">২. জীবন ও বৃক্ষ</text>
+  <text x="358" y="334" font-family="sans-serif" font-size="10" fill="#64748B">(মোতাহের হোসেন)</text>
+  <text x="410" y="370" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#D97706">১৬.৭% নম্বর</text>
+
+  <!-- Card 4: Drama -->
+  <rect x="498" y="184" width="140" height="196" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
+  <rect x="498" y="184" width="140" height="34" rx="12" fill="#DC2626"/>
+  <text x="568" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">নাটক (৮ নম্বর)</text>
+  <text x="568" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#991B1B">১টি একাঙ্কিকা</text>
+  <text x="568" y="284" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E293B">মানুষ</text>
+  <text x="568" y="306" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">মুনীর চৌধুরী</text>
+  <text x="568" y="328" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">(অসাম্প্রদায়িক চেতনা)</text>
+  <text x="568" y="370" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#DC2626">১৩.৩% নম্বর</text>
+
+  <!-- Card 5: Novel -->
+  <rect x="656" y="184" width="140" height="196" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <rect x="656" y="184" width="140" height="34" rx="12" fill="#7C3AED"/>
+  <text x="726" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">উপন্যাস (১০ নম্বর)</text>
+  <text x="726" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#5B21B6">১টি উপন্যাস</text>
+  <text x="726" y="284" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E293B">সূর্য-দীঘল বাড়ি</text>
+  <text x="726" y="306" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">আবু ইসহাক</text>
+  <text x="726" y="328" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">(জয়গুনের সংগ্রাম)</text>
+  <text x="726" y="370" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#7C3AED">১৬.৭% নম্বর</text>
+
+  <text x="410" y="405" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#64748B">বিটিইবি প্রবিধান-২০২২: বাংলা-১ সম্পূর্ণ সাহিত্যভিত্তিক (ব্যাকরণ অংশ বাংলা-২, কোড ২৫৭২১-এ অন্তর্ভুক্ত)</text>
+</svg>
