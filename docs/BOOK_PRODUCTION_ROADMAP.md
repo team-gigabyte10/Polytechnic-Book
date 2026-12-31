@@ -16,16 +16,16 @@ Master operational roadmap for sequentially authoring, illustrating (SVG), valid
 | :--- | :---: |
 | Total Curriculum Subject Rows (10 Technologies x 8 Semesters) | `513` |
 | **Unique Non-Practical Books to Create (`Theory` / `Theory & Practical`)** | **`204`** |
-| Completed & App-Integrated (`v1.0.0`) | `19` (`25711`, `25712`, `25911`, `25912`, `26711`, `25721`, `25722`, `25913`, `26811`, `28521`, `25811`, `25922`, `26831`, `28531`, `28533`, `25831`, `26841`, `28541`, `28542`) |
-| Remaining Books in Queue | `183` (`2` skipped: `25921`, `25931`) |
+| Completed & App-Integrated (`v1.0.0`) | `20` (`25711`, `25712`, `25911`, `25912`, `26711`, `25721`, `25722`, `25913`, `26811`, `28521`, `25811`, `25922`, `26831`, `28531`, `28533`, `25831`, `26841`, `28541`, `28542`, `28543`) |
+| Remaining Books in Queue | `182` (`2` skipped: `25921`, `25931`) |
 | Intentionally Skipped Practical-Only Subjects | `43` |
-| **Next Book in Sequence** | **`#022 -- 28543 Computer Peripherals & Interfacing` (CST 4th Semester)** |
+| **Next Book in Sequence** | **`#023 -- 28544 Web Design & Development-I` (CST 4th Semester)** |
 
 ### Phase Overview by Technology
 
 | Phase | Technology (First Appearance) | Short | New Unique Books | Completed | Remaining |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 19 | 21 |
+| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 20 | 20 |
 | Phase 2 | Electrical Technology (Code: 67) | `ET` | 22 | 0 | 22 |
 | Phase 3 | Electronics Technology (Code: 68) | `ENT` | 13 | 0 | 13 |
 | Phase 4 | Civil Technology (Code: 64) | `CT` | 25 | 0 | 25 |
@@ -83,7 +83,7 @@ Whenever you start a new session to build the next book(s), simply use:
 
 Ordered strictly from [`docs/POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md:L115`](POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md#51-computer-science--technology-code-85) downward, skipping all practical-only subjects and deduplicating shared codes on their first appearance.
 
-### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 19 done)
+### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 20 done)
 
 #### 1st Semester
 | Status | Seq | Code | Subject Name | Type | Shared Across | Target Folder |
@@ -121,7 +121,7 @@ Ordered strictly from [`docs/POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md:L115`](POL
 | [x] Done | `#019` | `26841` | Digital Electronics-II | Theory & Practical | CST, ENT | [`books/26841-digital-electronics-ii/`](../books/26841-digital-electronics-ii/book.json) |
 | [x] Done | `#020` | `28541` | Java Programming | Theory & Practical | CST | [`books/28541-java-programming/`](../books/28541-java-programming/book.json) |
 | [x] Done | `#021` | `28542` | Data Structure & Algorithm | Theory & Practical | CST | [`books/28542-data-structure-and-algorithm/`](../books/28542-data-structure-and-algorithm/book.json) |
-| [ ] Pending | `#022` | `28543` | Computer Peripherals & Interfacing | Theory & Practical | CST | `books/28543-computer-peripherals-and-interfacing/` |
+| [x] Done | `#022` | `28543` | Computer Peripherals & Interfacing | Theory & Practical | CST | [`books/28543-computer-peripherals-and-interfacing/`](../books/28543-computer-peripherals-and-interfacing/book.json) |
 | [ ] Pending | `#023` | `28544` | Web Design & Development-I | Theory & Practical | CST | `books/28544-web-design-and-development-i/` |
 | [ ] Pending | `#024` | `29041` | Environmental Studies | Theory & Practical | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/29041-environmental-studies/` |
 
