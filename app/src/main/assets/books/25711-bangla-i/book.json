@@ -1,0 +1,198 @@
+{
+  "bookId": "25711-bangla-i",
+  "subjectCode": "25711",
+  "titleBn": "বাংলা-১",
+  "titleEn": "Bangla-I",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology",
+    "Textile Engineering"
+  ],
+  "semester": "1st Semester",
+  "applicableSemesters": [
+    "1st Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 140,
+  "pageCount": 240,
+  "rating": 4.9,
+  "coverResKey": "computer",
+  "isFeatured": true,
+  "description": "বিটিইবি প্রবিধান-২০২২ অনুযায়ী সকল টেকনোলজির ১ম সেমিস্টারের আবশ্যিক বাংলা-১ (বিষয় কোড: ২৫৭১১) পাঠ্যবই। ৫টি কবিতা, ৩টি ছোটগল্প, ২টি প্রবন্ধ, ১টি নাটক ও ১টি উপন্যাসের পূর্ণাঙ্গ বিশ্লেষণ, শব্দার্থ, সপ্রসঙ্গ ব্যাখ্যা, ৮টি ভেক্টর SVG মানচিত্র ও ২ সেট বোর্ড মডেল প্রশ্নপত্রসহ।",
+  "credit": 2,
+  "theoryHoursPerWeek": 2,
+  "practicalHoursPerWeek": 0,
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "language": "bn-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "bangla-1-25711-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, বিটিইবি সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-bangla1-syllabus-map.svg"
+      ]
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-bongobhasha.md",
+      "titleBn": "অধ্যায় ১: বঙ্গভাষা — মাইকেল মধুসূদন দত্ত",
+      "titleEn": "Chapter 1: Bongobhasha (Poetry)",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-02-sonnet-structure-bongobhasha.svg"
+      ]
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-sonar-tori.md",
+      "titleBn": "অধ্যায় ২: সোনার তরী — রবীন্দ্রনাথ ঠাকুর",
+      "titleEn": "Chapter 2: Sonar Tori (Poetry)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-sonar-tori-symbolism.svg"
+      ]
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-kheya-parer-toroni.md",
+      "titleBn": "অধ্যায় ৩: খেয়া-পারের তরণী — কাজী নজরুল ইসলাম",
+      "titleEn": "Chapter 3: Kheya-Parer Toroni (Poetry)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-kheya-parer-toroni-allegory.svg"
+      ]
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-abar-asibo-fire.md",
+      "titleBn": "অধ্যায় ৪: আবার আসিব ফিরে — জীবনানন্দ দাশ",
+      "titleEn": "Chapter 4: Abar Asibo Fire (Poetry)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-protyaborton-lojja.md",
+      "titleBn": "অধ্যায় ৫: প্রত্যাবর্তনের লজ্জা — আল মাহমুদ",
+      "titleEn": "Chapter 5: Protyaborton-er Lojja (Poetry)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-oporichita.md",
+      "titleBn": "অধ্যায় ৬: অপরিচিতা — রবীন্দ্রনাথ ঠাকুর",
+      "titleEn": "Chapter 6: Oporichita (Short Story)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-oporichita-characters.svg"
+      ]
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-bilashi.md",
+      "titleBn": "অধ্যায় ৭: বিলাসী — শরৎচন্দ্র চট্টোপাধ্যায়",
+      "titleEn": "Chapter 7: Bilashi (Short Story)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-jahaji.md",
+      "titleBn": "অধ্যায় ৮: জাহাজী — সৈয়দ ওয়ালীউল্লাহ্",
+      "titleEn": "Chapter 8: Jahaji (Short Story)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-ordhangi.md",
+      "titleBn": "অধ্যায় ৯: অর্ধাঙ্গী — বেগম রোকেয়া সাখাওয়াত হোসেন",
+      "titleEn": "Chapter 9: Ordhangi (Essay)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-ordhangi-balance-model.svg"
+      ]
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "file": "chapters/10-jibon-o-brikkho.md",
+      "titleBn": "অধ্যায় ১০: জীবন ও বৃক্ষ — মোতাহের হোসেন চৌধুরী",
+      "titleEn": "Chapter 10: Jibon o Brikkho (Essay)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-07-jibon-o-brikkho-metaphor.svg"
+      ]
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "file": "chapters/11-manush-natok.md",
+      "titleBn": "অধ্যায় ১১: মানুষ (নাটক) — মুনীর চৌধুরী",
+      "titleEn": "Chapter 11: Manush (Drama)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "12",
+      "order": 12,
+      "file": "chapters/12-surjo-dighol-bari.md",
+      "titleBn": "অধ্যায় ১২: সূর্য-দীঘল বাড়ি (উপন্যাস) — আবু ইসহাক",
+      "titleEn": "Chapter 12: Surjo-Dighol Bari (Novel)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-08-surjo-dighol-bari-map.svg"
+      ]
+    },
+    {
+      "id": "13",
+      "order": 13,
+      "file": "chapters/13-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র",
+      "titleEn": "BTEB Board Model Question Papers",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}

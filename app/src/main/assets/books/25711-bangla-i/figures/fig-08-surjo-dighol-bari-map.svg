@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430">
+  <rect width="820" height="430" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#312E81"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">‘সূর্য-দীঘল বাড়ি’ — চরিত্র-সম্পর্ক ও সামাজিক শোষণের মানচিত্র</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#C7D2FE">আবু ইসহাক (প্রকাশ: ১৯৫৫) — ১৯৪৩-এর মন্বন্তর, কুসংস্কার ও জয়গুনের অদম্য জীবনসংগ্রাম</text>
+
+  <!-- Center Protagonist: Joygun -->
+  <rect x="285" y="156" width="250" height="106" rx="14" fill="#EEF2FF" stroke="#4338CA" stroke-width="2.5"/>
+  <text x="410" y="184" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#312E81">জয়গুন (কেন্দ্রীয় চরিত্র)</text>
+  <text x="410" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E293B">সাহসী, কর্মঠ, কুসংস্কারমুক্ত ও আত্মসম্মানী</text>
+  <text x="410" y="226" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#3730A3">আশ্রয়: কথিত অপয়া ‘সূর্য-দীঘল বাড়ি’</text>
+  <text x="410" y="246" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#4338CA">জীবিকা: ট্রেনে চাল কিনে বাজারে বিক্রি</text>
+
+  <!-- Top Left: Family Dependents -->
+  <rect x="28" y="84" width="214" height="122" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8"/>
+  <text x="135" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">পরিবার ও সংগ্রামের সঙ্গী</text>
+  <text x="44" y="134" font-family="sans-serif" font-size="11" fill="#1E293B">• হাসু (কিশোর পুত্র — স্টেশনের কুলি)</text>
+  <text x="44" y="156" font-family="sans-serif" font-size="11" fill="#1E293B">• মায়মুন (ছোট কন্যা)</text>
+  <text x="44" y="178" font-family="sans-serif" font-size="11" fill="#1E293B">• শফির মা (বিধবা ভ্রাতৃবধূ) ও কাসু</text>
+  <line x1="242" y1="168" x2="285" y2="188" stroke="#10B981" stroke-width="2"/>
+
+  <!-- Bottom Left: Economic Crisis -->
+  <rect x="28" y="226" width="214" height="114" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="135" y="250" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400E">ঐতিহাসিক ও অর্থনৈতিক সংকট</text>
+  <text x="44" y="276" font-family="sans-serif" font-size="11" fill="#1E293B">• ১৯৪৩-এর পঞ্চাশের মন্বন্তর (দুর্ভিক্ষ)</text>
+  <text x="44" y="298" font-family="sans-serif" font-size="11" fill="#1E293B">• লঙ্গরখানা ও চরম দারিদ্র্য</text>
+  <text x="44" y="320" font-family="sans-serif" font-size="11" fill="#1E293B">• ১৯৪৭-এর দেশভাগ-পরবর্তী অস্থিরতা</text>
+  <line x1="242" y1="262" x2="285" y2="234" stroke="#D97706" stroke-width="2"/>
+
+  <!-- Top Right: Godu Prodhan -->
+  <rect x="578" y="84" width="214" height="122" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="685" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#991B1B">গদু প্রধান (সামন্ত শোষক)</text>
+  <text x="594" y="134" font-family="sans-serif" font-size="11" fill="#1E293B">• জয়গুনের প্রতি লালসা ও প্রত্যাখ্যান</text>
+  <text x="594" y="156" font-family="sans-serif" font-size="11" fill="#1E293B">• ধর্মীয় ফতোয়া দিয়ে ব্যবসা বন্ধ</text>
+  <text x="594" y="178" font-family="sans-serif" font-size="11" fill="#1E293B">• রাতে ঢিল ছুড়ে ‘ভূতের ভয়’ সৃষ্টি</text>
+  <line x1="578" y1="168" x2="535" y2="188" stroke="#DC2626" stroke-width="2"/>
+
+  <!-- Bottom Right: Karim Baksh & Superstition -->
+  <rect x="578" y="226" width="214" height="114" rx="12" fill="#FDF2F8" stroke="#DB2777" stroke-width="1.8"/>
+  <text x="685" y="250" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#9D174D">পুরুষতন্ত্র ও কুসংস্কার</text>
+  <text x="594" y="276" font-family="sans-serif" font-size="11" fill="#1E293B">• করিম বখ্‌শ (নিষ্ঠুর প্রাক্তন স্বামী)</text>
+  <text x="594" y="298" font-family="sans-serif" font-size="11" fill="#1E293B">• পূর্ব-পশ্চিম ভিটায় ‘অপয়া’ সংস্কার</text>
+  <text x="594" y="320" font-family="sans-serif" font-size="11" fill="#1E293B">• গ্রাম্য মোড়লদের চক্রান্ত</text>
+  <line x1="578" y1="262" x2="535" y2="234" stroke="#DB2777" stroke-width="2"/>
+
+  <!-- Bottom Bar: Climax -->
+  <rect x="28" y="360" width="764" height="50" rx="10" fill="#F8FAFC" stroke="#4338CA" stroke-width="1.5"/>
+  <text x="410" y="381" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E1B4B">প্রতীকী তাৎপর্য: বাড়িটি নয়—বরং দুর্ভিক্ষ, কুসংস্কার ও গদু প্রধানের শোষণই প্রকৃত ‘অশুভ শক্তি’।</text>
+  <text x="410" y="400" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">পরিণতি: শোষকের কাছে মাথা নত না করে জয়গুন সন্তানদের নিয়ে অজানা শহরাভিমুখে নতুন যাত্রা শুরু করে।</text>
+</svg>
