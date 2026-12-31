@@ -37,6 +37,7 @@ import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.TextFields
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -58,6 +59,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
@@ -65,6 +67,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -72,6 +75,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.view.WindowCompat
+import com.example.data.local.AssetBookLoader
 import com.example.data.local.entity.BookEntity
 import com.example.data.local.entity.BookmarkEntity
 import com.example.domain.model.ReaderSettings
@@ -88,7 +92,9 @@ import com.example.ui.theme.ReaderPaperText
 import com.example.ui.theme.ReaderSepiaBg
 import com.example.ui.theme.ReaderSepiaText
 import com.example.ui.theme.polyColors
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -108,18 +114,54 @@ fun ReaderScreen(
     onUnlockBook: () -> Unit
 ) {
     val poly = MaterialTheme.polyColors
+    val context = LocalContext.current
     val hasFullAccess = isPurchased || isAdmin
     val activeMarkdown = if (hasFullAccess) book.fullMarkdown else book.previewMarkdown
-    val blocks = remember(activeMarkdown) { MarkdownParser.parse(activeMarkdown) }
-    val headings = remember(blocks) {
-        blocks.mapIndexedNotNull { idx, block ->
-            if (block is MarkdownBlock.Heading) idx to block.text else null
+    val isAssetBook = AssetBookLoader.isAssetMarker(activeMarkdown)
+
+    val initialInlineBlocks = remember(activeMarkdown) {
+        if (isAssetBook) null else MarkdownParser.parse(activeMarkdown)
+    }
+    val parsedBlocks by produceState<List<MarkdownBlock>?>(
+        initialValue = initialInlineBlocks,
+        key1 = activeMarkdown
+    ) {
+        value = if (isAssetBook) {
+            withContext(Dispatchers.IO) {
+                val resolved = AssetBookLoader.resolveMarkdown(context, activeMarkdown)
+                withContext(Dispatchers.Default) {
+                    MarkdownParser.parse(resolved)
+                }
+            }
+        } else {
+            initialInlineBlocks
         }
+    }
+    val blocks = parsedBlocks.orEmpty()
+    val allHeadings = remember(blocks) {
+        blocks.mapIndexedNotNull { idx, block ->
+            if (block is MarkdownBlock.Heading) Triple(idx, block.level, block.text) else null
+        }
+    }
+    val headings = remember(allHeadings) {
+        val compact = if (allHeadings.size > 30) {
+            allHeadings.filter { it.second <= 2 }
+        } else {
+            allHeadings
+        }
+        compact.map { it.first to it.third }
     }
 
     val listState = rememberLazyListState(
         initialFirstVisibleItemIndex = initialScrollIndex.coerceIn(0, (blocks.size - 1).coerceAtLeast(0))
     )
+    var restoredInitialScroll by remember(activeMarkdown) { mutableStateOf(!isAssetBook) }
+    LaunchedEffect(parsedBlocks != null) {
+        if (!restoredInitialScroll && blocks.isNotEmpty() && initialScrollIndex > 0) {
+            listState.scrollToItem(initialScrollIndex.coerceIn(0, blocks.lastIndex))
+            restoredInitialScroll = true
+        }
+    }
     val scope = rememberCoroutineScope()
 
     var showSettingsSheet by remember { mutableStateOf(false) }
@@ -274,39 +316,61 @@ fun ReaderScreen(
             }
         }
     ) { innerPadding ->
-        LazyColumn(
-            state = listState,
-            contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding)
-                .background(bgColor)
-        ) {
-            itemsIndexed(blocks) { _, block ->
-                Column(modifier = Modifier.widthIn(max = 680.dp).fillMaxWidth()) {
-                    MarkdownBlockItem(
-                        block = block,
-                        fontSizeSp = readerSettings.fontSizeSp,
-                        textColor = textColor,
-                        readerTheme = readerSettings.readerTheme
+        if (parsedBlocks == null) {
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(innerPadding)
+                    .background(bgColor),
+                contentAlignment = Alignment.Center
+            ) {
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+                    Text(
+                        text = "Loading chapters & SVG diagrams…",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = textColor.copy(alpha = 0.78f)
                     )
                 }
             }
-
-            if (!hasFullAccess) {
-                item {
+        } else {
+            LazyColumn(
+                state = listState,
+                contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(innerPadding)
+                    .background(bgColor)
+            ) {
+                itemsIndexed(blocks) { _, block ->
                     Column(modifier = Modifier.widthIn(max = 680.dp).fillMaxWidth()) {
-                        LockedContentPaywallCard(
-                            priceBdt = book.priceBdt,
-                            onUnlockAction = onUnlockBook
+                        MarkdownBlockItem(
+                            block = block,
+                            fontSizeSp = readerSettings.fontSizeSp,
+                            textColor = textColor,
+                            readerTheme = readerSettings.readerTheme
                         )
                     }
                 }
-            }
 
-            item {
-                Spacer(modifier = Modifier.height(48.dp))
+                if (!hasFullAccess) {
+                    item {
+                        Column(modifier = Modifier.widthIn(max = 680.dp).fillMaxWidth()) {
+                            LockedContentPaywallCard(
+                                priceBdt = book.priceBdt,
+                                onUnlockAction = onUnlockBook
+                            )
+                        }
+                    }
+                }
+
+                item {
+                    Spacer(modifier = Modifier.height(48.dp))
+                }
             }
         }
     }

@@ -841,6 +841,12 @@ $$\text{Load Factor} = \frac{\text{Average Load}}{\text{Maximum Demand}}$$
     fun seedPurchasedBooks(): List<PurchasedBookEntity> = listOf(
         PurchasedBookEntity(
             userId = "student_demo_01",
+            bookId = "book_25922",
+            orderId = "ORD-2026-1001",
+            unlockedAt = System.currentTimeMillis() - 86_400_000L * 2
+        ),
+        PurchasedBookEntity(
+            userId = "student_demo_01",
             bookId = "book_28541",
             orderId = "ORD-2026-1001",
             unlockedAt = System.currentTimeMillis() - 86_400_000L * 3

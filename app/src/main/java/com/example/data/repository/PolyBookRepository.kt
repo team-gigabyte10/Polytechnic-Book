@@ -1,5 +1,7 @@
 package com.example.data.repository
 
+import android.content.Context
+import com.example.data.local.AssetBookLoader
 import com.example.data.local.PasswordHasher
 import com.example.data.local.PolyBookDatabase
 import com.example.data.local.PolyBookSeedData
@@ -28,7 +30,8 @@ import java.util.UUID
 class PolyBookRepository(
     private val db: PolyBookDatabase,
     private val prefs: UserPreferencesStore,
-    private val paymentService: PaymentVerificationService
+    private val paymentService: PaymentVerificationService,
+    private val appContext: Context? = null
 ) {
     private val userDao = db.userDao()
     private val catalogDao = db.catalogDao()
@@ -77,11 +80,32 @@ class PolyBookRepository(
         if (catalogDao.countBooks() == 0) {
             catalogDao.insertBooksIgnore(PolyBookSeedData.seedBooks())
         }
+        syncBundledAssetBooks()
         if (userDao.countUsers() == 0) {
             userDao.insertUsersIgnore(PolyBookSeedData.seedUsers())
             commerceDao.insertOrdersIgnore(PolyBookSeedData.seedOrders())
             commerceDao.insertPurchasedBooks(PolyBookSeedData.seedPurchasedBooks())
             PolyBookSeedData.seedReadingProgress().forEach { readerDao.upsertProgress(it) }
+        }
+    }
+
+    private suspend fun syncBundledAssetBooks() {
+        val context = appContext ?: return
+        val (bundledBooks, bundledTaxonomy) = withContext(Dispatchers.IO) {
+            AssetBookLoader.loadBundledBooks(context) to AssetBookLoader.loadBundledTaxonomy(context)
+        }
+        bundledTaxonomy.forEach { entry ->
+            if (catalogDao.countTaxonomyEntry(entry.subjectCode, entry.technology) == 0) {
+                catalogDao.insertTaxonomy(entry)
+            }
+        }
+        bundledBooks.forEach { book ->
+            val existing = catalogDao.getBookById(book.id)
+            if (existing == null || AssetBookLoader.isAssetMarker(existing.fullMarkdown)) {
+                catalogDao.upsertBook(
+                    if (existing != null) book.copy(priceBdt = existing.priceBdt) else book
+                )
+            }
         }
     }
 

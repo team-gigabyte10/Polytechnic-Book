@@ -44,6 +44,9 @@ interface CatalogDao {
     @Query("SELECT COUNT(*) FROM academic_taxonomy")
     suspend fun countTaxonomy(): Int
 
+    @Query("SELECT COUNT(*) FROM academic_taxonomy WHERE subjectCode = :subjectCode AND technology = :technology")
+    suspend fun countTaxonomyEntry(subjectCode: String, technology: String): Int
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertTaxonomy(entry: AcademicTaxonomyEntity)
 

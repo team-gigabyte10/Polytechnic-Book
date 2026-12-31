@@ -38,6 +38,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
+import com.example.data.local.AssetBookLoader
 import com.example.data.local.PolyBookSeedData
 import com.example.data.local.entity.AcademicTaxonomyEntity
 import com.example.data.local.entity.BookEntity
@@ -217,7 +218,12 @@ ${'$'}${'$'} P = V \times I ${'$'}${'$'}
         confirmButton = {
             Button(
                 onClick = {
-                    val previewLines = fullMarkdown.lines().take(12).joinToString("\n")
+                    val previewLines = if (AssetBookLoader.isAssetMarker(fullMarkdown)) {
+                        initialBook?.previewMarkdown?.takeIf { AssetBookLoader.isAssetMarker(it) }
+                            ?: fullMarkdown.replace("/full", "/preview")
+                    } else {
+                        fullMarkdown.lines().take(12).joinToString("\n")
+                    }
                     val book = BookEntity(
                         id = initialBook?.id ?: "book_${UUID.randomUUID().toString().take(8)}",
                         title = title.trim(),

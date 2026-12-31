@@ -44,21 +44,28 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.example.data.local.AssetBookLoader
 import com.example.data.local.entity.BookEntity
 import com.example.domain.model.ReaderTheme
 import com.example.ui.components.BookCoverArtwork
+import com.example.ui.components.MarkdownBlock
 import com.example.ui.components.MarkdownBlockItem
 import com.example.ui.components.MarkdownParser
 import com.example.ui.theme.MonoFontFamily
 import com.example.ui.theme.polyColors
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
@@ -74,9 +81,30 @@ fun BookDetailScreen(
     onBuyNow: () -> Unit
 ) {
     val poly = MaterialTheme.polyColors
+    val context = LocalContext.current
     val hasFullAccess = isPurchased || isAdmin
-    val previewBlocks = remember(book.previewMarkdown) {
-        MarkdownParser.parse(book.previewMarkdown).take(4)
+    val isAssetBundle = AssetBookLoader.isAssetMarker(book.fullMarkdown)
+    val initialPreviewBlocks = remember(book.previewMarkdown) {
+        if (AssetBookLoader.isAssetMarker(book.previewMarkdown)) {
+            emptyList()
+        } else {
+            MarkdownParser.parse(book.previewMarkdown).take(4)
+        }
+    }
+    val previewBlocks by produceState(
+        initialValue = initialPreviewBlocks,
+        key1 = book.previewMarkdown
+    ) {
+        if (AssetBookLoader.isAssetMarker(book.previewMarkdown)) {
+            value = withContext(Dispatchers.IO) {
+                val resolved = AssetBookLoader.resolveMarkdown(context, book.previewMarkdown)
+                MarkdownParser.parse(resolved)
+                    .filterNot { it is MarkdownBlock.Divider }
+                    .take(4)
+            }
+        } else {
+            value = initialPreviewBlocks
+        }
     }
 
     Scaffold(
@@ -406,7 +434,7 @@ fun BookDetailScreen(
                             shape = RoundedCornerShape(8.dp)
                         ) {
                             Text(
-                                text = "Markdown (.md)",
+                                text = if (isAssetBundle) "Markdown + SVG" else "Markdown (.md)",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
