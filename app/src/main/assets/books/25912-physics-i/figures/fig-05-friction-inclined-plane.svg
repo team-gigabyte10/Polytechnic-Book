@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370">
+  <rect width="820" height="370" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#7C2D12"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">আনত তলে ঘর্ষণ বল, অভিলম্বিক প্রতিক্রিয়া ও ওজনের উপাংশ</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#FED7AA">অধ্যায় ৫ — μ = f_s / R = tanλ  এবং  ত্বরণ a = g(sinθ − μcosθ)</text>
+
+  <!-- Inclined Plane Triangle -->
+  <polygon points="80,310 430,310 430,130" fill="#FFF7ED" stroke="#9A3412" stroke-width="2.5"/>
+  <text x="150" y="300" font-family="sans-serif" font-size="13" font-weight="bold" fill="#9A3412">θ</text>
+
+  <!-- Block on incline around (280, 207) -->
+  <g transform="translate(275,205) rotate(-27)">
+    <rect x="-32" y="-38" width="64" height="38" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+    <text x="0" y="-14" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">m</text>
+    <!-- Normal R -->
+    <line x1="0" y1="-38" x2="0" y2="-94" stroke="#059669" stroke-width="2.5"/>
+    <polygon points="-5,-94 0,-104 5,-94" fill="#059669"/>
+    <text x="12" y="-88" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">R = mg cosθ</text>
+    <!-- Friction fs up incline -->
+    <line x1="32" y1="-19" x2="96" y2="-19" stroke="#DC2626" stroke-width="2.5"/>
+    <polygon points="96,-24 106,-19 96,-14" fill="#DC2626"/>
+    <text x="68" y="-28" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626">f_s = μR</text>
+    <!-- Downhill component mg sinθ -->
+    <line x1="-32" y1="-19" x2="-96" y2="-19" stroke="#D97706" stroke-width="2.5"/>
+    <polygon points="-96,-24 -106,-19 -96,-14" fill="#D97706"/>
+    <text x="-74" y="-28" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#B45309">mg sinθ</text>
+  </g>
+  <!-- Vertical Weight mg -->
+  <line x1="275" y1="205" x2="275" y2="294" stroke="#0F172A" stroke-width="2.5"/>
+  <polygon points="270,294 275,304 280,294" fill="#0F172A"/>
+  <text x="292" y="286" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A">W = mg</text>
+
+  <!-- Right Formula Box -->
+  <rect x="468" y="84" width="322" height="250" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="629" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400E">ঘর্ষণের প্রধান সূত্রাবলি</text>
+
+  <rect x="486" y="128" width="286" height="54" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="629" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#B45309">১. ঘর্ষণ গুণাঙ্ক (Coefficient of Friction):</text>
+  <text x="629" y="170" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0F172A">μ = f_s / R = tanλ</text>
+
+  <rect x="486" y="194" width="286" height="58" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="629" y="216" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DC2626">২. অমসৃণ আনত তলে নিচে নামার ত্বরণ:</text>
+  <text x="629" y="238" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0F172A">a = g(sinθ − μ cosθ)</text>
+
+  <rect x="486" y="264" width="286" height="54" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text x="629" y="286" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#065F46">৩. ঘর্ষণ কোণ (λ) = নতি কোণ (θ)</text>
+  <text x="629" y="305" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#1E293B">(বস্তু ঠিক গড়িয়ে পড়ার উপক্রম অবস্থায়)</text>
+</svg>

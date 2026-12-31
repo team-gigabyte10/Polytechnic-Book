@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360">
+  <rect width="820" height="360" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#0F172A"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">বয়েলের সূত্র (P–V সমোষ্ণ লেখ) ও চার্লসের সূত্র (V–T সমচাপ লেখ)</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#94A3B8">অধ্যায় ১৩ — আদর্শ গ্যাসের সমন্বিত সমীকরণ: PV = nRT</text>
+
+  <!-- Left: Boyle's Law P vs V -->
+  <rect x="30" y="82" width="370" height="252" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="215" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#1E3A8A">১. বয়েলের সূত্র (স্থির T): P ∝ 1/V</text>
+  <line x1="76" y1="274" x2="360" y2="274" stroke="#334155" stroke-width="2"/>
+  <line x1="76" y1="274" x2="76" y2="124" stroke="#334155" stroke-width="2"/>
+  <text x="350" y="292" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#334155">আয়তন V</text>
+  <text x="64" y="138" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#334155">P</text>
+  <!-- Hyperbolic isotherms -->
+  <path d="M 105 134 Q 140 236, 330 256" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <path d="M 135 126 Q 175 216, 345 236" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-dasharray="5,3"/>
+  <text x="255" y="218" font-family="sans-serif" font-size="11" font-weight="bold" fill="#7C3AED">T₂ &gt; T₁</text>
+  <text x="215" y="318" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">P₁V₁ = P₂V₂ (আয়তাকার অধিবৃত্ত)</text>
+
+  <!-- Right: Charles's Law V vs T(°C) -->
+  <rect x="420" y="82" width="370" height="252" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="605" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#065F46">২. চার্লসের সূত্র (স্থির P): V ∝ T (K)</text>
+  <line x1="444" y1="274" x2="764" y2="274" stroke="#334155" stroke-width="2"/>
+  <line x1="604" y1="286" x2="604" y2="124" stroke="#334155" stroke-width="2"/>
+  <text x="756" y="292" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#334155">T (°C)</text>
+  <text x="594" y="138" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#334155">V</text>
+  <!-- Line hitting -273°C at x=474 -->
+  <line x1="474" y1="274" x2="604" y2="206" stroke="#059669" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <line x1="604" y1="206" x2="740" y2="135" stroke="#059669" stroke-width="3.2"/>
+  <circle cx="474" cy="274" r="5" fill="#DC2626"/>
+  <text x="488" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#DC2626">−273°C (0 K)</text>
+  <text x="605" y="318" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">V₁/T₁ = V₂/T₂  |  c_rms = √(3RT/M)</text>
+</svg>

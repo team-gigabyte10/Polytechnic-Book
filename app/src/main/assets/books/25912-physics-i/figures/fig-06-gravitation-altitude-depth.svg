@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <rect width="820" height="380" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#1E3A8A"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">উচ্চতা (h) ও গভীরতার (d) সাথে অভিকর্ষজ ত্বরণ (g)-এর পরিবর্তন</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#BFDBFE">অধ্যায় ৬ — ভূপৃষ্ঠে g সর্বাধিক (~9.8 m/s²) এবং পৃথিবীর কেন্দ্রে g = 0</text>
+
+  <!-- Left: Earth Cross Section -->
+  <rect x="30" y="80" width="350" height="276" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <circle cx="205" cy="236" r="95" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="205" cy="236" r="5" fill="#DC2626"/>
+  <text x="205" y="256" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#DC2626">কেন্দ্র O (g = 0)</text>
+
+  <!-- Depth d -->
+  <circle cx="205" cy="182" r="4.5" fill="#D97706"/>
+  <line x1="205" y1="141" x2="205" y2="182" stroke="#D97706" stroke-width="2.5"/>
+  <text x="242" y="168" font-family="sans-serif" font-size="11" font-weight="bold" fill="#B45309">গভীরতা d</text>
+
+  <!-- Surface -->
+  <circle cx="205" cy="141" r="5" fill="#059669"/>
+  <text x="260" y="140" font-family="sans-serif" font-size="11" font-weight="bold" fill="#047857">ভূপৃষ্ঠ (g = 9.8)</text>
+
+  <!-- Altitude h -->
+  <circle cx="205" cy="96" r="5" fill="#7C3AED"/>
+  <line x1="205" y1="96" x2="205" y2="141" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="246" y="114" font-family="sans-serif" font-size="11" font-weight="bold" fill="#5B21B6">উচ্চতা h</text>
+
+  <!-- Right: Variation Graph & Formulas -->
+  <rect x="400" y="80" width="390" height="276" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="595" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#1E3A8A">g বনাম দূরত্ব r লেখচিত্র ও সূত্র</text>
+
+  <!-- Mini Graph inside right panel -->
+  <line x1="436" y1="226" x2="756" y2="226" stroke="#334155" stroke-width="1.8"/>
+  <line x1="446" y1="236" x2="446" y2="122" stroke="#334155" stroke-width="1.8"/>
+  <!-- Linear inside r<R -->
+  <line x1="446" y1="226" x2="576" y2="136" stroke="#D97706" stroke-width="3"/>
+  <!-- 1/r^2 curve outside r>R -->
+  <path d="M 576 136 Q 630 198, 740 218" fill="none" stroke="#7C3AED" stroke-width="3"/>
+  <line x1="576" y1="136" x2="576" y2="226" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="576" y="242" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#047857">r = R</text>
+  <text x="510" y="170" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#B45309">g' ∝ (R−d)</text>
+  <text x="665" y="170" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#5B21B6">g' ∝ 1/(R+h)²</text>
+
+  <rect x="420" y="256" width="350" height="86" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="595" y="276" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#5B21B6">উচ্চতায়: g' = g [R / (R + h)]²</text>
+  <text x="595" y="298" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#B45309">গভীরতায়: g' = g (1 − d / R)</text>
+  <text x="595" y="322" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">মুক্তি বেগ: v_e = √(2gR) ≈ 11.2 km/s</text>
+</svg>

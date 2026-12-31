@@ -1,0 +1,232 @@
+{
+  "bookId": "25912-physics-i",
+  "subjectCode": "25912",
+  "titleBn": "পদার্থবিজ্ঞান-১",
+  "titleEn": "Physics-I",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology",
+    "Textile Engineering"
+  ],
+  "semester": "1st Semester",
+  "applicableSemesters": [
+    "1st Semester",
+    "2nd Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 180,
+  "pageCount": 330,
+  "rating": 4.9,
+  "coverResKey": "electrical",
+  "isFeatured": true,
+  "description": "বিটিইবি প্রবিধান-২০২২ অনুযায়ী পদার্থবিজ্ঞান-১ (বিষয় কোড: ২৫৯১২) এর পূর্ণাঙ্গ বাংলা ডিজিটাল পাঠ্যবই। ১৪টি তাত্ত্বিক অধ্যায়, ১০টি বৈজ্ঞানিক SVG চিত্র, বোর্ড-মানের গাণিতিক উদাহরণ, ৮টি ব্যবহারিক ল্যাব পরীক্ষণ (ভাইভা-ভোসসহ) এবং ২ সেট ৯০ নম্বরের বোর্ড মডেল প্রশ্নপত্রসহ।",
+  "credit": 4,
+  "theoryHoursPerWeek": 3,
+  "practicalHoursPerWeek": 3,
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "language": "bn-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "physics-1-25912-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, বিটিইবি সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, BTEB Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-physics1-syllabus-map.svg"
+      ]
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-physical-world-and-measurement.md",
+      "titleBn": "অধ্যায় ১: ভৌত জগৎ ও পরিমাপ",
+      "titleEn": "Chapter 1: Physical World and Measurement",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-02-vernier-screw-gauge.svg"
+      ]
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-vector-quantities.md",
+      "titleBn": "অধ্যায় ২: ভেক্টর রাশি",
+      "titleEn": "Chapter 2: Vector Quantities",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-vector-parallelogram-law.svg"
+      ]
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-motion-and-equations.md",
+      "titleBn": "অধ্যায় ৩: গতি ও গতির সমীকরণ",
+      "titleEn": "Chapter 3: Motion and Equations of Motion",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-circular-motion-and-projectile.md",
+      "titleBn": "অধ্যায় ৪: বৃত্তীয় গতি ও প্রক্ষেপক",
+      "titleEn": "Chapter 4: Circular Motion and Projectile",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-projectile-trajectory.svg"
+      ]
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-force-and-friction.md",
+      "titleBn": "অধ্যায় ৫: বল ও ঘর্ষণ",
+      "titleEn": "Chapter 5: Force and Friction",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-friction-inclined-plane.svg"
+      ]
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-gravity-and-gravitation.md",
+      "titleBn": "অধ্যায় ৬: অভিকর্ষ ও মহাকর্ষ",
+      "titleEn": "Chapter 6: Gravity and Gravitation",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-gravitation-altitude-depth.svg"
+      ]
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-simple-harmonic-motion.md",
+      "titleBn": "অধ্যায় ৭: সরল ছন্দিত স্পন্দন",
+      "titleEn": "Chapter 7: Simple Harmonic Motion",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-07-simple-pendulum-shm.svg"
+      ]
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-work-power-and-energy.md",
+      "titleBn": "অধ্যায় ৮: কাজ, ক্ষমতা ও শক্তি",
+      "titleEn": "Chapter 8: Work, Power and Energy",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-elasticity.md",
+      "titleBn": "অধ্যায় ৯: স্থিতিস্থাপকতা",
+      "titleEn": "Chapter 9: Elasticity",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-08-stress-strain-curve.svg"
+      ]
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "file": "chapters/10-pressure-surface-tension-viscosity.md",
+      "titleBn": "অধ্যায় ১০: চাপ, পৃষ্ঠটান ও সান্দ্রতা",
+      "titleEn": "Chapter 10: Pressure, Surface Tension & Viscosity",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "file": "chapters/11-wave.md",
+      "titleBn": "অধ্যায় ১১: তরঙ্গ",
+      "titleEn": "Chapter 11: Wave",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-09-transverse-longitudinal-wave.svg"
+      ]
+    },
+    {
+      "id": "12",
+      "order": 12,
+      "file": "chapters/12-sound-and-velocity.md",
+      "titleBn": "অধ্যায় ১২: শব্দ ও শব্দের বেগ",
+      "titleEn": "Chapter 12: Sound and Velocity of Sound",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "13",
+      "order": 13,
+      "file": "chapters/13-ideal-gas-kinetic-theory.md",
+      "titleBn": "অধ্যায় ১৩: আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+      "titleEn": "Chapter 13: Ideal Gas & Kinetic Theory of Gases",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-10-boyle-charles-pv-curves.svg"
+      ]
+    },
+    {
+      "id": "14",
+      "order": 14,
+      "file": "chapters/14-humidity.md",
+      "titleBn": "অধ্যায় ১৪: আর্দ্রতা",
+      "titleEn": "Chapter 14: Humidity",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "15",
+      "order": 15,
+      "file": "chapters/15-practical-lab-manual.md",
+      "titleBn": "ব্যবহারিক অংশ: ৮টি বোর্ড-নির্ধারিত ল্যাব পরীক্ষণ",
+      "titleEn": "Practical Lab Manual (8 Experiments & Viva)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "16",
+      "order": 16,
+      "file": "chapters/16-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র (২ সেট)",
+      "titleEn": "Appendix: BTEB Board Model Question Papers (90 Marks)",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}

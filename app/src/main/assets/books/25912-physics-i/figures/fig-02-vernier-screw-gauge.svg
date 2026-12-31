@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360">
+  <rect width="820" height="360" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#0F172A"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">ভার্নিয়ার ক্যালিপার্স ও স্ক্রু গেজের সূক্ষ্ম পরিমাপ নীতি</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#94A3B8">অধ্যায় ১ — Vernier Constant (VC) ও Least Count (LC)</text>
+
+  <!-- Left: Vernier Scale -->
+  <rect x="30" y="82" width="370" height="250" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="215" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#1E3A8A">১. ভার্নিয়ার স্কেল (VC = 0.01 cm)</text>
+
+  <!-- Main scale bar -->
+  <rect x="54" y="130" width="322" height="36" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <line x1="80" y1="166" x2="80" y2="146" stroke="#0F172A" stroke-width="1.8"/>
+  <line x1="110" y1="166" x2="110" y2="152" stroke="#0F172A"/>
+  <line x1="140" y1="166" x2="140" y2="152" stroke="#0F172A"/>
+  <line x1="170" y1="166" x2="170" y2="152" stroke="#0F172A"/>
+  <line x1="200" y1="166" x2="200" y2="146" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="80" y="143" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0F172A">2 cm</text>
+  <text x="200" y="143" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0F172A">3 cm</text>
+
+  <!-- Vernier scale bar -->
+  <rect x="118" y="168" width="190" height="32" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="130" y1="168" x2="130" y2="186" stroke="#1D4ED8" stroke-width="1.8"/>
+  <line x1="170" y1="168" x2="170" y2="182" stroke="#1D4ED8"/>
+  <line x1="210" y1="168" x2="210" y2="182" stroke="#1D4ED8"/>
+  <line x1="250" y1="168" x2="250" y2="186" stroke="#DC2626" stroke-width="2"/>
+  <text x="130" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1E40AF">0</text>
+  <text x="250" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#DC2626">V</text>
+
+  <text x="215" y="232" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1E3A8A">VC = s / n = 1 mm / 10 = 0.1 mm</text>
+  <text x="215" y="258" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">মোট পাঠ: L = M + (V × VC) ± e</text>
+  <text x="215" y="284" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">M = মূল স্কেল পাঠ | V = ভার্নিয়ার সমপাতন</text>
+  <text x="215" y="304" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">e = শূন্য ত্রুটি (Zero Error)</text>
+
+  <!-- Right: Screw Gauge -->
+  <rect x="420" y="82" width="370" height="250" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="605" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#065F46">২. স্ক্রু গেজ (LC = 0.01 mm)</text>
+
+  <!-- Sleeve & Thimble -->
+  <rect x="454" y="142" width="160" height="44" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <line x1="454" y1="164" x2="614" y2="164" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="484" y1="152" x2="484" y2="164" stroke="#0F172A"/>
+  <line x1="514" y1="152" x2="514" y2="164" stroke="#0F172A"/>
+  <line x1="544" y1="152" x2="544" y2="164" stroke="#0F172A"/>
+  <text x="530" y="135" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#065F46">রৈখিক স্কেল (LSR)</text>
+
+  <rect x="614" y="128" width="130" height="72" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="1.8"/>
+  <line x1="614" y1="146" x2="644" y2="146" stroke="#047857"/>
+  <line x1="614" y1="164" x2="652" y2="164" stroke="#DC2626" stroke-width="2"/>
+  <line x1="614" y1="182" x2="644" y2="182" stroke="#047857"/>
+  <text x="692" y="168" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065F46">বৃত্তাকার স্কেল</text>
+
+  <text x="605" y="232" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#047857">LC = পিচ / ভাগসংখ্যা = 1 mm / 100</text>
+  <text x="605" y="258" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">ব্যাস: d = LSR + (CSR × LC) ± e</text>
+  <text x="605" y="284" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">তারের ব্যাস ও পাতলা পাতের পুরুত্ব পরিমাপ</text>
+  <text x="605" y="304" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">প্রস্থচ্ছেদের ক্ষেত্রফল A = πd² / 4</text>
+</svg>
