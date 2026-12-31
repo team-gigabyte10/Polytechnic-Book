@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#7C2D12"/>
+  <rect x="0" y="42" width="800" height="16" fill="#7C2D12"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8086 Memory Banking, 8255 PPI &amp; Interrupt Structure</text>
+
+  <!-- Left: Memory Banking -->
+  <rect x="30" y="80" width="350" height="165" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <text x="205" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="middle">1 MB Memory Banking (512 KB x 2)</text>
+  <rect x="50" y="124" width="145" height="95" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="122" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C2410C" text-anchor="middle">Odd Bank (512 KB)</text>
+  <text x="122" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Data Bus: D8 - D15</text>
+  <text x="122" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">Enabled by BHE = 0</text>
+
+  <rect x="215" y="124" width="145" height="95" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="287" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C2410C" text-anchor="middle">Even Bank (512 KB)</text>
+  <text x="287" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">Data Bus: D0 - D7</text>
+  <text x="287" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">Enabled by A0 = 0</text>
+
+  <!-- Right: 8255 PPI -->
+  <rect x="410" y="80" width="360" height="165" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="590" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">8255 PPI (Programmable Peripheral)</text>
+  <text x="590" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• 3 Ports (24 I/O Pins): Port A, Port B, Port C</text>
+  <text x="590" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Mode 0: Simple I/O  |  Mode 1: Strobed I/O</text>
+  <text x="590" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Mode 2: Bidirectional Bus (Port A)</text>
+  <text x="590" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Used for LED, Keypad, Stepper Motor, LCD</text>
+
+  <!-- Bottom: 256 Interrupts -->
+  <rect x="30" y="265" width="740" height="155" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="400" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">8086 Interrupts (256 Types | IVT: 00000H - 003FFH)</text>
+
+  <rect x="50" y="315" width="215" height="88" rx="8" fill="#FEE2E2" stroke="#DC2626"/>
+  <text x="157" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">Hardware Interrupts</text>
+  <text x="157" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">NMI (Non-Maskable, INT 2)</text>
+  <text x="157" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">INTR (Maskable via 8259 PIC)</text>
+
+  <rect x="292" y="315" width="215" height="88" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="400" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">Software Interrupts</text>
+  <text x="400" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">INT n Instructions</text>
+  <text x="400" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">INT 21H (DOS) | INT 10H (BIOS)</text>
+
+  <rect x="535" y="315" width="215" height="88" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="642" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">Internal Exceptions</text>
+  <text x="642" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">INT 0 (Divide by Zero)</text>
+  <text x="642" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">INT 1 (Single Step) | INT 4 (OF)</text>
+</svg>
