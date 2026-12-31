@@ -16,16 +16,16 @@ Master operational roadmap for sequentially authoring, illustrating (SVG), valid
 | :--- | :---: |
 | Total Curriculum Subject Rows (10 Technologies x 8 Semesters) | `513` |
 | **Unique Non-Practical Books to Create (`Theory` / `Theory & Practical`)** | **`204`** |
-| Completed & App-Integrated (`v1.0.0`) | `11` (`25711`, `25712`, `25911`, `25912`, `26711`, `25721`, `25722`, `25913`, `26811`, `28521`, `25922`) |
-| Remaining Books in Queue | `192` (`1` skipped: `25921`) |
+| Completed & App-Integrated (`v1.0.0`) | `12` (`25711`, `25712`, `25911`, `25912`, `26711`, `25721`, `25722`, `25913`, `26811`, `28521`, `25811`, `25922`) |
+| Remaining Books in Queue | `190` (`2` skipped: `25921`, `25931`) |
 | Intentionally Skipped Practical-Only Subjects | `43` |
-| **Next Book in Sequence** | **`#012 -- 25811 Social Science` (CST 3rd Semester)** |
+| **Next Book in Sequence** | **`#015 -- 26831 Digital Electronics-I` (CST 3rd Semester)** |
 
 ### Phase Overview by Technology
 
 | Phase | Technology (First Appearance) | Short | New Unique Books | Completed | Remaining |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 11 | 30 |
+| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 12 | 28 |
 | Phase 2 | Electrical Technology (Code: 67) | `ET` | 22 | 0 | 22 |
 | Phase 3 | Electronics Technology (Code: 68) | `ENT` | 13 | 0 | 13 |
 | Phase 4 | Civil Technology (Code: 64) | `CT` | 25 | 0 | 25 |
@@ -83,7 +83,7 @@ Whenever you start a new session to build the next book(s), simply use:
 
 Ordered strictly from [`docs/POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md:L115`](POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md#51-computer-science--technology-code-85) downward, skipping all practical-only subjects and deduplicating shared codes on their first appearance.
 
-### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 11 done)
+### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 12 done)
 
 #### 1st Semester
 | Status | Seq | Code | Subject Name | Type | Shared Across | Target Folder |
@@ -107,9 +107,9 @@ Ordered strictly from [`docs/POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md:L115`](POL
 #### 3rd Semester
 | Status | Seq | Code | Subject Name | Type | Shared Across | Target Folder |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| [ ] Pending | `#012` | `25811` | Social Science | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/25811-social-science/` |
+| [x] Done | `#012` | `25811` | Social Science | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | [`books/25811-social-science/`](../books/25811-social-science/book.json) |
 | [x] Done | `#013` | `25922` | Physics-II | Theory & Practical | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | [`books/25922-physics-2/`](../books/25922-physics-2/book.json) |
-| [ ] Pending | `#014` | `25931` | Mathematics-III | Theory & Practical | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT | `books/25931-mathematics-iii/` |
+| [-] Skipped | `#014` | `25931` | Mathematics-III | Theory & Practical | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT | `books/25931-mathematics-iii/` |
 | [ ] Pending | `#015` | `26831` | Digital Electronics-I | Theory & Practical | CST, ENT | `books/26831-digital-electronics-i/` |
 | [ ] Pending | `#016` | `28531` | Application Development Using Python | Theory & Practical | CST | `books/28531-application-development-using-python/` |
 | [ ] Pending | `#017` | `28533` | IT Support Services | Theory & Practical | CST | `books/28533-it-support-services/` |
