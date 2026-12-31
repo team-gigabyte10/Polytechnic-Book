@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <rect x="8" y="8" width="784" height="404" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#064E3B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#064E3B"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Electricity Generation Mix in Bangladesh (2025) - Pie Chart</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="12" fill="#A7F3D0" text-anchor="middle">Sample Data Visualization for Unit 08: Chart &amp; Graph Analysis (Total = 100%)</text>
+
+  <!-- Pie Chart (Center: 220, 235, Radius: 130) -->
+  <!-- 46% Natural Gas: 0 to 165.6 deg -> (-90 to 75.6 deg) -->
+  <!-- start (-90 deg): (220, 105) -->
+  <!-- end (75.6 deg): cos(75.6)=0.2487, sin(75.6)=0.9686 -> x=220+32.3=252.3, y=235+125.9=360.9 -->
+  <path d="M 220 235 L 220 105 A 130 130 0 0 1 252.3 360.9 Z" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- 26% Coal: 165.6 to 259.2 deg -> (75.6 to 169.2 deg) -->
+  <!-- end (169.2 deg): cos=-0.9823, sin=0.1874 -> x=220-127.7=92.3, y=235+24.4=259.4 -->
+  <path d="M 220 235 L 252.3 360.9 A 130 130 0 0 1 92.3 259.4 Z" fill="#475569" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- 14% Liquid Fuel: 259.2 to 309.6 deg -> (169.2 to 219.6 deg) -->
+  <!-- end (219.6 deg): cos=-0.7705, sin=-0.6374 -> x=220-100.2=119.8, y=235-82.9=152.1 -->
+  <path d="M 220 235 L 92.3 259.4 A 130 130 0 0 1 119.8 152.1 Z" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- 8% Renewables: 309.6 to 338.4 deg -> (219.6 to 248.4 deg) -->
+  <!-- end (248.4 deg): cos=-0.3681, sin=-0.9298 -> x=220-47.9=172.1, y=235-120.9=114.1 -->
+  <path d="M 220 235 L 119.8 152.1 A 130 130 0 0 1 172.1 114.1 Z" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- 6% Imports: 338.4 to 360 deg -> (248.4 to 270 deg) -->
+  <path d="M 220 235 L 172.1 114.1 A 130 130 0 0 1 220 105 Z" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Percentage Labels inside/near slices -->
+  <text x="295" y="232" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">46%</text>
+  <text x="165" y="315" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">26%</text>
+  <text x="132" y="206" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">14%</text>
+  <text x="155" y="148" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8%</text>
+  <text x="198" y="128" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6%</text>
+
+  <!-- Legend Box -->
+  <rect x="410" y="96" width="350" height="284" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="585" y="124" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Energy Source Breakdown</text>
+
+  <rect x="434" y="146" width="22" height="22" rx="4" fill="#2563EB"/>
+  <text x="468" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">Natural Gas — 46%</text>
+
+  <rect x="434" y="184" width="22" height="22" rx="4" fill="#475569"/>
+  <text x="468" y="200" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">Coal — 26%</text>
+
+  <rect x="434" y="222" width="22" height="22" rx="4" fill="#F59E0B"/>
+  <text x="468" y="238" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">Liquid Fuel (HFO/Diesel) — 14%</text>
+
+  <rect x="434" y="260" width="22" height="22" rx="4" fill="#10B981"/>
+  <text x="468" y="276" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">Renewables (Solar/Hydro) — 8%</text>
+
+  <rect x="434" y="298" width="22" height="22" rx="4" fill="#8B5CF6"/>
+  <text x="468" y="314" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">Power Imports — 6%</text>
+
+  <rect x="434" y="336" width="302" height="30" rx="6" fill="#ECFDF5"/>
+  <text x="585" y="355" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#065F46" text-anchor="middle">Key Trend: Fossil fuels account for 86% of total mix.</text>
+</svg>

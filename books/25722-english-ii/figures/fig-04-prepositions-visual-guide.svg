@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect x="8" y="8" width="784" height="384" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F766E"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F766E"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Visual Guide to Spatial &amp; Technical Prepositions</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CCFBF1" text-anchor="middle">Precision in Workshop Instructions, Networking &amp; Engineering Descriptions</text>
+
+  <!-- Card 1: IN / ON / AT -->
+  <rect x="30" y="78" width="235" height="142" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="147" y="100" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F766E" text-anchor="middle">IN / ON / AT (Enclosure &amp; Point)</text>
+  <rect x="52" y="114" width="54" height="44" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <circle cx="79" cy="136" r="7" fill="#0F766E"/>
+  <text x="79" y="176" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">IN (inside)</text>
+
+  <line x1="126" y1="158" x2="176" y2="158" stroke="#0D9488" stroke-width="3"/>
+  <circle cx="151" cy="148" r="7" fill="#0F766E"/>
+  <text x="151" y="176" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">ON (surface)</text>
+
+  <line x1="196" y1="136" x2="242" y2="136" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <circle cx="219" cy="136" r="6" fill="#EF4444"/>
+  <text x="219" y="176" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">AT (exact)</text>
+  <text x="147" y="202" font-family="Arial, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">in the lab | on the PCB | at 220V</text>
+
+  <!-- Card 2: ABOVE / OVER / BELOW / UNDER -->
+  <rect x="282" y="78" width="235" height="142" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="399" y="100" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8" text-anchor="middle">ABOVE / BELOW vs OVER / UNDER</text>
+  <rect x="360" y="138" width="78" height="22" rx="4" fill="#93C5FD" stroke="#2563EB"/>
+  <circle cx="399" cy="118" r="7" fill="#1D4ED8"/>
+  <text x="448" y="122" font-family="Arial, sans-serif" font-size="10.5" fill="#1E293B">Above (no touch)</text>
+  <circle cx="399" cy="178" r="7" fill="#1D4ED8"/>
+  <text x="448" y="182" font-family="Arial, sans-serif" font-size="10.5" fill="#1E293B">Below (lower)</text>
+  <text x="399" y="204" font-family="Arial, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">above 100°C | under the chassis</text>
+
+  <!-- Card 3: THROUGH / ACROSS / ALONG -->
+  <rect x="534" y="78" width="236" height="142" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="652" y="100" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#B45309" text-anchor="middle">THROUGH / ACROSS / ALONG</text>
+  <rect x="580" y="122" width="44" height="36" fill="#FDE68A" stroke="#D97706"/>
+  <line x1="556" y1="140" x2="646" y2="140" stroke="#B45309" stroke-width="2.5"/>
+  <polygon points="646,136 654,140 646,144" fill="#B45309"/>
+  <text x="652" y="178" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">THROUGH (inside a pipe/medium)</text>
+  <text x="652" y="202" font-family="Arial, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">Current flows through the copper wire.</text>
+
+  <!-- Bottom Row: Time & Instrument -->
+  <rect x="30" y="236" width="360" height="136" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="210" y="260" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Time Prepositions: SINCE vs FOR</text>
+  <text x="48" y="286" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold" fill="#1D4ED8">SINCE</tspan> + Starting Point (since 2022, since 9:00 AM)</text>
+  <text x="48" y="310" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold" fill="#059669">FOR</tspan> + Total Duration (for 4 years, for 2 hours)</text>
+  <text x="48" y="334" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold" fill="#D97706">BY</tspan> + Deadline (submit the report by Sunday)</text>
+  <text x="48" y="356" font-family="Arial, sans-serif" font-size="11" fill="#64748B">Bangla: থেকে/হতে = since | যাবৎ/ধরে = for</text>
+
+  <rect x="410" y="236" width="360" height="136" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="590" y="260" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Agent vs Tool: BY vs WITH</text>
+  <text x="428" y="286" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold" fill="#7C3AED">BY</tspan> + Doer / Agent (repaired by the engineer)</text>
+  <text x="428" y="310" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold" fill="#0D9488">WITH</tspan> + Instrument / Tool (measured with a multimeter)</text>
+  <text x="428" y="334" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">• <tspan font-weight="bold" fill="#DC2626">BETWEEN</tspan> (2 items) vs <tspan font-weight="bold" fill="#DC2626">AMONG</tspan> (3+ items)</text>
+  <text x="428" y="356" font-family="Arial, sans-serif" font-size="11" fill="#64748B">Example: soldered by Ali with a 40W iron.</text>
+</svg>

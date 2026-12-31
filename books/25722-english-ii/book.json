@@ -1,0 +1,156 @@
+{
+  "bookId": "25722-english-ii",
+  "subjectCode": "25722",
+  "titleBn": "ইংরেজি-২",
+  "titleEn": "English-II",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology",
+    "Textile Engineering"
+  ],
+  "semester": "2nd Semester",
+  "applicableSemesters": [
+    "2nd Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 140,
+  "pageCount": 248,
+  "rating": 4.9,
+  "coverResKey": "computer",
+  "isFeatured": true,
+  "description": "Complete BTEB Probidhan-2022 English-II (Subject Code: 25722) textbook for all 2nd Semester Diploma-in-Engineering & Textile technologies. Covers Reading Comprehension (15 marks), Functional & Technical Grammar (15 marks: Voice, Conditionals, Prepositions, Transformation, Punctuation, Phrases), and Professional Composition (30 marks: Technical Reports, Charts, Essays, Emails) with 6 vector SVG diagrams and 2 full 60-mark BTEB model question papers.",
+  "credit": 2,
+  "theoryHoursPerWeek": 2,
+  "practicalHoursPerWeek": 0,
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "language": "en-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "english-2-25722-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, বিটিইবি সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, BTEB Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-english2-syllabus-map.svg"
+      ]
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-reading-history-etiquette-rights.md",
+      "titleBn": "ইউনিট ১: রিডিং প্যাসেজ-১ (ইতিহাস, শিষ্টাচার ও মানবাধিকার)",
+      "titleEn": "Unit 1: Reading Passages I — History, Etiquette & Human Rights",
+      "isFreePreview": true,
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-reading-diaspora-conflict-nature.md",
+      "titleBn": "ইউনিট ২: রিডিং প্যাসেজ-২ (অভিবাসন, যুদ্ধ-শান্তি ও সুন্দরবন)",
+      "titleEn": "Unit 2: Reading Passages II — Diaspora, Conflict & Mangrove Ecology",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-reading-myths-higher-education.md",
+      "titleBn": "ইউনিট ৩: রিডিং প্যাসেজ-৩ (লোককথা ও ২১শ শতকের উচ্চশিক্ষা)",
+      "titleEn": "Unit 3: Reading Passages III — Myths, Gazi & Higher Education",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-voice-change-and-technical-passive.md",
+      "titleBn": "ইউনিট ৪: ভয়েস চেঞ্জ ও কারিগরি প্যাসিভ গঠন",
+      "titleEn": "Unit 4: Active & Passive Voice in Technical English",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-02-active-passive-voice-rules.svg"
+      ]
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-sentence-transformation-and-completing.md",
+      "titleBn": "ইউনিট ৫: বাক্য রূপান্তর (Simple-Complex-Compound) ও বাক্য সম্পূর্ণকরণ",
+      "titleEn": "Unit 5: Sentence Transformation & Completing Sentences",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-sentence-transformation-matrix.svg"
+      ]
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-prepositions-punctuation-phrases.md",
+      "titleBn": "ইউনিট ৬: অ্যাপ্রোপ্রিয়েট প্রিপোজিশন, বিরামচিহ্ন ও বাগধারা",
+      "titleEn": "Unit 6: Appropriate Prepositions, Punctuation & Phrases",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-prepositions-visual-guide.svg"
+      ]
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-technical-reports-and-emails.md",
+      "titleBn": "ইউনিট ৭: কারিগরি প্রতিবেদন ও প্রফেশনাল ইমেইল লিখন",
+      "titleEn": "Unit 7: Technical / Workplace Reports & Professional Emails",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-technical-report-blueprint.svg"
+      ]
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-essays-and-chart-analysis.md",
+      "titleBn": "ইউনিট ৮: প্রবন্ধ রচনা ও চার্ট/গ্রাফ বিশ্লেষণ",
+      "titleEn": "Unit 8: Short Essays & Pie/Line Chart Interpretation",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-pie-chart-energy-mix.svg"
+      ]
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র (২ সেট)",
+      "titleEn": "Appendix: BTEB Board Model Question Papers (60 Marks)",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}
