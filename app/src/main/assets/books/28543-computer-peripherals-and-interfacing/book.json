@@ -1,0 +1,84 @@
+{
+  "id": "28543",
+  "code": "28543",
+  "title": "কম্পিউটার পেরিফেরালস ও ইন্টারফেসিং (Computer Peripherals & Interfacing)",
+  "englishTitle": "Computer Peripherals & Interfacing",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 3,
+    "practical": 3,
+    "credit": 4
+  },
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "4th Semester (CST)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "peripherals-interfacing-28543-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: ইন্টারফেসিং, বাস ও ডেটা ট্রান্সফার (Interfacing & Buses)",
+      "file": "chapters/01-interfacing-buses-and-ports.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: সিরিয়াল, প্যারালাল ও USB ইন্টারফেস (Serial, Parallel & USB)",
+      "file": "chapters/02-serial-parallel-and-usb-interfaces.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: কিবোর্ড, মাউস, স্ক্যানার ও ডিজিটাইজার (Input Peripherals)",
+      "file": "chapters/03-keyboards-mice-and-scanners.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: ডিসপ্লে, টাচস্ক্রিন ও ডিসপ্লে অ্যাডাপ্টার (Displays & GPU)",
+      "file": "chapters/04-displays-adapters-and-touchscreens.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: প্রিন্টার ও প্লটার (Printers & Output Peripherals)",
+      "file": "chapters/05-printers-and-plotters.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: স্টোরেজ পেরিফেরালস ও ড্রাইভ ইন্টারফেসিং (HDD, SSD, SATA, NVMe)",
+      "file": "chapters/06-storage-drives-hdd-ssd-nvme.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক ও বোর্ড মডেল প্রশ্নোত্তর (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}
