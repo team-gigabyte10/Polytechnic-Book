@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#1E293B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#1E293B"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Semiconductor Memories &amp; PLD (PROM, PAL, PLA)</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">Memory Capacity = 2ᴬ × D bits  |  Fixed vs Programmable AND/OR Arrays</text>
+
+  <!-- Left: Memory Classification -->
+  <rect x="34" y="82" width="356" height="260" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="212" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Semiconductor Memory Types</text>
+
+  <rect x="54" y="126" width="148" height="114" rx="8" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="128" y="148" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">RAM (Volatile)</text>
+  <text x="66" y="172" font-family="Arial, sans-serif" font-size="11" fill="#334155">• SRAM (Flip-Flop)</text>
+  <text x="66" y="190" font-family="Arial, sans-serif" font-size="11" fill="#334155">  Fast Cache</text>
+  <text x="66" y="212" font-family="Arial, sans-serif" font-size="11" fill="#334155">• DRAM (Capacitor)</text>
+  <text x="66" y="228" font-family="Arial, sans-serif" font-size="11" fill="#334155">  Needs Refresh</text>
+
+  <rect x="220" y="126" width="150" height="114" rx="8" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="295" y="148" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">ROM (Non-Volatile)</text>
+  <text x="232" y="172" font-family="Arial, sans-serif" font-size="11" fill="#334155">• PROM (1-time)</text>
+  <text x="232" y="192" font-family="Arial, sans-serif" font-size="11" fill="#334155">• EPROM (UV erase)</text>
+  <text x="232" y="212" font-family="Arial, sans-serif" font-size="11" fill="#334155">• EEPROM (Electric)</text>
+  <text x="232" y="230" font-family="Arial, sans-serif" font-size="11" fill="#334155">• Flash (SSD/USB)</text>
+
+  <rect x="54" y="256" width="316" height="68" rx="8" fill="#DBEAFE"/>
+  <text x="212" y="282" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Example: 4K × 8 Memory Chip</text>
+  <text x="212" y="304" font-family="Arial, sans-serif" font-size="11.5" fill="#0F172A" text-anchor="middle">4096 = 2¹² → 12 Address Lines, 8 Data Lines</text>
+
+  <!-- Right: PLD Comparison -->
+  <rect x="410" y="82" width="356" height="260" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="588" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Programmable Logic Devices (PLDs)</text>
+
+  <rect x="430" y="128" width="316" height="58" rx="8" fill="#FFFFFF" stroke="#059669"/>
+  <text x="588" y="150" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A" text-anchor="middle">PROM</text>
+  <text x="588" y="170" font-family="Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Fixed AND Array  →  Programmable OR Array</text>
+
+  <rect x="430" y="198" width="316" height="58" rx="8" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="588" y="220" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#92400E" text-anchor="middle">PAL (Programmable Array Logic)</text>
+  <text x="588" y="240" font-family="Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Programmable AND Array  →  Fixed OR Array</text>
+
+  <rect x="430" y="268" width="316" height="58" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="588" y="290" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#92400E" text-anchor="middle">PLA (Programmable Logic Array)</text>
+  <text x="588" y="310" font-family="Arial, sans-serif" font-size="11.5" fill="#78350F" text-anchor="middle">Programmable AND Array  →  Programmable OR Array</text>
+</svg>

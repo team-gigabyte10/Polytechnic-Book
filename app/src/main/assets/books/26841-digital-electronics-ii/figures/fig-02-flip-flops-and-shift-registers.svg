@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390">
+  <rect x="8" y="8" width="784" height="374" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F766E"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F766E"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">JK Flip-Flop &amp; 4-Bit SISO / SIPO Shift Register</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CCFBF1" text-anchor="middle">1-Bit Memory Cell (JK FF) → Multi-Bit Data Storage &amp; Shifting</text>
+
+  <!-- Top: JK Flip-Flop -->
+  <rect x="34" y="80" width="230" height="130" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="149" y="102" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">JK Flip-Flop Symbol</text>
+  <rect x="104" y="114" width="90" height="82" rx="6" fill="#FFFFFF" stroke="#1E40AF" stroke-width="2"/>
+  <line x1="70" y1="130" x2="104" y2="130" stroke="#0F172A" stroke-width="2"/>
+  <line x1="70" y1="155" x2="104" y2="155" stroke="#DC2626" stroke-width="2"/>
+  <line x1="70" y1="180" x2="104" y2="180" stroke="#0F172A" stroke-width="2"/>
+  <text x="112" y="134" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">J</text>
+  <text x="112" y="159" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#DC2626">CLK</text>
+  <text x="112" y="184" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">K</text>
+  <line x1="194" y1="134" x2="230" y2="134" stroke="#16A34A" stroke-width="2"/>
+  <line x1="194" y1="176" x2="230" y2="176" stroke="#16A34A" stroke-width="2"/>
+  <text x="184" y="138" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#166534" text-anchor="end">Q</text>
+  <text x="184" y="180" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#166534" text-anchor="end">Q'</text>
+
+  <!-- Top Right: 4 Shift Register Types -->
+  <rect x="284" y="80" width="482" height="130" rx="10" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="525" y="104" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="middle">4 Types of Shift Registers</text>
+  <text x="304" y="130" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• <tspan font-weight="bold" fill="#1E40AF">SISO:</tspan> Serial-In, Serial-Out (n clocks in, n-1 out)</text>
+  <text x="304" y="154" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• <tspan font-weight="bold" fill="#065F46">SIPO:</tspan> Serial-In, Parallel-Out (e.g., 74HC595)</text>
+  <text x="304" y="178" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• <tspan font-weight="bold" fill="#92400E">PISO:</tspan> Parallel-In, Serial-Out (Serial comm TX)</text>
+  <text x="304" y="202" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• <tspan font-weight="bold" fill="#5B21B6">PIPO:</tspan> Parallel-In, Parallel-Out (1 clock buffer)</text>
+
+  <!-- Bottom: 4-Bit SIPO Shift Register Diagram -->
+  <rect x="34" y="228" width="732" height="142" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="400" y="252" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#065F46" text-anchor="middle">4-Bit SIPO Shift Register (D Flip-Flops)</text>
+
+  <text x="54" y="294" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">Serial In</text>
+  <line x1="108" y1="290" x2="148" y2="290" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- 4 D-FFs -->
+  <rect x="148" y="268" width="88" height="56" rx="6" fill="#FFFFFF" stroke="#065F46" stroke-width="2"/>
+  <text x="192" y="300" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">FF₀ (D)</text>
+  <line x1="236" y1="290" x2="296" y2="290" stroke="#1E293B" stroke-width="2"/>
+
+  <rect x="296" y="268" width="88" height="56" rx="6" fill="#FFFFFF" stroke="#065F46" stroke-width="2"/>
+  <text x="340" y="300" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">FF₁ (D)</text>
+  <line x1="384" y1="290" x2="444" y2="290" stroke="#1E293B" stroke-width="2"/>
+
+  <rect x="444" y="268" width="88" height="56" rx="6" fill="#FFFFFF" stroke="#065F46" stroke-width="2"/>
+  <text x="488" y="300" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">FF₂ (D)</text>
+  <line x1="532" y1="290" x2="592" y2="290" stroke="#1E293B" stroke-width="2"/>
+
+  <rect x="592" y="268" width="88" height="56" rx="6" fill="#FFFFFF" stroke="#065F46" stroke-width="2"/>
+  <text x="636" y="300" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#065F46" text-anchor="middle">FF₃ (D)</text>
+  <line x1="680" y1="290" x2="720" y2="290" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Parallel Outputs -->
+  <line x1="266" y1="290" x2="266" y2="342" stroke="#2563EB" stroke-width="2"/>
+  <line x1="414" y1="290" x2="414" y2="342" stroke="#2563EB" stroke-width="2"/>
+  <line x1="562" y1="290" x2="562" y2="342" stroke="#2563EB" stroke-width="2"/>
+  <line x1="704" y1="290" x2="704" y2="342" stroke="#2563EB" stroke-width="2"/>
+  <text x="266" y="358" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Q₀</text>
+  <text x="414" y="358" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Q₁</text>
+  <text x="562" y="358" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Q₂</text>
+  <text x="704" y="358" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Q₃</text>
+</svg>
