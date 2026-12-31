@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420">
+  <rect width="820" height="420" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="48" rx="10" fill="#1E3A8A"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">Master Timeline of the 12 English Tenses</text>
+  <text x="410" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#BFDBFE">Past (অতীত)  ←   Present / NOW (বর্তমান)   →  Future (ভবিষ্যৎ)</text>
+
+  <!-- Main Timeline Axis -->
+  <line x1="60" y1="100" x2="760" y2="100" stroke="#0F172A" stroke-width="3"/>
+  <polygon points="760,93 776,100 760,107" fill="#0F172A"/>
+  <circle cx="170" cy="100" r="8" fill="#D97706"/>
+  <circle cx="410" cy="100" r="10" fill="#2563EB"/>
+  <circle cx="650" cy="100" r="8" fill="#059669"/>
+  <text x="170" y="84" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#B45309">PAST</text>
+  <text x="410" y="84" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8">PRESENT (NOW)</text>
+  <text x="650" y="84" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">FUTURE</text>
+
+  <!-- Past Column -->
+  <rect x="28" y="122" width="244" height="270" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="150" y="146" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400E">PAST TENSES</text>
+
+  <rect x="42" y="158" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="52" y="177" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#92400E">1. Simple Past (V2)</text>
+  <text x="52" y="196" font-family="sans-serif" font-size="10.5" fill="#475569">He visited Dhaka yesterday.</text>
+
+  <rect x="42" y="214" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="52" y="233" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#92400E">2. Past Cont. (was/were + V-ing)</text>
+  <text x="52" y="252" font-family="sans-serif" font-size="10.5" fill="#475569">It was raining at 8 p.m.</text>
+
+  <rect x="42" y="270" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="52" y="289" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#92400E">3. Past Perfect (had + V3)</text>
+  <text x="52" y="308" font-family="sans-serif" font-size="10.5" fill="#475569">Train had left before we arrived.</text>
+
+  <rect x="42" y="326" width="216" height="52" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="52" y="345" font-family="sans-serif" font-size="11" font-weight="bold" fill="#92400E">4. Past Perf. Cont. (had been+V-ing)</text>
+  <text x="52" y="364" font-family="sans-serif" font-size="10.5" fill="#475569">Had been working for 2 hrs.</text>
+
+  <!-- Present Column -->
+  <rect x="288" y="122" width="244" height="270" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="410" y="146" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A">PRESENT TENSES</text>
+
+  <rect x="302" y="158" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="312" y="177" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E40AF">5. Simple Present (V1 + s/es)</text>
+  <text x="312" y="196" font-family="sans-serif" font-size="10.5" fill="#475569">Water boils at 100°C.</text>
+
+  <rect x="302" y="214" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="312" y="233" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E40AF">6. Present Cont. (am/is/are+V-ing)</text>
+  <text x="312" y="252" font-family="sans-serif" font-size="10.5" fill="#475569">She is writing code now.</text>
+
+  <rect x="302" y="270" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="312" y="289" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E40AF">7. Present Perf. (have/has + V3)</text>
+  <text x="312" y="308" font-family="sans-serif" font-size="10.5" fill="#475569">I have just finished the lab.</text>
+
+  <rect x="302" y="326" width="216" height="52" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="312" y="345" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1E40AF">8. Pres. Perf. Cont. (has been+ing)</text>
+  <text x="312" y="364" font-family="sans-serif" font-size="10.5" fill="#475569">Reading since morning / for 2 hrs.</text>
+
+  <!-- Future Column -->
+  <rect x="548" y="122" width="244" height="270" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="670" y="146" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">FUTURE TENSES</text>
+
+  <rect x="562" y="158" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="572" y="177" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#047857">9. Simple Future (will + V1)</text>
+  <text x="572" y="196" font-family="sans-serif" font-size="10.5" fill="#475569">We will attend the seminar.</text>
+
+  <rect x="562" y="214" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="572" y="233" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#047857">10. Future Cont. (will be + V-ing)</text>
+  <text x="572" y="252" font-family="sans-serif" font-size="10.5" fill="#475569">Will be working at 10 a.m.</text>
+
+  <rect x="562" y="270" width="216" height="48" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="572" y="289" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#047857">11. Future Perf. (will have + V3)</text>
+  <text x="572" y="308" font-family="sans-serif" font-size="10.5" fill="#475569">Will have graduated by 2028.</text>
+
+  <rect x="562" y="326" width="216" height="52" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="572" y="345" font-family="sans-serif" font-size="11" font-weight="bold" fill="#047857">12. Fut. Perf. Cont. (will have been)</text>
+  <text x="572" y="364" font-family="sans-serif" font-size="10.5" fill="#475569">Will have been coding for 3 hrs.</text>
+</svg>

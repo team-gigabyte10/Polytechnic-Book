@@ -1,0 +1,198 @@
+{
+  "bookId": "25712-english-i",
+  "subjectCode": "25712",
+  "titleBn": "ইংরেজি-১",
+  "titleEn": "English-I",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology",
+    "Textile Engineering"
+  ],
+  "semester": "1st Semester",
+  "applicableSemesters": [
+    "1st Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 140,
+  "pageCount": 256,
+  "rating": 4.9,
+  "coverResKey": "computer",
+  "isFeatured": true,
+  "description": "Complete BTEB Probidhan-2022 English-I (Subject Code: 25712) textbook for all 1st Semester Diploma-in-Engineering & Textile technologies. Covers Reading Comprehension (15 marks), Functional Grammar (15 marks), and Composition/Writing (30 marks) with Bangla study notes, 8 vector SVG diagrams, and 2 full 60-mark BTEB model question papers.",
+  "credit": 2,
+  "theoryHoursPerWeek": 2,
+  "practicalHoursPerWeek": 0,
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "language": "en-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "english-1-25712-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, বিটিইবি সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, BTEB Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-english1-syllabus-map.svg"
+      ]
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-reading-history-science-heritage.md",
+      "titleBn": "ইউনিট ১: রিডিং প্যাসেজ-১ (ইতিহাস, বিজ্ঞান ও ঐতিহ্য)",
+      "titleEn": "Unit 1: Reading Passages I — History, Science & Heritage",
+      "isFreePreview": true,
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-reading-adolescence-conflict-peace.md",
+      "titleBn": "ইউনিট ২: রিডিং প্যাসেজ-২ (কৈশোর, দ্বন্দ্ব ও শান্তি আন্দোলন)",
+      "titleEn": "Unit 2: Reading Passages II — Adolescence, Conflict & Peace",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-reading-travel-water-food-safety.md",
+      "titleBn": "ইউনিট ৩: রিডিং প্যাসেজ-৩ (ভ্রমণ, পানিদূষণ ও খাদ্য নিরাপত্তা)",
+      "titleEn": "Unit 3: Reading Passages III — Villages, Water & Food Safety",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-02-reading-comprehension-strategy.svg"
+      ]
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-parts-of-speech-and-adverbials.md",
+      "titleBn": "ইউনিট ৪: পার্টস অব স্পিচ ও অ্যাডভার্বিয়ালস",
+      "titleEn": "Unit 4: Parts of Speech & Functional Adverbials",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-parts-of-speech-map.svg"
+      ]
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-word-formation-vocab.md",
+      "titleBn": "ইউনিট ৫: শব্দগঠন (প্রিফিক্স, সাফিক্স, সমার্থক ও বিপরীত শব্দ)",
+      "titleEn": "Unit 5: Word Formation — Prefixes, Suffixes, Synonyms & Antonyms",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-verbs-nonfinites-and-modals.md",
+      "titleBn": "ইউনিট ৬: ক্রিয়ার শ্রেণিবিভাগ, নন-ফাইনাইট ভার্ব ও মোডালস",
+      "titleEn": "Unit 6: Verbs, Non-Finite Verbs & Modals",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-verb-classification-tree.svg"
+      ]
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-tenses-in-context.md",
+      "titleBn": "ইউনিট ৭: টেন্স ও ভার্বের সঠিক ব্যবহার",
+      "titleEn": "Unit 7: Tenses in Practical Context & Right Form of Verbs",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-twelve-tenses-timeline.svg"
+      ]
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-sentence-structure-modifiers-wh.md",
+      "titleBn": "ইউনিট ৮: বাক্যের গঠন, মডিফায়ার ও WH-প্রশ্ন তৈরি",
+      "titleEn": "Unit 8: Sentence Structures, Modifiers & WH-Questions",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-sentence-modifier-blueprint.svg"
+      ]
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-paragraph-and-comparative-writing.md",
+      "titleBn": "ইউনিট ৯: অনুচ্ছেদ ও তুলনামূলক অনুচ্ছেদ লিখন",
+      "titleEn": "Unit 9: Descriptive & Comparative Paragraph Writing",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "file": "chapters/10-formal-informal-letters.md",
+      "titleBn": "ইউনিট ১০: আনুষ্ঠানিক, অনানুষ্ঠানিক, অনুসন্ধান ও বাতিলকরণ পত্র",
+      "titleEn": "Unit 10: Formal, Informal, Enquiry & Cancellation Letters",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-07-formal-letter-cv-layout.svg"
+      ]
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "file": "chapters/11-cv-and-job-applications.md",
+      "titleBn": "ইউনিট ১১: চাকরির আবেদনপত্র ও প্রফেশনাল সিভি (CV)",
+      "titleEn": "Unit 11: Job Applications & Professional Curriculum Vitae (CV)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "12",
+      "order": 12,
+      "file": "chapters/12-graphs-dialogues-reports-stories.md",
+      "titleBn": "ইউনিট ১২: গ্রাফ বিশ্লেষণ, সংলাপ, রিপোর্ট, গল্প ও পোস্টার",
+      "titleEn": "Unit 12: Graphs, Dialogues, Reports, Stories, Posters & Greetings",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-08-graph-interpretation-sample.svg"
+      ]
+    },
+    {
+      "id": "13",
+      "order": 13,
+      "file": "chapters/13-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র (২ সেট)",
+      "titleEn": "Appendix: BTEB Board Model Question Papers (2 Sets)",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}

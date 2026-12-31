@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390">
+  <rect width="820" height="390" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#312E81"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">Sentence Anatomy: Pre-Modifiers, Head Noun, Post-Modifiers &amp; WH-Questions</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#C7D2FE">Unit 8 Structural Blueprint for BTEB Grammar</text>
+
+  <!-- Modifier Anatomy Box -->
+  <text x="410" y="90" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E293B">A. Noun Phrase Modifier Blueprint</text>
+
+  <rect x="34" y="104" width="234" height="92" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="151" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E40AF">PRE-MODIFIERS (Before Noun)</text>
+  <text x="151" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Determiner + Intensifier + Adjective</text>
+  <text x="151" y="176" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563EB">“The  very  skilled  diploma”</text>
+
+  <line x1="270" y1="150" x2="294" y2="150" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="294,144 304,150 294,156" fill="#2563EB"/>
+
+  <rect x="306" y="104" width="184" height="92" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.2"/>
+  <text x="398" y="130" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#92400E">HEAD NOUN</text>
+  <text x="398" y="156" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#78350F">“engineer”</text>
+  <text x="398" y="180" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#B45309">(Core Subject / Word)</text>
+
+  <line x1="516" y1="150" x2="492" y2="150" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="502,144 492,150 502,156" fill="#059669"/>
+
+  <rect x="518" y="104" width="268" height="92" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="652" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#065F46">POST-MODIFIERS (After Noun)</text>
+  <text x="652" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Prepositional / Infinitive / Relative Clause</text>
+  <text x="652" y="176" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#047857">“working in the power plant”</text>
+
+  <!-- Divider -->
+  <line x1="34" y1="220" x2="786" y2="220" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- WH-Question Formula -->
+  <text x="410" y="246" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E293B">B. WH-Question Construction Formula (WH-প্রশ্ন গঠনের নিয়ম)</text>
+
+  <rect x="34" y="262" width="146" height="62" rx="10" fill="#7C3AED"/>
+  <text x="107" y="288" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">1. WH-Word</text>
+  <text x="107" y="308" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#EDE9FE">Where / Why / When</text>
+
+  <text x="196" y="298" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#64748B">+</text>
+
+  <rect x="212" y="262" width="160" height="62" rx="10" fill="#2563EB"/>
+  <text x="292" y="288" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">2. Auxiliary Verb</text>
+  <text x="292" y="308" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">do / does / did / is / will</text>
+
+  <text x="388" y="298" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#64748B">+</text>
+
+  <rect x="404" y="262" width="142" height="62" rx="10" fill="#059669"/>
+  <text x="475" y="288" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">3. Subject</text>
+  <text x="475" y="308" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#D1FAE5">she / they / the train</text>
+
+  <text x="562" y="298" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#64748B">+</text>
+
+  <rect x="578" y="262" width="208" height="62" rx="10" fill="#D97706"/>
+  <text x="682" y="288" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">4. Main Verb + ... ?</text>
+  <text x="682" y="308" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#FEF3C7">study / arrive / go?</text>
+
+  <rect x="34" y="338" width="752" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="410" y="360" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Example: “She studies in Dhaka.”  →  “Where  +  does  +  she  +  study?”  (Note: V1 after do/does/did!)</text>
+</svg>
