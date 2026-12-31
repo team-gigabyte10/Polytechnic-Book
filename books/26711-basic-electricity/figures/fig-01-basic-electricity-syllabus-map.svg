@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" width="820" height="410">
+  <rect width="820" height="410" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="50" rx="10" fill="#1E3A8A"/>
+  <text x="410" y="41" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">বেসিক ইলেকট্রিসিটি (২৬৭১১) — বিটিইবি প্রবিধান-২০২২ সিলেবাস ও নম্বর</text>
+  <text x="410" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#BFDBFE">T-P-C: 3-3-4 | তাত্ত্বিক (৬০+৯০=১৫০) + ব্যবহারিক (২৫+২৫=৫০) = মোট ২০০ নম্বর</text>
+
+  <!-- 3 Pillar Groups -->
+  <rect x="28" y="86" width="244" height="270" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="28" y="86" width="244" height="34" rx="12" fill="#2563EB"/>
+  <text x="150" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">১. মৌলিক তত্ত্ব ও সার্কিট (১–৬)</text>
+  <text x="44" y="144" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ১: বিদ্যুৎ ও এর প্রকৃতি</text>
+  <text x="44" y="176" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ২: পরিবাহী ও রোধের সূত্র</text>
+  <text x="44" y="208" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ৩: ক্যাপাসিটর ও ইন্ডাক্টর</text>
+  <text x="44" y="240" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ৪: ওহম ও জুলের সূত্র</text>
+  <text x="44" y="272" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ৫: সিরিজ-প্যারালাল সার্কিট</text>
+  <text x="44" y="304" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ৬: ক্ষমতা, শক্তি ও বিল</text>
+
+  <rect x="288" y="86" width="244" height="270" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <rect x="288" y="86" width="244" height="34" rx="12" fill="#059669"/>
+  <text x="410" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">২. ওয়্যারিং, সুরক্ষা ও আলো (৭–১২)</text>
+  <text x="304" y="144" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ৭: তার, ক্যাবল ও জয়েন্ট</text>
+  <text x="304" y="176" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ৮: হাউজ ওয়্যারিং পদ্ধতি</text>
+  <text x="304" y="208" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ৯: সুইচ ও নিয়ন্ত্রণ যন্ত্র</text>
+  <text x="304" y="240" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ১০: ফিউজ, MCB, MCCB</text>
+  <text x="304" y="272" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ১১: পাইপ ও প্লেট আর্থিং</text>
+  <text x="304" y="304" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ১২: LED, CFL, টিউবলাইট</text>
+
+  <rect x="548" y="86" width="244" height="270" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="548" y="86" width="244" height="34" rx="12" fill="#D97706"/>
+  <text x="670" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">৩. তড়িৎচুম্বকত্ব ও ল্যাব (১৩–১৪)</text>
+  <text x="564" y="144" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ১৩: তড়িৎচুম্বকত্ব</text>
+  <text x="572" y="164" font-family="sans-serif" font-size="10.5" fill="#64748B">(ফ্লাক্স, MMF, রিল্যাক্ট্যান্স, B-H)</text>
+  <text x="564" y="202" font-family="sans-serif" font-size="12" fill="#1E293B">• অধ্যায় ১৪: তড়িৎচৌম্বক আবেশ</text>
+  <text x="572" y="222" font-family="sans-serif" font-size="10.5" fill="#64748B">(ফ্যারাডে, লেঞ্জ ও ফ্লেমিং নিয়ম)</text>
+  <text x="564" y="264" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400E">• ব্যবহারিক: ৮টি ল্যাব পরীক্ষণ</text>
+  <text x="572" y="284" font-family="sans-serif" font-size="10.5" fill="#64748B">(মাল্টিমিটার, ওয়্যারিং, টিউবলাইট)</text>
+
+  <rect x="28" y="368" width="764" height="28" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="410" y="387" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">মোট ১৪টি অধ্যায় — চূড়ান্ত লিখিত পরীক্ষা ৯০ নম্বর + ব্যবহারিক ৫০ নম্বর</text>
+</svg>

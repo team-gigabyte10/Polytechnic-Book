@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <rect width="820" height="380" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#065F46"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">সিরিজ ও প্যারালাল বৈদ্যুতিক সার্কিট ডায়াগ্রাম</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#A7F3D0">অধ্যায় ৫ — রোধ, কারেন্ট (I) ও ভোল্টেজ (V) বণ্টন নীতি</text>
+
+  <!-- Left: Series Circuit -->
+  <rect x="28" y="80" width="372" height="278" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="214" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">১. সিরিজ সার্কিট (Series Circuit)</text>
+  <!-- Circuit loop -->
+  <rect x="76" y="138" width="276" height="106" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <!-- 3 Resistors on top wire -->
+  <rect x="108" y="128" width="48" height="20" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="132" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A">R₁</text>
+  <rect x="190" y="128" width="48" height="20" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="214" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A">R₂</text>
+  <rect x="272" y="128" width="48" height="20" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="296" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A">R₃</text>
+  <!-- Source on bottom wire -->
+  <rect x="184" y="232" width="60" height="24" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="214" y="248" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#92400E">+ V −</text>
+
+  <text x="214" y="286" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">• কারেন্ট সমান: I = I₁ = I₂ = I₃</text>
+  <text x="214" y="308" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E293B">• ভোল্টেজ বিভক্ত: V = V₁ + V₂ + V₃</text>
+  <text x="214" y="334" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#DC2626">R_eq = R₁ + R₂ + R₃</text>
+
+  <!-- Right: Parallel Circuit -->
+  <rect x="420" y="80" width="372" height="278" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="606" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065F46">২. প্যারালাল সার্কিট (Parallel Circuit)</text>
+  <!-- Parallel rails -->
+  <line x1="470" y1="134" x2="730" y2="134" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="470" y1="244" x2="730" y2="244" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="470" y1="134" x2="470" y2="244" stroke="#0F172A" stroke-width="2.2"/>
+  <rect x="448" y="176" width="44" height="26" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="470" y="193" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#92400E">V</text>
+  <!-- 3 vertical branches -->
+  <line x1="556" y1="134" x2="556" y2="244" stroke="#0F172A" stroke-width="2"/>
+  <rect x="542" y="166" width="28" height="44" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="556" y="193" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065F46">R₁</text>
+
+  <line x1="636" y1="134" x2="636" y2="244" stroke="#0F172A" stroke-width="2"/>
+  <rect x="622" y="166" width="28" height="44" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="636" y="193" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065F46">R₂</text>
+
+  <line x1="716" y1="134" x2="716" y2="244" stroke="#0F172A" stroke-width="2"/>
+  <rect x="702" y="166" width="28" height="44" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="716" y="193" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065F46">R₃</text>
+
+  <text x="606" y="286" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">• ভোল্টেজ সমান: V = V₁ = V₂ = V₃</text>
+  <text x="606" y="308" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1E293B">• কারেন্ট বিভক্ত: I = I₁ + I₂ + I₃</text>
+  <text x="606" y="334" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#DC2626">1/R_eq = 1/R₁ + 1/R₂ + 1/R₃</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360">
+  <rect width="820" height="360" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#1E40AF"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">ওহমের সূত্র (V = I·R) ত্রিভুজ ও রৈখিক V–I লেখচিত্র</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DBEAFE">অধ্যায় ৪ — স্থির তাপমাত্রায় I ∝ V (রৈখিক পরিবাহী)</text>
+
+  <!-- Left: Ohm's Law Triangle -->
+  <rect x="30" y="82" width="350" height="252" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="205,104 95,274 315,274" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"/>
+  <line x1="145" y1="196" x2="265" y2="196" stroke="#1D4ED8" stroke-width="2.5"/>
+  <line x1="205" y1="196" x2="205" y2="274" stroke="#1D4ED8" stroke-width="2.5"/>
+  <text x="205" y="174" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#DC2626">V</text>
+  <text x="155" y="250" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#059669">I</text>
+  <text x="255" y="250" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2563EB">R</text>
+  <text x="205" y="308" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1E3A8A">V = I×R  |  I = V/R  |  R = V/I</text>
+
+  <!-- Right: Linear V-I Graph -->
+  <rect x="400" y="82" width="390" height="252" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="595" y="106" text-anchor="middle" font-family="sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A">ওহমীয় পরিবাহীর V–I লেখচিত্র</text>
+  <line x1="456" y1="274" x2="740" y2="274" stroke="#334155" stroke-width="2"/>
+  <line x1="456" y1="274" x2="456" y2="124" stroke="#334155" stroke-width="2"/>
+  <text x="730" y="292" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#334155">ভোল্টেজ V (Volt)</text>
+  <text x="444" y="138" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#334155">I (A)</text>
+  <line x1="456" y1="274" x2="710" y2="140" stroke="#059669" stroke-width="3.2"/>
+  <text x="610" y="182" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857" transform="rotate(-27 610 182)">ঢাল = 1 / R (ধ্রুবক)</text>
+  <text x="595" y="316" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DC2626">জুলের তাপীয় সূত্র: H = I²Rt জুল = I²Rt / 4.2 cal</text>
+</svg>

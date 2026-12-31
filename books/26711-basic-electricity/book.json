@@ -1,0 +1,233 @@
+{
+  "bookId": "26711-basic-electricity",
+  "subjectCode": "26711",
+  "titleBn": "বেসিক ইলেকট্রিসিটি",
+  "titleEn": "Basic Electricity",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology",
+    "Textile Engineering"
+  ],
+  "semester": "1st Semester",
+  "applicableSemesters": [
+    "1st Semester",
+    "2nd Semester",
+    "3rd Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 180,
+  "pageCount": 325,
+  "rating": 4.9,
+  "coverResKey": "electrical",
+  "isFeatured": true,
+  "description": "বিটিইবি প্রবিধান-২০২২ অনুযায়ী বেসিক ইলেকট্রিসিটি (বিষয় কোড: ২৬৭১১) এর পূর্ণাঙ্গ বাংলা ডিজিটাল পাঠ্যবই। ১৪টি তাত্ত্বিক অধ্যায়, ১০টি সার্কিট ও ওয়্যারিং SVG চিত্র, বোর্ড-মানের গাণিতিক উদাহরণ, ৮টি ব্যবহারিক ল্যাব পরীক্ষণ (ভাইভা-ভোসসহ) এবং ২ সেট ৯০ নম্বরের বোর্ড মডেল প্রশ্নপত্রসহ।",
+  "credit": 4,
+  "theoryHoursPerWeek": 3,
+  "practicalHoursPerWeek": 3,
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "language": "bn-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "basic-electricity-26711-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, বিটিইবি সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, BTEB Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-basic-electricity-syllabus-map.svg"
+      ]
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-electricity-and-its-nature.md",
+      "titleBn": "অধ্যায় ১: বিদ্যুৎ ও এর প্রকৃতি",
+      "titleEn": "Chapter 1: Electricity and Its Nature",
+      "isFreePreview": true,
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-conductor-semiconductor-insulator.md",
+      "titleBn": "অধ্যায় ২: পরিবাহী, অর্ধপরিবাহী ও অপরিবাহী",
+      "titleEn": "Chapter 2: Conductor, Semiconductor & Insulator",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-capacitor-and-inductor.md",
+      "titleBn": "অধ্যায় ৩: ক্যাপাসিটর ও ইন্ডাক্টর",
+      "titleEn": "Chapter 3: Capacitor and Inductor",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-02-capacitor-inductor-grouping.svg"
+      ]
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-ohms-law-and-joules-law.md",
+      "titleBn": "অধ্যায় ৪: ওহমের সূত্র ও জুলের সূত্র",
+      "titleEn": "Chapter 4: Ohm's Law and Joule's Law",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-ohms-law-triangle-vi.svg"
+      ]
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-electrical-circuits.md",
+      "titleBn": "অধ্যায় ৫: বৈদ্যুতিক সার্কিট (সিরিজ, প্যারালাল ও মিশ্র)",
+      "titleEn": "Chapter 5: Electrical Circuits (Series, Parallel & Mixed)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-series-parallel-circuits.svg"
+      ]
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-electrical-power-and-energy.md",
+      "titleBn": "অধ্যায় ৬: বৈদ্যুতিক ক্ষমতা, শক্তি ও বিদ্যুৎ বিল হিসাব",
+      "titleEn": "Chapter 6: Electrical Power, Energy & Billing",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-wires-cables-and-joints.md",
+      "titleBn": "অধ্যায় ৭: তার, ক্যাবল ও বৈদ্যুতিক জয়েন্ট",
+      "titleEn": "Chapter 7: Wires, Cables & Electrical Joints",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-wire-joints-splices.svg"
+      ]
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-house-wiring.md",
+      "titleBn": "অধ্যায় ৮: হাউজ ওয়্যারিং (গৃহ অভ্যন্তরীণ ওয়্যারিং)",
+      "titleEn": "Chapter 8: House Wiring Systems",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-house-wiring-distribution.svg"
+      ]
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-controlling-devices.md",
+      "titleBn": "অধ্যায় ৯: নিয়ন্ত্রণ যন্ত্র বা সুইচ (Controlling Devices)",
+      "titleEn": "Chapter 9: Controlling Devices & Switches",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "file": "chapters/10-protective-devices.md",
+      "titleBn": "অধ্যায় ১০: সুরক্ষা যন্ত্র — ফিউজ, MCB ও MCCB",
+      "titleEn": "Chapter 10: Protective Devices (Fuse, MCB & MCCB)",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-07-mcb-fuse-protection.svg"
+      ]
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "file": "chapters/11-earthing.md",
+      "titleBn": "অধ্যায় ১১: আর্থিং (Earthing)",
+      "titleEn": "Chapter 11: Electrical Earthing Systems",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-08-pipe-plate-earthing.svg"
+      ]
+    },
+    {
+      "id": "12",
+      "order": 12,
+      "file": "chapters/12-modern-lamps.md",
+      "titleBn": "অধ্যায় ১২: আধুনিক বাতি (LED, CFL, টিউবলাইট)",
+      "titleEn": "Chapter 12: Modern Lamps & Lighting",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "13",
+      "order": 13,
+      "file": "chapters/13-electromagnetism.md",
+      "titleBn": "অধ্যায় ১৩: তড়িৎচুম্বকত্ব (Electromagnetism)",
+      "titleEn": "Chapter 13: Electromagnetism & Magnetic Circuits",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-09-electromagnetism-bh-curve.svg"
+      ]
+    },
+    {
+      "id": "14",
+      "order": 14,
+      "file": "chapters/14-electromagnetic-induction.md",
+      "titleBn": "অধ্যায় ১৪: তড়িৎচৌম্বক আবেশ (Electromagnetic Induction)",
+      "titleEn": "Chapter 14: Electromagnetic Induction & Rules",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-10-faraday-fleming-rules.svg"
+      ]
+    },
+    {
+      "id": "15",
+      "order": 15,
+      "file": "chapters/15-practical-lab-manual.md",
+      "titleBn": "ব্যবহারিক অংশ: ৮টি বোর্ড-নির্ধারিত ল্যাব পরীক্ষণ",
+      "titleEn": "Practical Lab Manual (8 Experiments & Viva)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "16",
+      "order": 16,
+      "file": "chapters/16-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র (২ সেট)",
+      "titleEn": "Appendix: BTEB Board Model Question Papers (90 Marks)",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}
