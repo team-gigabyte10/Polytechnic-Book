@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F766E"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F766E"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Linked Lists: Singly Linked List vs Doubly Linked List</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CCFBF1" text-anchor="middle">Dynamic Nodes Linked via Pointers (Data + Next  |  Prev + Data + Next)</text>
+
+  <!-- 1. Singly Linked List -->
+  <rect x="34" y="80" width="732" height="122" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="54" y="106" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#1E40AF">1. Singly Linked List</text>
+
+  <text x="64" y="154" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#DC2626">HEAD</text>
+  <line x1="104" y1="150" x2="140" y2="150" stroke="#DC2626" stroke-width="2"/>
+  <polygon points="140,145 148,150 140,155" fill="#DC2626"/>
+
+  <!-- Node 1 -->
+  <rect x="150" y="128" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <line x1="210" y1="128" x2="210" y2="172" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="180" y="155" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">10</text>
+  <text x="235" y="155" font-family="Arial, sans-serif" font-size="10.5" fill="#2563EB" text-anchor="middle">Next</text>
+
+  <line x1="260" y1="150" x2="310" y2="150" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="310,145 318,150 310,155" fill="#1E293B"/>
+
+  <!-- Node 2 -->
+  <rect x="320" y="128" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <line x1="380" y1="128" x2="380" y2="172" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="350" y="155" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">20</text>
+  <text x="405" y="155" font-family="Arial, sans-serif" font-size="10.5" fill="#2563EB" text-anchor="middle">Next</text>
+
+  <line x1="430" y1="150" x2="480" y2="150" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="480,145 488,150 480,155" fill="#1E293B"/>
+
+  <!-- Node 3 -->
+  <rect x="490" y="128" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <line x1="550" y1="128" x2="550" y2="172" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="520" y="155" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">30</text>
+  <text x="575" y="155" font-family="Arial, sans-serif" font-size="10.5" fill="#2563EB" text-anchor="middle">Next</text>
+
+  <line x1="600" y1="150" x2="646" y2="150" stroke="#DC2626" stroke-width="2"/>
+  <text x="656" y="155" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#DC2626">NULL</text>
+
+  <!-- 2. Doubly Linked List -->
+  <rect x="34" y="218" width="732" height="124" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="54" y="244" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#065F46">2. Doubly Linked List (Bidirectional)</text>
+
+  <text x="64" y="294" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#DC2626">NULL</text>
+  <line x1="104" y1="290" x2="138" y2="290" stroke="#DC2626" stroke-width="2"/>
+
+  <!-- D-Node 1 -->
+  <rect x="140" y="268" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+  <line x1="184" y1="268" x2="184" y2="312" stroke="#059669"/>
+  <line x1="240" y1="268" x2="240" y2="312" stroke="#059669"/>
+  <text x="162" y="294" font-family="Arial, sans-serif" font-size="10" fill="#059669" text-anchor="middle">Prev</text>
+  <text x="212" y="295" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">10</text>
+  <text x="262" y="294" font-family="Arial, sans-serif" font-size="10" fill="#059669" text-anchor="middle">Next</text>
+
+  <!-- Two-way arrows -->
+  <line x1="284" y1="282" x2="342" y2="282" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="342,278 349,282 342,286" fill="#1E293B"/>
+  <line x1="349" y1="298" x2="291" y2="298" stroke="#059669" stroke-width="2"/>
+  <polygon points="291,294 284,298 291,302" fill="#059669"/>
+
+  <!-- D-Node 2 -->
+  <rect x="351" y="268" width="144" height="44" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+  <line x1="395" y1="268" x2="395" y2="312" stroke="#059669"/>
+  <line x1="451" y1="268" x2="451" y2="312" stroke="#059669"/>
+  <text x="373" y="294" font-family="Arial, sans-serif" font-size="10" fill="#059669" text-anchor="middle">Prev</text>
+  <text x="423" y="295" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">20</text>
+  <text x="473" y="294" font-family="Arial, sans-serif" font-size="10" fill="#059669" text-anchor="middle">Next</text>
+
+  <line x1="495" y1="290" x2="546" y2="290" stroke="#DC2626" stroke-width="2"/>
+  <text x="556" y="295" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#DC2626">NULL</text>
+</svg>
