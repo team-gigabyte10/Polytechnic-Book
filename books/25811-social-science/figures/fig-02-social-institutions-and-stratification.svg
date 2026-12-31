@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <rect x="8" y="8" width="784" height="364" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F766E"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F766E"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Social Institutions &amp; Social Stratification</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CCFBF1" text-anchor="middle">Core Pillars of Society &amp; Socio-Economic Hierarchy</text>
+
+  <!-- Left: 5 Core Social Institutions -->
+  <rect x="34" y="82" width="356" height="270" rx="12" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2"/>
+  <text x="212" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F766E" text-anchor="middle">5 Core Social Institutions</text>
+
+  <rect x="64" y="126" width="296" height="36" rx="8" fill="#FFFFFF" stroke="#0D9488"/>
+  <text x="212" y="149" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">1. Family (Primary Unit)</text>
+
+  <rect x="64" y="170" width="296" height="36" rx="8" fill="#FFFFFF" stroke="#0D9488"/>
+  <text x="212" y="193" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">2. Education (Knowledge &amp; Skills)</text>
+
+  <rect x="64" y="214" width="296" height="36" rx="8" fill="#FFFFFF" stroke="#0D9488"/>
+  <text x="212" y="237" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">3. Economy (Production &amp; Trade)</text>
+
+  <rect x="64" y="258" width="296" height="36" rx="8" fill="#FFFFFF" stroke="#0D9488"/>
+  <text x="212" y="281" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">4. Government / Politics (Law &amp; Order)</text>
+
+  <rect x="64" y="302" width="296" height="36" rx="8" fill="#FFFFFF" stroke="#0D9488"/>
+  <text x="212" y="325" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">5. Religion &amp; Moral Values</text>
+
+  <!-- Right: Social Stratification Pyramid -->
+  <rect x="410" y="82" width="356" height="270" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="588" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Social Stratification (Class Pyramid)</text>
+
+  <polygon points="588,132 638,192 538,192" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="588" y="180" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Upper</text>
+
+  <polygon points="538,192 638,192 688,256 488,256" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="588" y="230" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Middle Class</text>
+
+  <polygon points="488,256 688,256 738,320 438,320" fill="#64748B" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="588" y="294" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Lower / Working Class</text>
+
+  <text x="588" y="340" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Based on Wealth, Education, Power &amp; Prestige</text>
+</svg>
