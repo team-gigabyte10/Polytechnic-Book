@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-labelledby="fig7Title fig7Desc">
+  <title id="fig7Title">চিত্র ৬.১: কার্নো চক্রের P-V ডায়াগ্রাম ও তাপ ইঞ্জিনের ব্লক চিত্র</title>
+  <desc id="fig7Desc">বামে কার্নো চক্রের চারটি ধাপ (সমোষ্ণ প্রসারণ, রুদ্ধতাপীয় প্রসারণ, সমোষ্ণ সংকোচন ও রুদ্ধতাপীয় সংকোচন) এবং ডানে তাপ ইঞ্জিনের উৎস, কাজ ও তাপগ্রাহকের ব্লক ডায়াগ্রাম।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <marker id="pvArr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#1E293B"/>
+    </marker>
+    <marker id="hotArr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#DC2626"/>
+    </marker>
+    <marker id="coldArr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="workArr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="4" y="4" width="852" height="432" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="4" y="4" width="852" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="852" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="856" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="430" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ৬.১: কার্নো চক্রের P-V ডায়াগ্রাম ও তাপ ইঞ্জিনের কার্যপ্রণালী (Carnot Cycle &amp; Heat Engine)
+  </text>
+
+  <!-- LEFT PANEL: Carnot P-V Diagram -->
+  <rect x="20" y="66" width="490" height="314" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="265" y="90" text-anchor="middle" class="font-main" font-size="13" font-weight="700" fill="#0B4DA2">
+    (ক) কার্নো চক্র (Carnot Cycle P-V Diagram)
+  </text>
+
+  <!-- P-V Axes -->
+  <line x1="78" y1="342" x2="78" y2="108" stroke="#1E293B" stroke-width="2" marker-end="url(#pvArr)"/>
+  <line x1="78" y1="342" x2="482" y2="342" stroke="#1E293B" stroke-width="2" marker-end="url(#pvArr)"/>
+  <text x="64" y="118" text-anchor="end" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">P</text>
+  <text x="478" y="362" text-anchor="end" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">V →</text>
+  <text x="46" y="226" text-anchor="middle" transform="rotate(-90 46 226)" class="font-main" font-size="11.5" font-weight="600" fill="#475569">চাপ (Pressure)</text>
+  <text x="275" y="366" text-anchor="middle" class="font-main" font-size="11.5" font-weight="600" fill="#475569">আয়তন (Volume)</text>
+
+  <!-- Shaded Work Area Inside Cycle -->
+  <path d="M135,142 Q225,180 315,196 Q365,244 425,286 Q320,272 225,248 Q175,204 135,142 Z"
+        fill="#DBEAFE" opacity="0.65"/>
+
+  <!-- 1: A -> B Isothermal Expansion (Hot T1) -->
+  <path d="M135,142 Q225,180 315,196" fill="none" stroke="#DC2626" stroke-width="3.5"/>
+  <!-- 2: B -> C Adiabatic Expansion -->
+  <path d="M315,196 Q365,244 425,286" fill="none" stroke="#D97706" stroke-width="3.5"/>
+  <!-- 3: C -> D Isothermal Compression (Cold T2) -->
+  <path d="M425,286 Q320,272 225,248" fill="none" stroke="#2563EB" stroke-width="3.5"/>
+  <!-- 4: D -> A Adiabatic Compression -->
+  <path d="M225,248 Q175,204 135,142" fill="none" stroke="#0F766E" stroke-width="3.5"/>
+
+  <!-- Points A, B, C, D -->
+  <g fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2">
+    <circle cx="135" cy="142" r="5"/>
+    <circle cx="315" cy="196" r="5"/>
+    <circle cx="425" cy="286" r="5"/>
+    <circle cx="225" cy="248" r="5"/>
+  </g>
+  <text x="122" y="138" text-anchor="end" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">A</text>
+  <text x="326" y="190" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">B</text>
+  <text x="436" y="290" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">C</text>
+  <text x="212" y="262" text-anchor="end" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">D</text>
+
+  <!-- Step Annotations -->
+  <text x="235" y="152" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#B91C1C">১. সমোষ্ণ প্রসারণ (Q₁ গ্রহণ, T₁)</text>
+  <text x="415" y="226" text-anchor="middle" class="font-main" font-size="10.5" font-weight="700" fill="#B45309">২. রুদ্ধতাপীয়</text>
+  <text x="415" y="240" text-anchor="middle" class="font-main" font-size="10.5" font-weight="700" fill="#B45309">প্রসারণ</text>
+  <text x="328" y="302" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#1D4ED8">৩. সমোষ্ণ সংকোচন (Q₂ বর্জন, T₂)</text>
+  <text x="132" y="224" text-anchor="middle" class="font-main" font-size="10.5" font-weight="700" fill="#0F766E">৪. রুদ্ধতাপীয়</text>
+  <text x="132" y="238" text-anchor="middle" class="font-main" font-size="10.5" font-weight="700" fill="#0F766E">সংকোচন</text>
+
+  <text x="276" y="228" text-anchor="middle" class="font-main" font-size="11.5" font-weight="700" fill="#1E3A8A">নিট কাজ (W)</text>
+  <text x="276" y="243" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#1E3A8A">W = Q₁ - Q₂</text>
+
+  <!-- RIGHT PANEL: Heat Engine Block Diagram -->
+  <rect x="526" y="66" width="314" height="314" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="683" y="90" text-anchor="middle" class="font-main" font-size="13" font-weight="700" fill="#0B4DA2">
+    (খ) তাপ ইঞ্জিনের ব্লক চিত্র (Heat Engine)
+  </text>
+
+  <!-- Hot Reservoir -->
+  <rect x="568" y="106" width="160" height="52" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="648" y="128" text-anchor="middle" class="font-main" font-size="13" font-weight="700" fill="#991B1B">তাপ উৎস (Source)</text>
+  <text x="648" y="147" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#B91C1C">উচ্চ তাপমাত্রা T₁</text>
+
+  <!-- Arrow Q1 down -->
+  <line x1="648" y1="158" x2="648" y2="196" stroke="#DC2626" stroke-width="3" marker-end="url(#hotArr)"/>
+  <text x="606" y="182" text-anchor="end" class="font-mono" font-size="12" font-weight="700" fill="#DC2626">Q₁ (গ্রহণ)</text>
+
+  <!-- Working Engine Circle -->
+  <circle cx="648" cy="236" r="36" fill="#0B4DA2" stroke="#062A5E" stroke-width="2"/>
+  <text x="648" y="233" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#FFFFFF">তাপ</text>
+  <text x="648" y="249" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#FFFFFF">ইঞ্জিন</text>
+
+  <!-- Work Output Arrow Right -->
+  <line x1="684" y1="236" x2="736" y2="236" stroke="#0F766E" stroke-width="3" marker-end="url(#workArr)"/>
+  <rect x="740" y="213" width="88" height="46" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="784" y="232" text-anchor="middle" class="font-main" font-size="11.5" font-weight="700" fill="#115E59">কাজ (W)</text>
+  <text x="784" y="249" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#0F766E">Q₁ - Q₂</text>
+
+  <!-- Arrow Q2 down -->
+  <line x1="648" y1="272" x2="648" y2="310" stroke="#2563EB" stroke-width="3" marker-end="url(#coldArr)"/>
+  <text x="606" y="296" text-anchor="end" class="font-mono" font-size="12" font-weight="700" fill="#2563EB">Q₂ (বর্জন)</text>
+
+  <!-- Cold Sink -->
+  <rect x="568" y="314" width="160" height="52" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="648" y="336" text-anchor="middle" class="font-main" font-size="13" font-weight="700" fill="#1E3A8A">তাপ গ্রাহক (Sink)</text>
+  <text x="648" y="355" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#1D4ED8">নিম্ন তাপমাত্রা T₂</text>
+
+  <!-- Bottom Efficiency Banner -->
+  <rect x="20" y="392" width="820" height="32" rx="10" fill="#0F172A"/>
+  <text x="430" y="413" text-anchor="middle" class="font-mono" font-size="14" font-weight="700" fill="#93C5FD">
+    কার্নো ইঞ্জিনের দক্ষতা:  η = (1 - Q₂/Q₁) × 100%  =  (1 - T₂/T₁) × 100%
+  </text>
+</svg>

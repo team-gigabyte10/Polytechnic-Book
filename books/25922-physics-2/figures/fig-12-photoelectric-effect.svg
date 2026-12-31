@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="fig12Title fig12Desc">
+  <title id="fig12Title">চিত্র ১০.১: ফটোইলেকট্রিক ক্রিয়ার বর্তনী ও কম্পাঙ্ক বনাম গতিশক্তি লেখচিত্র</title>
+  <desc id="fig12Desc">বামে ক্যাথোড পাতে আলোক ফোটন আপতনে ফটোইলেকট্রন নিঃসরণ এবং ডানে আপতিত আলোর কম্পাঙ্ক বনাম সর্বোচ্চ গতিশক্তির সরলরৈখিক লেখচিত্র।</desc>
+
+  <defs>
+    <style>
+      .font-main { font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Segoe UI', Arial, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <marker id="pArr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#1E293B"/>
+    </marker>
+    <marker id="eArr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="uvArr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect x="4" y="4" width="852" height="392" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="4" y="4" width="852" height="46" rx="16" fill="#EFF6FF"/>
+  <rect x="4" y="34" width="852" height="16" fill="#EFF6FF"/>
+  <line x1="4" y1="50" x2="856" y2="50" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="430" y="32" text-anchor="middle" class="font-main" font-size="16" font-weight="700" fill="#0B4DA2">
+    চিত্র ১০.১: আলোক-তড়িৎ ক্রিয়া (Photoelectric Effect) — বর্তনী ও লেখচিত্র
+  </text>
+
+  <!-- LEFT PANEL: Photoelectric Tube Circuit -->
+  <rect x="20" y="66" width="420" height="278" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="64" y="76" width="332" height="24" rx="10" fill="#FEF3C7"/>
+  <text x="230" y="92" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#92400E">
+    (ক) ফটোইলেকট্রিক পরীক্ষামূলক নল (Phototube)
+  </text>
+
+  <!-- Evacuated Quartz Tube -->
+  <rect x="85" y="138" width="290" height="110" rx="55" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2.2"/>
+  <text x="230" y="156" text-anchor="middle" class="font-main" font-size="10.5" fill="#475569">বায়ুশূন্য কোয়ার্টজ নল</text>
+
+  <!-- Cathode (Emitter) C & Anode (Collector) A -->
+  <path d="M135,165 Q122,193 135,221" fill="none" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+  <text x="115" y="198" text-anchor="end" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">C (-)</text>
+  <line x1="325" y1="166" x2="325" y2="220" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+  <text x="336" y="198" text-anchor="start" class="font-mono" font-size="13" font-weight="700" fill="#0F172A">A (+)</text>
+
+  <!-- Incident Photons (hν) -->
+  <line x1="215" y1="106" x2="144" y2="176" stroke="#D97706" stroke-width="2.5" stroke-dasharray="5,2" marker-end="url(#uvArr)"/>
+  <line x1="242" y1="108" x2="146" y2="196" stroke="#D97706" stroke-width="2.5" stroke-dasharray="5,2" marker-end="url(#uvArr)"/>
+  <text x="285" y="124" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#B45309">ফোটন (E = hν)</text>
+
+  <!-- Emitted Photoelectrons -->
+  <line x1="146" y1="184" x2="312" y2="184" stroke="#2563EB" stroke-width="2" marker-end="url(#eArr)"/>
+  <line x1="146" y1="204" x2="312" y2="204" stroke="#2563EB" stroke-width="2" marker-end="url(#eArr)"/>
+  <circle cx="205" cy="184" r="6" fill="#2563EB"/>
+  <text x="205" y="187" text-anchor="middle" class="font-mono" font-size="9" font-weight="700" fill="#FFFFFF">e-</text>
+  <circle cx="255" cy="204" r="6" fill="#2563EB"/>
+  <text x="255" y="207" text-anchor="middle" class="font-mono" font-size="9" font-weight="700" fill="#FFFFFF">e-</text>
+  <text x="230" y="232" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#1D4ED8">নিঃসৃত ফটোইলেকট্রন</text>
+
+  <!-- External Circuit with Microammeter & Battery -->
+  <polyline points="128,193 56,193 56,302 180,302" fill="none" stroke="#334155" stroke-width="2"/>
+  <polyline points="325,193 404,193 404,302 276,302" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Microammeter -->
+  <circle cx="198" cy="302" r="18" fill="#FFFFFF" stroke="#0B4DA2" stroke-width="2"/>
+  <text x="198" y="307" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#0B4DA2">μA</text>
+  <line x1="216" y1="302" x2="246" y2="302" stroke="#334155" stroke-width="2"/>
+  <!-- Variable Battery -->
+  <line x1="246" y1="290" x2="246" y2="314" stroke="#0F172A" stroke-width="3.5"/>
+  <line x1="258" y1="295" x2="258" y2="309" stroke="#0F172A" stroke-width="2"/>
+  <line x1="268" y1="290" x2="268" y2="314" stroke="#0F172A" stroke-width="3.5"/>
+  <line x1="276" y1="295" x2="276" y2="309" stroke="#0F172A" stroke-width="2"/>
+  <text x="230" y="334" text-anchor="middle" class="font-main" font-size="11" fill="#475569">মাইক্রোঅ্যামিটার (μA) ও পরিবর্তনশীল বিভব উৎস</text>
+
+  <!-- RIGHT PANEL: Kmax vs Frequency Graph -->
+  <rect x="456" y="66" width="384" height="278" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="486" y="76" width="324" height="24" rx="10" fill="#DBEAFE"/>
+  <text x="648" y="92" text-anchor="middle" class="font-main" font-size="12" font-weight="700" fill="#0B4DA2">
+    (খ) কম্পাঙ্ক (ν) বনাম সর্বোচ্চ গতিশক্তি (Kmax)
+  </text>
+
+  <!-- Graph Axes: Origin at (520, 260) -->
+  <line x1="520" y1="322" x2="520" y2="114" stroke="#1E293B" stroke-width="2" marker-end="url(#pArr)"/>
+  <line x1="504" y1="260" x2="816" y2="260" stroke="#1E293B" stroke-width="2" marker-end="url(#pArr)"/>
+
+  <text x="510" y="122" text-anchor="end" class="font-mono" font-size="12" font-weight="700" fill="#0F172A">Kmax</text>
+  <text x="812" y="278" text-anchor="end" class="font-main" font-size="11.5" font-weight="700" fill="#0F172A">কম্পাঙ্ক (ν) →</text>
+
+  <!-- Linear Photoelectric Curve: ν0 at (605, 260) -> (785, 134); extrapolated dashed to y-intercept (520, 320) -->
+  <line x1="605" y1="260" x2="785" y2="134" stroke="#DC2626" stroke-width="3.5"/>
+  <line x1="520" y1="320" x2="605" y2="260" stroke="#DC2626" stroke-width="2" stroke-dasharray="5,3"/>
+
+  <!-- Threshold Point ν0 -->
+  <circle cx="605" cy="260" r="5" fill="#DC2626"/>
+  <text x="605" y="280" text-anchor="middle" class="font-mono" font-size="12.5" font-weight="700" fill="#B91C1C">ν₀</text>
+  <text x="605" y="294" text-anchor="middle" class="font-main" font-size="10.5" fill="#475569">(সূচন কম্পাঙ্ক)</text>
+
+  <!-- Work Function Intercept -φ0 -->
+  <circle cx="520" cy="320" r="4.5" fill="#0B4DA2"/>
+  <text x="512" y="324" text-anchor="end" class="font-mono" font-size="11.5" font-weight="700" fill="#0B4DA2">-φ₀</text>
+  <text x="652" y="326" text-anchor="middle" class="font-main" font-size="11" fill="#475569">কার্যপেক্ষক φ₀ = hν₀</text>
+
+  <!-- Slope annotation -->
+  <rect x="654" y="182" width="142" height="38" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="725" y="198" text-anchor="middle" class="font-main" font-size="11" font-weight="700" fill="#991B1B">ঢাল (Slope) = h</text>
+  <text x="725" y="213" text-anchor="middle" class="font-mono" font-size="10" fill="#B91C1C">6.63×10⁻³⁴ J·s</text>
+
+  <!-- Bottom Formula Strip -->
+  <rect x="20" y="356" width="820" height="30" rx="10" fill="#0F172A"/>
+  <text x="430" y="376" text-anchor="middle" class="font-mono" font-size="13.5" font-weight="700" fill="#93C5FD">
+    আইনস্টাইনের সমীকরণ:  hν = φ₀ + Kmax   ⇒   Kmax = h(ν - ν₀) = eV₀
+  </text>
+</svg>

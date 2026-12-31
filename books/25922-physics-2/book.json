@@ -1,0 +1,245 @@
+{
+  "bookId": "25922-physics-2",
+  "subjectCode": "25922",
+  "titleBn": "পদার্থবিজ্ঞান-২",
+  "titleEn": "Physics-II",
+  "curriculum": "BTEB Probidhan-2022",
+  "department": "Engineering",
+  "technology": "Computer Science & Technology",
+  "applicableTechnologies": [
+    "Computer Science & Technology",
+    "Electrical Technology",
+    "Electronics Technology",
+    "Civil Technology",
+    "Mechanical Technology",
+    "Power Technology",
+    "Architecture Technology",
+    "Refrigeration & Air-Conditioning Technology",
+    "Automobile Technology"
+  ],
+  "semester": "3rd Semester",
+  "applicableSemesters": [
+    "2nd Semester",
+    "3rd Semester"
+  ],
+  "author": "PolyBook Academic Editorial Board",
+  "priceBdt": 180,
+  "pageCount": 320,
+  "rating": 4.9,
+  "coverResKey": "electrical",
+  "isFeatured": true,
+  "description": "বিটিইবি প্রবিধান-২০২২ অনুযায়ী পদার্থবিজ্ঞান-২ (বিষয় কোড: ২৫৯২২) এর সম্পূর্ণ বাংলা ডিজিটাল পাঠ্যবই। ১৪টি অধ্যায়, ১৬টি বৈজ্ঞানিক SVG চিত্র, গাণিতিক উদাহরণ, ১০টি ব্যবহারিক পরীক্ষণ ও বোর্ড মডেল প্রশ্নপত্রসহ।",
+  "credit": 4,
+  "theoryHoursPerWeek": 3,
+  "practicalHoursPerWeek": 3,
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "language": "bn-BD",
+  "figureFormat": "svg",
+  "fullBookFile": "physics-2-25922-full.md",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "00",
+      "order": 0,
+      "file": "chapters/00-front-matter.md",
+      "titleBn": "ভূমিকা, সিলেবাস ও সূচিপত্র",
+      "titleEn": "Front Matter, Syllabus & TOC",
+      "isFreePreview": true,
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "order": 1,
+      "file": "chapters/01-heat-and-temperature.md",
+      "titleBn": "অধ্যায় ১: তাপ ও তাপমাত্রা",
+      "titleEn": "Chapter 1: Heat and Temperature",
+      "isFreePreview": true,
+      "status": "published",
+      "figures": [
+        "figures/fig-01-heat-vs-temperature.svg",
+        "figures/fig-02-temperature-scales.svg"
+      ]
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "file": "chapters/02-thermometry.md",
+      "titleBn": "অধ্যায় ২: তাপমাত্রা পরিমাপক যন্ত্র বা থার্মোমেট্রি",
+      "titleEn": "Chapter 2: Thermometry",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-03-mercury-thermometer.svg"
+      ]
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "file": "chapters/03-thermal-expansion.md",
+      "titleBn": "অধ্যায় ৩: তাপীয় প্রসারণ ও প্রসারণ সহগ",
+      "titleEn": "Chapter 3: Coefficient of Thermal Expansion",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-04-thermal-expansion-pullinger.svg"
+      ]
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "file": "chapters/04-calorimetry.md",
+      "titleBn": "অধ্যায় ৪: ক্যালরিমিতি ও তাপধারণ ক্ষমতা",
+      "titleEn": "Chapter 4: Calorimetry & Heat Capacity",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-05-calorimeter.svg"
+      ]
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "file": "chapters/05-change-of-state.md",
+      "titleBn": "অধ্যায় ৫: অবস্থার পরিবর্তন ও সুপ্ততাপ",
+      "titleEn": "Chapter 5: Change of State & Latent Heat",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-06-heating-curve.svg"
+      ]
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "file": "chapters/06-thermodynamics.md",
+      "titleBn": "অধ্যায় ৬: তাপগতিবিদ্যা",
+      "titleEn": "Chapter 6: Thermodynamics",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-07-carnot-cycle.svg"
+      ]
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "file": "chapters/07-reflection-of-light.md",
+      "titleBn": "অধ্যায় ৭: আলোর প্রতিফলন",
+      "titleEn": "Chapter 7: Reflection of Light",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-08-spherical-mirrors.svg"
+      ]
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "file": "chapters/08-refraction-prism-lens.md",
+      "titleBn": "অধ্যায় ৮: আলোর প্রতিসরণ, প্রিজম ও লেন্স",
+      "titleEn": "Chapter 8: Refraction of Light, Prism & Lenses",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-09-refraction-tir-prism.svg",
+        "figures/fig-10-lenses-ray-diagram.svg"
+      ]
+    },
+    {
+      "id": "09",
+      "order": 9,
+      "file": "chapters/09-magnetism.md",
+      "titleBn": "অধ্যায় ৯: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব",
+      "titleEn": "Chapter 9: Magnetic Effects of Current & Magnetism",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-11-magnetism-solenoid.svg"
+      ]
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "file": "chapters/10-photoelectric-effect.md",
+      "titleBn": "অধ্যায় ১০: আধুনিক পদার্থবিজ্ঞান ও ফটোইলেকট্রিক ক্রিয়া",
+      "titleEn": "Chapter 10: Modern Physics & Photoelectric Effect",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-12-photoelectric-effect.svg"
+      ]
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "file": "chapters/11-atomic-structure-xrays.md",
+      "titleBn": "অধ্যায় ১১: পরমাণুর গঠন ও এক্স-রে",
+      "titleEn": "Chapter 11: Structure of Atom & X-Rays",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-13-bohr-atom-xray.svg"
+      ]
+    },
+    {
+      "id": "12",
+      "order": 12,
+      "file": "chapters/12-radioactivity.md",
+      "titleBn": "অধ্যায় ১২: তেজস্ক্রিয়তা ও নিউক্লীয় পদার্থবিজ্ঞান",
+      "titleEn": "Chapter 12: Radioactivity & Nuclear Physics",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-14-radioactivity-decay.svg"
+      ]
+    },
+    {
+      "id": "13",
+      "order": 13,
+      "file": "chapters/13-theory-of-relativity.md",
+      "titleBn": "অধ্যায় ১৩: আপেক্ষিক তত্ত্ব",
+      "titleEn": "Chapter 13: Theory of Relativity",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-15-relativity-frames.svg"
+      ]
+    },
+    {
+      "id": "14",
+      "order": 14,
+      "file": "chapters/14-semiconductor-electronics.md",
+      "titleBn": "অধ্যায় ১৪: সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+      "titleEn": "Chapter 14: Semiconductor & Electronics",
+      "isFreePreview": false,
+      "status": "published",
+      "figures": [
+        "figures/fig-16-pn-junction-transistor.svg"
+      ]
+    },
+    {
+      "id": "15",
+      "order": 15,
+      "file": "chapters/15-practical-lab-manual.md",
+      "titleBn": "ব্যবহারিক অংশ: ১০টি বোর্ড-নির্ধারিত ল্যাব পরীক্ষণ",
+      "titleEn": "Practical Lab Manual (10 Experiments)",
+      "isFreePreview": false,
+      "status": "published"
+    },
+    {
+      "id": "16",
+      "order": 16,
+      "file": "chapters/16-model-questions.md",
+      "titleBn": "পরিশিষ্ট: বিটিইবি বোর্ড পরীক্ষার মডেল প্রশ্নপত্র",
+      "titleEn": "BTEB Board Model Question Papers",
+      "isFreePreview": false,
+      "status": "published"
+    }
+  ]
+}
