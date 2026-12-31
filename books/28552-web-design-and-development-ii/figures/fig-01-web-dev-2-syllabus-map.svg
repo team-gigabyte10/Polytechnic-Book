@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="60" rx="16" fill="#0F172A"/>
+  <rect x="0" y="44" width="800" height="16" fill="#0F172A"/>
+  <text x="400" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Web Design &amp; Development-II (28552) — Syllabus Map</text>
+
+  <rect x="30" y="80" width="740" height="52" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="400" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">BTEB Probidhan-2022 | CST 5th Semester | T-P-C: 1-6-3 | Total Marks: 150</text>
+  <text x="400" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Theory: 50 (TC 20 + TF 30) | Practical: 100 (PC 50 + PF 50) — Heavy Practical Focus</text>
+
+  <!-- 3 Pillars -->
+  <rect x="35" y="152" width="230" height="125" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="150" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Dynamic &amp; DOM (Ch 1-2)</text>
+  <text x="150" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• DOM Tree &amp; React/Vue</text>
+  <text x="150" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Static vs Dynamic Sites</text>
+  <text x="150" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• SQL (DDL &amp; DML)</text>
+
+  <rect x="285" y="152" width="230" height="125" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="400" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">CMS &amp; E-Commerce (Ch 3-4)</text>
+  <text x="400" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• WordPress &amp; cPanel</text>
+  <text x="400" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• B2C / B2B / C2C Models</text>
+  <text x="400" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• bKash / Nagad / SSLCommerz</text>
+
+  <rect x="535" y="152" width="230" height="125" rx="10" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="650" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle">Hosting &amp; SEO (Ch 5-6)</text>
+  <text x="650" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Domain, BTCL, BTRC</text>
+  <text x="650" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• HTTPS, SSL/TLS, WAF</text>
+  <text x="650" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Web Security &amp; SEO</text>
+
+  <!-- Bottom Box -->
+  <rect x="35" y="298" width="730" height="122" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <text x="400" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Ch 7: End-to-End Live Web Project &amp; Deployment (100 Practical Marks)</text>
+  <text x="400" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle">Local Design  -&gt;  Database &amp; CMS  -&gt;  Payment Gateway  -&gt;  Domain + SSL  -&gt;  Live SEO</text>
+  <text x="400" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0369A1" text-anchor="middle">Outcome: Production-Ready Dynamic &amp; E-Commerce Web Deployment</text>
+</svg>
