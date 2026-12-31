@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <rect x="8" y="8" width="784" height="364" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#4338CA"/>
+  <rect x="8" y="46" width="784" height="16" fill="#4338CA"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Python Function Call, Parameters &amp; Variable Scope</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">Global Scope (Module-level) vs Local Scope (Inside def block)</text>
+
+  <!-- Global Scope Box -->
+  <rect x="34" y="82" width="732" height="274" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <text x="54" y="108" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A">Global Scope (Accessible everywhere)</text>
+
+  <!-- Caller Code -->
+  <rect x="54" y="124" width="290" height="140" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="72" y="150" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#1E40AF">tax_rate = 0.1  # Global</text>
+  <text x="72" y="182" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#0F172A">ans = add_nums(12, 8)</text>
+  <text x="72" y="212" font-family="Courier New, monospace" font-size="12.5" fill="#334155">print(ans)  # 20</text>
+  <text x="72" y="242" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">Arguments (12, 8) passed in</text>
+
+  <!-- Arrows -->
+  <line x1="344" y1="168" x2="416" y2="168" stroke="#2563EB" stroke-width="2.5"/>
+  <polygon points="416,163 426,168 416,173" fill="#2563EB"/>
+  <text x="385" y="158" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">Call</text>
+
+  <line x1="426" y1="224" x2="354" y2="224" stroke="#16A34A" stroke-width="2.5"/>
+  <polygon points="354,219 344,224 354,229" fill="#16A34A"/>
+  <text x="385" y="242" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#16A34A" text-anchor="middle">Return 20</text>
+
+  <!-- Local Scope Box -->
+  <rect x="428" y="114" width="318" height="162" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="446" y="138" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Local Scope (Inside Function)</text>
+  <text x="446" y="166" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#0F172A">def add_nums(a, b=0):</text>
+  <text x="464" y="194" font-family="Courier New, monospace" font-size="12.5" fill="#065F46">result = a + b  # Local</text>
+  <text x="464" y="222" font-family="Courier New, monospace" font-size="12.5" font-weight="bold" fill="#047857">return result</text>
+  <text x="446" y="256" font-family="Arial, sans-serif" font-size="11" fill="#475569">Local variables are destroyed after return</text>
+
+  <!-- Footer Tip -->
+  <rect x="54" y="294" width="692" height="44" rx="8" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="400" y="321" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">Tip: Use the 'global' keyword inside a function only when you must modify a global variable.</text>
+</svg>
