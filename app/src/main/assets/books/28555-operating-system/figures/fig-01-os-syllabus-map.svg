@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="60" rx="16" fill="#0F172A"/>
+  <rect x="0" y="44" width="800" height="16" fill="#0F172A"/>
+  <text x="400" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Operating System (28555) — Syllabus &amp; Kernel Map</text>
+
+  <rect x="30" y="80" width="740" height="52" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="400" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">BTEB Probidhan-2022 | CST 5th Semester | T-P-C: 2-3-3 | Total Marks: 150</text>
+  <text x="400" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Theory: 100 (TC 40 + TF 60) | Practical: 50 (PC 25 + PF 25)</text>
+
+  <!-- 3 Core Pillars -->
+  <rect x="35" y="152" width="230" height="135" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="150" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Processes &amp; Sync (Ch 1-3)</text>
+  <text x="150" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• OS Types &amp; System Calls</text>
+  <text x="150" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• PCB &amp; CPU Scheduling</text>
+  <text x="150" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Semaphore &amp; Critical Sec</text>
+  <text x="150" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Deadlock &amp; Banker's Algo</text>
+
+  <rect x="285" y="152" width="230" height="135" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="400" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400E" text-anchor="middle">Memory &amp; Storage (Ch 4-5)</text>
+  <text x="400" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Paging &amp; Segmentation</text>
+  <text x="400" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Virtual Memory &amp; TLB</text>
+  <text x="400" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• FIFO / LRU Replacement</text>
+  <text x="400" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• File System &amp; Disk Sched</text>
+
+  <rect x="535" y="152" width="230" height="135" rx="10" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="650" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle">Security &amp; Linux (Ch 6-7)</text>
+  <text x="650" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Access Control &amp; ACL</text>
+  <text x="650" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Authentication &amp; Encryption</text>
+  <text x="650" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Linux chmod &amp; Shell Script</text>
+  <text x="650" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1F2937" text-anchor="middle">• Algorithm Simulation Labs</text>
+
+  <!-- Bottom Layered View -->
+  <rect x="35" y="305" width="730" height="115" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <text x="400" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">OS Layered Bridge</text>
+  <text x="400" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle">Users &amp; Apps  &lt;-&gt;  Shell / GUI  &lt;-&gt;  System Calls  &lt;-&gt;  OS Kernel  &lt;-&gt;  CPU / RAM / Disk</text>
+  <text x="400" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Goal: Efficient, Fair &amp; Secure Hardware Resource Management</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#6D28D9"/>
+  <rect x="0" y="42" width="800" height="16" fill="#6D28D9"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">OS Protection, Security &amp; Linux File Permissions</text>
+
+  <!-- Left: Protection & Security -->
+  <rect x="30" y="80" width="350" height="335" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="205" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#4C1D95" text-anchor="middle">Protection vs Security</text>
+
+  <rect x="50" y="130" width="310" height="125" rx="8" fill="#FFFFFF" stroke="#A78BFA"/>
+  <text x="205" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle">Internal Protection</text>
+  <text x="205" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Controls process/user resource access</text>
+  <text x="205" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Access Control Matrix &amp; ACL</text>
+  <text x="205" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">• Principle of Least Privilege</text>
+
+  <rect x="50" y="272" width="310" height="125" rx="8" fill="#FFFFFF" stroke="#A78BFA"/>
+  <text x="205" y="297" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">External Security</text>
+  <text x="205" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Defends against Malware &amp; Intruders</text>
+  <text x="205" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Authentication (Password / 2FA)</text>
+  <text x="205" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">• Disk &amp; File Encryption</text>
+
+  <!-- Right: Linux chmod 755 -->
+  <rect x="405" y="80" width="365" height="335" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="587" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">Linux Permissions (chmod 755)</text>
+
+  <rect x="425" y="130" width="325" height="80" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="587" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">Permission Bit Values</text>
+  <text x="587" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E293B" text-anchor="middle">r (Read) = 4  |  w (Write) = 2  |  x (Exec) = 1</text>
+
+  <rect x="425" y="224" width="102" height="85" rx="8" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="476" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Owner: 7</text>
+  <text x="476" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">rwx</text>
+  <text x="476" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">(4+2+1)</text>
+
+  <rect x="536" y="224" width="102" height="85" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="587" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#92400E" text-anchor="middle">Group: 5</text>
+  <text x="587" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">r-x</text>
+  <text x="587" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">(4+0+1)</text>
+
+  <rect x="647" y="224" width="103" height="85" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="698" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">Others: 5</text>
+  <text x="698" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">r-x</text>
+  <text x="698" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">(4+0+1)</text>
+
+  <rect x="425" y="324" width="325" height="72" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="587" y="348" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">Essential Linux Commands</text>
+  <text x="587" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">ls -la | cd | mkdir | ps aux | kill -9 | df -h | grep</text>
+</svg>

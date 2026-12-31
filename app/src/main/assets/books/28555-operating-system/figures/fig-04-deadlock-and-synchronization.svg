@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#991B1B"/>
+  <rect x="0" y="42" width="800" height="16" fill="#991B1B"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Process Synchronization (Semaphore) &amp; Deadlock Conditions</text>
+
+  <!-- Left: 4 Deadlock Conditions -->
+  <rect x="30" y="80" width="355" height="335" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="207" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle">4 Coffman Conditions for Deadlock</text>
+
+  <rect x="50" y="128" width="315" height="58" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="207" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B91C1C" text-anchor="middle">1. Mutual Exclusion</text>
+  <text x="207" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Only one process can hold a resource at a time</text>
+
+  <rect x="50" y="196" width="315" height="58" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="207" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B91C1C" text-anchor="middle">2. Hold and Wait</text>
+  <text x="207" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Holds 1 resource while waiting for another</text>
+
+  <rect x="50" y="264" width="315" height="58" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="207" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B91C1C" text-anchor="middle">3. No Preemption</text>
+  <text x="207" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Resources cannot be forcibly taken away</text>
+
+  <rect x="50" y="332" width="315" height="58" rx="8" fill="#FEE2E2" stroke="#DC2626"/>
+  <text x="207" y="354" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">4. Circular Wait</text>
+  <text x="207" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E293B" text-anchor="middle">P1 waits for P2, P2 waits for P1 (Cycle)</text>
+
+  <!-- Right: Semaphore & Banker's Algorithm -->
+  <rect x="410" y="80" width="360" height="335" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="590" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">Synchronization &amp; Deadlock Avoidance</text>
+
+  <rect x="430" y="128" width="320" height="120" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="590" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="middle">Semaphore (Dijkstra)</text>
+  <text x="590" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• wait(S): Decrements S (Locks Critical Sec)</text>
+  <text x="590" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• signal(S): Increments S (Releases Lock)</text>
+  <text x="590" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Prevents Race Condition &amp; ensures Mutual Exclusion</text>
+
+  <rect x="430" y="264" width="320" height="132" rx="8" fill="#D1FAE5" stroke="#059669"/>
+  <text x="590" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">Banker's Algorithm (Avoidance)</text>
+  <text x="590" y="316" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">1. Checks Need = Max - Allocation</text>
+  <text x="590" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">2. Verifies Safe Sequence exists</text>
+  <text x="590" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#047857" text-anchor="middle">Grants request ONLY if Safe State remains</text>
+</svg>
