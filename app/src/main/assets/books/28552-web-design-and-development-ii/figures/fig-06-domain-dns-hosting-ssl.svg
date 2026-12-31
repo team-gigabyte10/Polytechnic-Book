@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect x="0" y="0" width="800" height="450" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#1D4ED8"/>
+  <rect x="0" y="42" width="800" height="16" fill="#1D4ED8"/>
+  <text x="400" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Domain, DNS Resolution, Hosting &amp; HTTPS/SSL</text>
+
+  <!-- Top: DNS & Domain -->
+  <rect x="35" y="80" width="355" height="175" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="212" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF" text-anchor="middle">Domain &amp; DNS (BTCL / BTRC)</text>
+  <text x="212" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• TLD: .com, .org  |  ccTLD: .bd, .gov.bd</text>
+  <text x="212" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• Subdomain: portal.college.edu.bd</text>
+  <text x="212" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">• DNS: Domain Name -&gt; IP (104.21.45.12)</text>
+  <text x="212" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8" text-anchor="middle">BTCL manages .bd | BTRC regulates Telecom</text>
+
+  <!-- Top Right: Hosting Types -->
+  <rect x="410" y="80" width="355" height="175" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="587" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle">Web Hosting Types</text>
+  <text x="587" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">1. Shared Hosting: Low cost, shared CPU/RAM</text>
+  <text x="587" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">2. VPS: Isolated virtual resources + root</text>
+  <text x="587" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">3. Dedicated Server: Full physical machine</text>
+  <text x="587" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">4. Cloud Hosting: Scalable cluster (AWS/GCP)</text>
+
+  <!-- Bottom: HTTP vs HTTPS/SSL -->
+  <rect x="35" y="275" width="730" height="145" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="400" y="303" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">HTTP (Port 80) vs HTTPS (Port 443 — SSL/TLS Encrypted)</text>
+
+  <rect x="55" y="320" width="320" height="82" rx="8" fill="#FEE2E2" stroke="#DC2626"/>
+  <text x="215" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">HTTP (Plain Text — Insecure)</text>
+  <text x="215" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">Passwords &amp; data visible on network</text>
+  <text x="215" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#7F1D1D" text-anchor="middle">Browser shows "Not Secure" warning</text>
+
+  <rect x="425" y="320" width="320" height="82" rx="8" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="585" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">HTTPS (SSL/TLS — Encrypted)</text>
+  <text x="585" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle">End-to-end encrypted via TLS Handshake</text>
+  <text x="585" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#15803D" text-anchor="middle">Padlock Icon + Required for SEO &amp; Payments</text>
+</svg>
