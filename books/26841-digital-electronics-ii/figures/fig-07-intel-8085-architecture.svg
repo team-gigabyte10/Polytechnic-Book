@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390">
+  <rect x="8" y="8" width="784" height="374" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#312E81"/>
+  <rect x="8" y="46" width="784" height="16" fill="#312E81"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Intel 8085 Microprocessor Internal Architecture</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">8-Bit Data Bus (AD₀–AD₇)  |  16-Bit Address Bus (A₀–A₁₅, 64 KB)  |  5 Status Flags</text>
+
+  <!-- Internal Data Bus -->
+  <rect x="44" y="80" width="712" height="28" rx="6" fill="#1E293B"/>
+  <text x="400" y="99" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8-Bit Internal Data Bus</text>
+
+  <!-- ALU + Acc + Flags -->
+  <rect x="44" y="128" width="220" height="142" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="154" y="152" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">ALU &amp; Registers</text>
+  <rect x="60" y="164" width="88" height="34" rx="6" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="104" y="185" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Acc (A)</text>
+  <rect x="160" y="164" width="88" height="34" rx="6" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="204" y="185" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Temp Reg</text>
+  <rect x="60" y="210" width="188" height="44" rx="6" fill="#DBEAFE" stroke="#1E40AF"/>
+  <text x="154" y="229" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF" text-anchor="middle">Flag Register (5 Flags)</text>
+  <text x="154" y="246" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">S | Z | AC | P | CY</text>
+
+  <!-- Register Array -->
+  <rect x="286" y="128" width="248" height="142" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="410" y="152" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#065F46" text-anchor="middle">Register Array</text>
+  <rect x="304" y="164" width="100" height="28" rx="4" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="354" y="182" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">B  |  C</text>
+  <rect x="416" y="164" width="100" height="28" rx="4" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="466" y="182" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">D  |  E</text>
+  <rect x="304" y="198" width="100" height="28" rx="4" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="354" y="216" font-family="Courier New, monospace" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">H  |  L</text>
+  <rect x="416" y="198" width="100" height="28" rx="4" fill="#D1FAE5" stroke="#059669"/>
+  <text x="466" y="216" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#065F46" text-anchor="middle">SP (16-bit)</text>
+  <rect x="304" y="232" width="212" height="26" rx="4" fill="#D1FAE5" stroke="#059669"/>
+  <text x="410" y="249" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#065F46" text-anchor="middle">Program Counter - PC (16-bit)</text>
+
+  <!-- Timing & Control -->
+  <rect x="556" y="128" width="200" height="142" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="656" y="152" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#92400E" text-anchor="middle">Timing &amp; Control</text>
+  <text x="656" y="180" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Instruction Decoder</text>
+  <text x="656" y="202" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Control: RD', WR', ALE</text>
+  <text x="656" y="224" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Interrupts: TRAP, INTR</text>
+  <text x="656" y="246" font-family="Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">• Clock: 3 MHz (+5V)</text>
+
+  <!-- External Buses -->
+  <rect x="44" y="294" width="340" height="58" rx="10" fill="#F3E8FF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="214" y="318" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">16-Bit Address Bus (A₈–A₁₅ &amp; AD₀–AD₇)</text>
+  <text x="214" y="338" font-family="Arial, sans-serif" font-size="11" fill="#4C1D95" text-anchor="middle">Unidirectional | Addresses 2¹⁶ = 64 KB Memory</text>
+
+  <rect x="416" y="294" width="340" height="58" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="586" y="318" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">8-Bit Multiplexed Data Bus (AD₀–AD₇)</text>
+  <text x="586" y="338" font-family="Arial, sans-serif" font-size="11" fill="#7F1D1D" text-anchor="middle">Bidirectional | Demultiplexed by ALE + 74LS373</text>
+</svg>

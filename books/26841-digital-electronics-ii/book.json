@@ -1,0 +1,85 @@
+{
+  "id": "26841",
+  "code": "26841",
+  "title": "ডিজিটাল ইলেকট্রনিক্স-২ (Digital Electronics-II)",
+  "englishTitle": "Digital Electronics-II",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST",
+    "ENT"
+  ],
+  "semester": "4th Semester (CST, ENT)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "digital-electronics-2-26841-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: ফ্লিপ-ফ্লপ ও শিফট রেজিস্টার (Flip-Flops & Shift Registers)",
+      "file": "chapters/01-flip-flops-and-shift-registers.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: ডিজিটাল কাউন্টার (Asynchronous, Synchronous & MOD Counters)",
+      "file": "chapters/02-counters-ripple-and-synchronous.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: সেমিকন্ডাক্টর মেমোরি ও PLD (Memory Devices & PLA/PAL)",
+      "file": "chapters/03-semiconductor-memories-and-pld.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: DAC এবং ADC কনভার্টার (Data Converters)",
+      "file": "chapters/04-dac-and-adc-converters.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: SAP-1 কম্পিউটার আর্কিটেকচার (SAP-1 Architecture)",
+      "file": "chapters/05-sap1-simple-computer-architecture.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: Intel 8085 মাইক্রোপ্রসেসর ও অ্যাসেম্বলি (8085 & Assembly)",
+      "file": "chapters/06-intel-8085-microprocessor-and-assembly.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ৮০৮৫ ইন্টারফেসিং, ব্যবহারিক ও মডেল প্রশ্ন (Interfacing & Models)",
+      "file": "chapters/07-8085-interfacing-practicals-and-models.md",
+      "status": "published"
+    }
+  ]
+}

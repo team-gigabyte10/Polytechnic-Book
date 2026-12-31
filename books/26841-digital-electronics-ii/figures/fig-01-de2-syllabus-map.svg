@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410">
+  <rect x="8" y="8" width="784" height="394" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="60" rx="16" fill="#1E3A8A"/>
+  <rect x="8" y="52" width="784" height="16" fill="#1E3A8A"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BTEB Probidhan-2022: 26841 Digital Electronics-II</text>
+  <text x="400" y="56" font-family="Arial, sans-serif" font-size="12.5" fill="#BFDBFE" text-anchor="middle">4th Semester (CST, ENT) | T-P-C: 2-3-3 | Total Marks: 150</text>
+
+  <!-- Theory & Practical -->
+  <rect x="36" y="88" width="440" height="74" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="256" y="112" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Theory Assessment: 100 Marks</text>
+  <text x="256" y="134" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">TC: 40 + TF: 60</text>
+  <text x="256" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">Very Short (10) + Short (20) + Essay/Arch (30)</text>
+
+  <rect x="496" y="88" width="268" height="74" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="630" y="112" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#92400E" text-anchor="middle">Practical: 50 Marks</text>
+  <text x="630" y="134" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">PC: 25 + PF: 25</text>
+  <text x="630" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">Registers, Counters, DAC &amp; 8085 Kit</text>
+
+  <!-- 3 Pillars -->
+  <rect x="36" y="182" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="36" y="182" width="228" height="36" rx="12" fill="#0EA5E9"/>
+  <rect x="36" y="206" width="228" height="12" fill="#0EA5E9"/>
+  <text x="150" y="205" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1. Sequential &amp; Counters</text>
+  <text x="52" y="242" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• SR, D, JK &amp; T Flip-Flops</text>
+  <text x="52" y="266" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• SISO, SIPO, PISO, PIPO</text>
+  <text x="52" y="290" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Ripple vs Synchronous</text>
+  <text x="52" y="314" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• MOD-10 Decade Counter</text>
+  <text x="52" y="338" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Up/Down &amp; MOD-N Design</text>
+
+  <rect x="286" y="182" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#10B981" stroke-width="2"/>
+  <rect x="286" y="182" width="228" height="36" rx="12" fill="#10B981"/>
+  <rect x="286" y="206" width="228" height="12" fill="#10B981"/>
+  <text x="400" y="205" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2. Memory, PLD &amp; ADC/DAC</text>
+  <text x="302" y="242" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• SRAM, DRAM, EPROM, Flash</text>
+  <text x="302" y="266" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Address &amp; Data Line Math</text>
+  <text x="302" y="290" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• PLA, PAL &amp; GAL</text>
+  <text x="302" y="314" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Weighted &amp; R-2R DAC</text>
+  <text x="302" y="338" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Flash, SAR &amp; Dual-Slope ADC</text>
+
+  <rect x="536" y="182" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="536" y="182" width="228" height="36" rx="12" fill="#8B5CF6"/>
+  <rect x="536" y="206" width="228" height="12" fill="#8B5CF6"/>
+  <text x="650" y="205" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3. SAP-1 &amp; Intel 8085</text>
+  <text x="552" y="242" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• SAP-1 Architecture &amp; W-Bus</text>
+  <text x="552" y="266" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• 8085 Registers &amp; Flags</text>
+  <text x="552" y="290" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Addressing Modes</text>
+  <text x="552" y="314" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Assembly Programming</text>
+  <text x="552" y="338" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Memory &amp; 8255 Interfacing</text>
+</svg>

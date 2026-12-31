@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370">
+  <rect x="8" y="8" width="784" height="354" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#312E81"/>
+  <rect x="8" y="46" width="784" height="16" fill="#312E81"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4-Bit MOD-10 (Decade / BCD) Ripple Counter</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#C7D2FE" text-anchor="middle">Counts 0000 (0) to 1001 (9); Resets to 0000 via NAND Gate on 1010 (10)</text>
+
+  <!-- Clock Input -->
+  <text x="48" y="156" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626">CLK</text>
+  <line x1="78" y1="152" x2="112" y2="152" stroke="#DC2626" stroke-width="2.5"/>
+
+  <!-- 4 JK Flip-Flops (J=K=1) -->
+  <rect x="112" y="110" width="104" height="84" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="164" y="146" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">FF₀ (Q₀)</text>
+  <text x="164" y="168" font-family="Arial, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">J=K=1</text>
+
+  <line x1="216" y1="152" x2="266" y2="152" stroke="#1E293B" stroke-width="2"/>
+  <rect x="266" y="110" width="104" height="84" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="318" y="146" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">FF₁ (Q₁)</text>
+  <text x="318" y="168" font-family="Arial, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">J=K=1</text>
+
+  <line x1="370" y1="152" x2="420" y2="152" stroke="#1E293B" stroke-width="2"/>
+  <rect x="420" y="110" width="104" height="84" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="472" y="146" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">FF₂ (Q₂)</text>
+  <text x="472" y="168" font-family="Arial, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">J=K=1</text>
+
+  <line x1="524" y1="152" x2="574" y2="152" stroke="#1E293B" stroke-width="2"/>
+  <rect x="574" y="110" width="104" height="84" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="626" y="146" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">FF₃ (Q₃)</text>
+  <text x="626" y="168" font-family="Arial, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">J=K=1</text>
+
+  <!-- Q1 & Q3 taps to NAND Reset Gate -->
+  <polyline points="318,194 318,248 418,248" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <polyline points="626,194 626,266 490,266" fill="none" stroke="#DC2626" stroke-width="2"/>
+
+  <rect x="418" y="232" width="76" height="44" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="456" y="259" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">NAND</text>
+
+  <!-- Clear Line -->
+  <polyline points="418,254 164,254 164,194" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="472" y1="254" x2="472" y2="194" stroke="#7C3AED" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="275" y="290" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle">Active-LOW CLEAR (Resets on Q₃=1, Q₁=1 → 1010)</text>
+
+  <!-- Bottom Note -->
+  <rect x="48" y="308" width="704" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="331" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">MOD-N Formula: 2ⁿ ≥ N (For MOD-10 or MOD-12, n = 4 Flip-Flops; For MOD-60, n = 6 Flip-Flops)</text>
+</svg>
