@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390">
+  <rect width="820" height="390" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#7C2D12"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">স্থানাঙ্ক জ্যামিতি — দূরত্ব, অন্তর্বিভক্তি ও ত্রিভুজের ক্ষেত্রফল</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#FED7AA">অধ্যায় ১২ — Distance, Section Formula &amp; Area of Triangle</text>
+
+  <!-- Left: Distance & Section Formula Diagram -->
+  <rect x="28" y="80" width="374" height="288" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <line x1="60" y1="320" x2="380" y2="320" stroke="#334155" stroke-width="2"/>
+  <line x1="76" y1="338" x2="76" y2="96" stroke="#334155" stroke-width="2"/>
+  <text x="366" y="338" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">X</text>
+  <text x="64" y="106" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">Y</text>
+
+  <!-- Segment AB with P(x,y) -->
+  <line x1="115" y1="275" x2="335" y2="135" stroke="#2563EB" stroke-width="3"/>
+  <line x1="115" y1="275" x2="335" y2="275" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="335" y1="135" x2="335" y2="275" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <circle cx="115" cy="275" r="5.5" fill="#1D4ED8"/>
+  <text x="108" y="295" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">A(x₁, y₁)</text>
+
+  <circle cx="335" cy="135" r="5.5" fill="#1D4ED8"/>
+  <text x="330" y="122" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">B(x₂, y₂)</text>
+
+  <circle cx="247" cy="191" r="6" fill="#DC2626"/>
+  <text x="234" y="176" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DC2626">P(x, y)</text>
+  <text x="175" y="220" font-family="sans-serif" font-size="11" font-weight="bold" fill="#059669">m₁</text>
+  <text x="292" y="152" font-family="sans-serif" font-size="11" font-weight="bold" fill="#D97706">m₂</text>
+
+  <text x="225" y="292" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">x₂ − x₁</text>
+  <text x="358" y="210" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">y₂ − y₁</text>
+
+  <rect x="44" y="330" width="342" height="28" rx="6" fill="#EFF6FF"/>
+  <text x="215" y="349" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1E3A8A">দূরত্ব AB = √[(x₂ − x₁)² + (y₂ − y₁)²]</text>
+
+  <!-- Right: Formulas Summary -->
+  <rect x="420" y="80" width="372" height="288" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="606" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9A3412">গুরুত্বপূর্ণ সূত্রাবলি (অধ্যায় ১২)</text>
+
+  <rect x="438" y="122" width="336" height="66" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="452" y="142" font-family="sans-serif" font-size="12" font-weight="bold" fill="#B45309">১. অন্তর্বিভক্তি বিন্দু P(x, y) [m₁ : m₂]:</text>
+  <text x="606" y="164" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A">x = (m₁x₂ + m₂x₁)/(m₁+m₂),  y = (m₁y₂ + m₂y₁)/(m₁+m₂)</text>
+  <text x="606" y="180" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">(বহির্বিভক্তির ক্ষেত্রে মাঝে − চিহ্ন বসে)</text>
+
+  <rect x="438" y="198" width="336" height="60" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="452" y="218" font-family="sans-serif" font-size="12" font-weight="bold" fill="#047857">২. ত্রিভুজের ভরকেন্দ্র G(x, y):</text>
+  <text x="606" y="242" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A">G = ( (x₁+x₂+x₃)/3 , (y₁+y₂+y₃)/3 )</text>
+
+  <rect x="438" y="268" width="336" height="84" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <text x="452" y="288" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">৩. ত্রিভুজের ক্ষেত্রফল (Δ) ও সমরেখ শর্ত:</text>
+  <text x="606" y="310" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">Δ = ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</text>
+  <text x="606" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#DC2626">৩টি বিন্দু সমরেখ (Collinear) হলে: Δ = 0</text>
+</svg>
