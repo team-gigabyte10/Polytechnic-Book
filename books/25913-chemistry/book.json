@@ -1,0 +1,107 @@
+{
+  "id": "25913",
+  "code": "25913",
+  "title": "রসায়ন (Chemistry)",
+  "englishTitle": "Chemistry",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 3,
+    "practical": 3,
+    "credit": 4
+  },
+  "marks": {
+    "theoryContinuous": 60,
+    "theoryFinal": 90,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 200
+  },
+  "departments": [
+    "CST",
+    "ET",
+    "ENT",
+    "CT",
+    "MT",
+    "PT",
+    "AT",
+    "RAC",
+    "AMT",
+    "TXT"
+  ],
+  "semester": "2nd Semester (CST, MT, AT, AMT, TXT) / 1st-3rd Semester (Other Techs)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "chemistry-25913-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: পরমাণুর গঠন ও পর্যায় সারণি (Atomic Structure & Periodic Table)",
+      "file": "chapters/01-atomic-structure-and-periodic-table.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: রাসায়নিক বন্ধন (Chemical Bonding)",
+      "file": "chapters/02-chemical-bonding.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: দ্রবণ ও ঘনমাত্রা (Solutions & Concentration)",
+      "file": "chapters/03-solutions-and-concentration.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: এসিড, ক্ষার, লবণ ও pH স্কেল (Acids, Bases, Salts & pH)",
+      "file": "chapters/04-acids-bases-salts-and-ph.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: তড়িৎ রসায়ন ও ধাতুর ক্ষয়রোধ (Electrochemistry & Corrosion)",
+      "file": "chapters/05-electrochemistry-and-corrosion.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: পানি প্রযুক্তি ও শিল্প রসায়ন (Water Technology & Industrial Chemistry)",
+      "file": "chapters/06-water-technology-and-industrial-chemistry.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: জৈব রসায়নের মৌলিক ধারণা (Organic Chemistry Basics)",
+      "file": "chapters/07-organic-chemistry-basics.md",
+      "status": "published"
+    },
+    {
+      "id": "08",
+      "number": 8,
+      "title": "অধ্যায় ৮: গাণিতিক সমস্যা ও সমাধান (Numerical Problems & Solutions)",
+      "file": "chapters/08-mathematical-problems-and-solutions.md",
+      "status": "published"
+    },
+    {
+      "id": "09",
+      "number": 9,
+      "title": "অধ্যায় ৯: ব্যবহারিক ও বোর্ড মডেল প্রশ্নোত্তর (Practicals & Model Questions)",
+      "file": "chapters/09-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}
