@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410">
+  <rect x="8" y="8" width="784" height="394" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="60" rx="16" fill="#1E3A8A"/>
+  <rect x="8" y="52" width="784" height="16" fill="#1E3A8A"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BTEB Probidhan-2022: 25831 Business Communication</text>
+  <text x="400" y="56" font-family="Arial, sans-serif" font-size="12.5" fill="#BFDBFE" text-anchor="middle">T-P-C: 2-0-2 | Total Marks: 100 (Theory Continuous: 40 + Theory Final: 60)</text>
+
+  <!-- Marks Overview -->
+  <rect x="36" y="88" width="350" height="68" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="211" y="114" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">Theory Continuous (TC): 40 Marks</text>
+  <text x="211" y="136" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Quiz, Assignment, Presentation &amp; Attendance</text>
+
+  <rect x="414" y="88" width="350" height="68" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="589" y="114" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle">Theory Final (TF): 60 Marks</text>
+  <text x="589" y="136" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Very Short (10) + Short (20) + Essay/Drafting (30)</text>
+
+  <!-- 3 Pillars -->
+  <rect x="36" y="178" width="228" height="202" rx="12" fill="#F8FAFC" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="36" y="178" width="228" height="36" rx="12" fill="#0EA5E9"/>
+  <rect x="36" y="202" width="228" height="12" fill="#0EA5E9"/>
+  <text x="150" y="201" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1. Theory &amp; Channels</text>
+  <text x="52" y="238" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• 7-Step Comm Process</text>
+  <text x="52" y="262" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Feedback &amp; Noise</text>
+  <text x="52" y="286" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Upward, Downward, Lateral</text>
+  <text x="52" y="310" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Grapevine &amp; Barriers</text>
+  <text x="52" y="334" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• 7 Cs &amp; Active Listening</text>
+
+  <rect x="286" y="178" width="228" height="202" rx="12" fill="#F8FAFC" stroke="#10B981" stroke-width="2"/>
+  <rect x="286" y="178" width="228" height="36" rx="12" fill="#10B981"/>
+  <rect x="286" y="202" width="228" height="12" fill="#10B981"/>
+  <text x="400" y="201" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2. Business Writing</text>
+  <text x="302" y="238" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Commercial &amp; Official Letters</text>
+  <text x="302" y="262" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Cover Letter &amp; CV/Resume</text>
+  <text x="302" y="286" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Office Memos &amp; Notices</text>
+  <text x="302" y="310" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Circulars &amp; Agenda</text>
+  <text x="302" y="334" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Meeting Minutes</text>
+
+  <rect x="536" y="178" width="228" height="202" rx="12" fill="#F8FAFC" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="536" y="178" width="228" height="36" rx="12" fill="#8B5CF6"/>
+  <rect x="536" y="202" width="228" height="12" fill="#8B5CF6"/>
+  <text x="650" y="201" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3. Reports &amp; Digital ICT</text>
+  <text x="552" y="238" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Short vs Long Reports</text>
+  <text x="552" y="262" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Technical Report Structure</text>
+  <text x="552" y="286" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Email (To, CC, BCC)</text>
+  <text x="552" y="310" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Video Conferencing</text>
+  <text x="552" y="334" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Presentations (6x6 Rule)</text>
+</svg>
