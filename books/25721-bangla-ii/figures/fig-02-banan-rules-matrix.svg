@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350">
+  <rect width="820" height="350" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="18" width="780" height="46" rx="10" fill="#0F172A"/>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">বাংলা একাডেমির প্রমিত বানানরীতি — ৬টি স্বর্ণনিয়ম</text>
+  <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#94A3B8">অধ্যায় ১ — নির্ভুল বানান ও অপপ্রয়োগ বর্জনের কুইক চার্ট</text>
+
+  <rect x="28" y="82" width="244" height="114" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="150" y="106" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1E3A8A">১. তৎসম বিকল্প বানানে ‘ই’</text>
+  <text x="150" y="132" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">কিংবদন্তি, চিৎকার, তরণি,</text>
+  <text x="150" y="152" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">ধমনি, পদবি, সরণি, সূচিপত্র</text>
+  <text x="150" y="178" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1D4ED8">(দীর্ঘ ঈ-কার বর্জনীয়)</text>
+
+  <rect x="288" y="82" width="244" height="114" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <text x="410" y="106" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#065F46">২. অতৎসম/বিদেশি শব্দে ‘ই/উ’</text>
+  <text x="410" y="132" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">সরকারি, জরুরি, ইংরেজি,</text>
+  <text x="410" y="152" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">পলিটেকনিক, কোম্পানি, বাড়ি</text>
+  <text x="410" y="178" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#047857">(ঈ-কার ও ঊ-কার হবে না)</text>
+
+  <rect x="548" y="82" width="244" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="670" y="106" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#92400E">৩. রেফ (র্)-এর পর দ্বিত্ব নয়</text>
+  <text x="670" y="132" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">কার্য, সূর্য, ধর্ম, পর্বত, মর্ম</text>
+  <text x="670" y="152" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DC2626">ভুল: কার্য্য, সূর্য্য, ধর্ম্ম</text>
+  <text x="670" y="178" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#B45309">(একটি মাত্র ব্যঞ্জনবর্ণ)</text>
+
+  <rect x="28" y="212" width="244" height="114" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="150" y="236" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#991B1B">৪. পদান্তে বিসর্গ (ঃ) বর্জন</text>
+  <text x="150" y="262" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">কার্যত, মূলত, প্রধানত,</text>
+  <text x="150" y="282" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">সাধারণত, বস্তুত, প্রথমত</text>
+  <text x="150" y="308" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#DC2626">(শেষে ঃ বসবে না)</text>
+
+  <rect x="288" y="212" width="244" height="114" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="410" y="236" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#5B21B6">৫. ‘আলি’ প্রত্যয়ে ই-কার</text>
+  <text x="410" y="262" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">সোনালি, রুপালি, মিতালি,</text>
+  <text x="410" y="282" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">খেয়ালি, মেঘালি, বর্ণালি</text>
+  <text x="410" y="308" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#6D28D9">(সর্বদা হ্রস্ব ই-কার `ি`)</text>
+
+  <rect x="548" y="212" width="244" height="114" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="670" y="236" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#115E59">৬. দ্বৈত প্রত্যয় বর্জন</text>
+  <text x="670" y="262" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">শুদ্ধ: দারিদ্র্য বা দরিদ্রতা</text>
+  <text x="670" y="282" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">শুদ্ধ: সখ্য, সৌজন্য, দৈন্য</text>
+  <text x="670" y="308" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0F766E">(‘য-ফলা’ + ‘তা’ একসাথে নয়)</text>
+</svg>
