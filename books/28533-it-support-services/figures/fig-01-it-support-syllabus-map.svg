@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410">
+  <rect x="8" y="8" width="784" height="394" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="60" rx="16" fill="#1E3A8A"/>
+  <rect x="8" y="52" width="784" height="16" fill="#1E3A8A"/>
+  <text x="400" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BTEB Probidhan-2022: 28533 IT Support Services Syllabus</text>
+  <text x="400" y="56" font-family="Arial, sans-serif" font-size="12.5" fill="#BFDBFE" text-anchor="middle">CST 3rd Semester Core | T-P-C: 2-6-4 | Total Marks: 200</text>
+
+  <!-- Theory & Practical -->
+  <rect x="36" y="88" width="350" height="74" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="211" y="112" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Theory Assessment: 100 Marks</text>
+  <text x="211" y="134" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">TC: 40 + TF: 60</text>
+  <text x="211" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">Very Short (10) + Short (20) + Essay (30)</text>
+
+  <rect x="414" y="88" width="350" height="74" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="589" y="112" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#92400E" text-anchor="middle">Practical Assessment: 100 Marks</text>
+  <text x="589" y="134" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">PC: 50 + PF: 50 (6 Periods / Week)</text>
+  <text x="589" y="152" font-family="Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">PC Assembly, OS Install, LAN &amp; Recovery</text>
+
+  <!-- 3 Pillars -->
+  <rect x="36" y="182" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="36" y="182" width="228" height="36" rx="12" fill="#0EA5E9"/>
+  <rect x="36" y="206" width="228" height="12" fill="#0EA5E9"/>
+  <text x="150" y="205" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1. Hardware &amp; Assembly</text>
+  <text x="52" y="242" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• CPU, RAM, ROM, SSD/HDD</text>
+  <text x="52" y="266" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Motherboard &amp; I/O Ports</text>
+  <text x="52" y="290" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Printers, Scanners, Projectors</text>
+  <text x="52" y="314" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• PPE &amp; ESD Protection</text>
+  <text x="52" y="338" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• PC Assembly &amp; POST</text>
+
+  <rect x="286" y="182" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#10B981" stroke-width="2"/>
+  <rect x="286" y="182" width="228" height="36" rx="12" fill="#10B981"/>
+  <rect x="286" y="206" width="228" height="12" fill="#10B981"/>
+  <text x="400" y="205" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2. OS &amp; Software</text>
+  <text x="302" y="242" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• BIOS vs UEFI Firmware</text>
+  <text x="302" y="266" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• MBR vs GPT Partitioning</text>
+  <text x="302" y="290" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Bootable USB (Rufus)</text>
+  <text x="302" y="314" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Windows &amp; Linux Setup</text>
+  <text x="302" y="338" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Device Drivers &amp; Utilities</text>
+
+  <rect x="536" y="182" width="228" height="198" rx="12" fill="#F8FAFC" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="536" y="182" width="228" height="36" rx="12" fill="#8B5CF6"/>
+  <rect x="536" y="206" width="228" height="12" fill="#8B5CF6"/>
+  <text x="650" y="205" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3. Network &amp; Maintenance</text>
+  <text x="552" y="242" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Cat6 / RJ-45 &amp; ping/ipconfig</text>
+  <text x="552" y="266" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• File &amp; Printer Sharing</text>
+  <text x="552" y="290" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Antivirus &amp; Firewall</text>
+  <text x="552" y="314" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• Preventive Maintenance</text>
+  <text x="552" y="338" font-family="Arial, sans-serif" font-size="12" fill="#1E293B">• 3-2-1 Backup &amp; Recovery</text>
+</svg>

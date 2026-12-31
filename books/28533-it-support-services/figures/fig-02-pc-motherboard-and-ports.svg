@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect x="8" y="8" width="784" height="384" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#0F766E"/>
+  <rect x="8" y="46" width="784" height="16" fill="#0F766E"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Desktop Motherboard Layout &amp; Essential Slots</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#CCFBF1" text-anchor="middle">ATX Form Factor: CPU Socket, RAM DIMM, PCIe, M.2, SATA, CMOS &amp; Back I/O</text>
+
+  <!-- Motherboard PCB -->
+  <rect x="70" y="82" width="480" height="288" rx="10" fill="#ECFDF5" stroke="#065F46" stroke-width="3"/>
+
+  <!-- Back I/O Panel -->
+  <rect x="70" y="98" width="44" height="170" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <text x="92" y="185" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90 92 185)">Back I/O (USB, HDMI, RJ-45)</text>
+
+  <!-- CPU Socket -->
+  <rect x="170" y="110" width="120" height="105" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="230" y="158" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF" text-anchor="middle">CPU Socket</text>
+  <text x="230" y="178" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">(LGA / AM5)</text>
+
+  <!-- RAM DIMM Slots -->
+  <rect x="330" y="104" width="14" height="120" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="352" y="104" width="14" height="120" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="374" y="104" width="14" height="120" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="396" y="104" width="14" height="120" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="370" y="242" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#92400E" text-anchor="middle">RAM DIMM Slots</text>
+
+  <!-- 24-pin ATX Power -->
+  <rect x="498" y="118" width="28" height="100" rx="4" fill="#334155"/>
+  <text x="488" y="172" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#0F172A" text-anchor="end">24-Pin ATX</text>
+
+  <!-- M.2 NVMe Slot -->
+  <rect x="170" y="232" width="110" height="24" rx="4" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="225" y="248" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="middle">M.2 NVMe SSD</text>
+
+  <!-- PCIe x16 Slot -->
+  <rect x="150" y="276" width="180" height="22" rx="3" fill="#1E293B"/>
+  <text x="240" y="291" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PCIe x16 (GPU Slot)</text>
+
+  <!-- CMOS Battery -->
+  <circle cx="385" cy="296" r="18" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+  <text x="385" y="300" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="middle">CMOS</text>
+
+  <!-- Chipset & SATA -->
+  <rect x="445" y="268" width="75" height="58" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="482" y="301" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#991B1B" text-anchor="middle">Chipset</text>
+
+  <rect x="445" y="336" width="80" height="20" rx="3" fill="#FDE68A" stroke="#D97706"/>
+  <text x="485" y="350" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#92400E" text-anchor="middle">SATA Ports</text>
+
+  <!-- Legend Box -->
+  <rect x="572" y="82" width="198" height="288" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="671" y="110" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Key Components</text>
+  <text x="586" y="140" font-family="Arial, sans-serif" font-size="11.5" fill="#1E40AF" font-weight="bold">• CPU Socket:</text>
+  <text x="586" y="156" font-family="Arial, sans-serif" font-size="11" fill="#475569">Holds processor + cooler</text>
+  <text x="586" y="184" font-family="Arial, sans-serif" font-size="11.5" fill="#92400E" font-weight="bold">• DIMM Slots:</text>
+  <text x="586" y="200" font-family="Arial, sans-serif" font-size="11" fill="#475569">DDR4 / DDR5 Memory</text>
+  <text x="586" y="228" font-family="Arial, sans-serif" font-size="11.5" fill="#5B21B6" font-weight="bold">• M.2 &amp; SATA:</text>
+  <text x="586" y="244" font-family="Arial, sans-serif" font-size="11" fill="#475569">NVMe SSD &amp; HDD storage</text>
+  <text x="586" y="272" font-family="Arial, sans-serif" font-size="11.5" fill="#0F172A" font-weight="bold">• CMOS (CR2032):</text>
+  <text x="586" y="288" font-family="Arial, sans-serif" font-size="11" fill="#475569">Saves BIOS time &amp; config</text>
+  <text x="586" y="316" font-family="Arial, sans-serif" font-size="11.5" fill="#991B1B" font-weight="bold">• 24-Pin ATX:</text>
+  <text x="586" y="332" font-family="Arial, sans-serif" font-size="11" fill="#475569">Main SMPS power input</text>
+</svg>

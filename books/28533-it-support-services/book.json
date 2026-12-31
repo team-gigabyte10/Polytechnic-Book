@@ -1,0 +1,84 @@
+{
+  "id": "28533",
+  "code": "28533",
+  "title": "আইটি সাপোর্ট সার্ভিসেস (IT Support Services)",
+  "englishTitle": "IT Support Services",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 6,
+    "credit": 4
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 50,
+    "practicalFinal": 50,
+    "total": 200
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "3rd Semester (CST)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "it-support-services-28533-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: কম্পিউটার হার্ডওয়্যার ও আর্কিটেকচার (Hardware & Architecture)",
+      "file": "chapters/01-computer-hardware-and-architecture.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: পেরিফেরাল ও ইনপুট/আউটপুট ডিভাইস (Peripherals & I/O Devices)",
+      "file": "chapters/02-peripherals-and-io-devices.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: ল্যাব নিরাপত্তা, ESD এবং পিসি অ্যাসেম্বলিং (Safety & PC Assembly)",
+      "file": "chapters/03-lab-safety-esd-and-pc-assembly.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: অপারেটিং সিস্টেম ইনস্টলেশন ও ড্রাইভার (OS, Drivers & Software)",
+      "file": "chapters/04-os-installation-drivers-and-software.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: নেটওয়ার্কিং, রিসোর্স শেয়ারিং ও নিরাপত্তা (Networking & Security)",
+      "file": "chapters/05-networking-sharing-and-security.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: প্রিভেন্টিভ মেইনটেন্যান্স ও ডেটা রিকভারি (Maintenance & Recovery)",
+      "file": "chapters/06-preventive-maintenance-and-recovery.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: ব্যবহারিক জব শিট ও বোর্ড মডেল প্রশ্নোত্তর (Practicals & Model Questions)",
+      "file": "chapters/07-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}
