@@ -1,0 +1,86 @@
+{
+  "id": "25811",
+  "code": "25811",
+  "title": "সোশ্যাল সায়েন্স (Social Science)",
+  "englishTitle": "Social Science",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 0,
+    "credit": 2
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 0,
+    "practicalFinal": 0,
+    "total": 100
+  },
+  "departments": [
+    "CST",
+    "ET",
+    "ENT",
+    "CT",
+    "MT",
+    "PT",
+    "AT",
+    "RAC",
+    "AMT",
+    "TXT"
+  ],
+  "semester": "3rd Semester (CST, AT) / 1st-4th Semester (Other Techs)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "social-science-25811-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: সমাজবিজ্ঞান ও সামাজিক প্রতিষ্ঠান (Sociology & Social Institutions)",
+      "file": "chapters/01-sociology-and-social-institutions.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: পৌরনীতি, রাষ্ট্র ও সরকার ব্যবস্থা (Civics, State & Government)",
+      "file": "chapters/02-civics-state-and-government.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: মৌলিক অর্থনীতি ও জাতীয় আয় (Basic Economics & National Income)",
+      "file": "chapters/03-basic-economics-and-national-income.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: বাংলাদেশের ইতিহাস ও ঐতিহ্য (History & Heritage of Bangladesh)",
+      "file": "chapters/04-history-and-heritage-of-bangladesh.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: পেশাগত নৈতিকতা ও নাগরিক মূল্যবোধ (Ethics, Values & Citizenship)",
+      "file": "chapters/05-ethics-values-and-citizenship.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: বোর্ড পরীক্ষার মডেল প্রশ্নোত্তর (BTEB Model Questions)",
+      "file": "chapters/06-model-questions.md",
+      "status": "published"
+    }
+  ]
+}

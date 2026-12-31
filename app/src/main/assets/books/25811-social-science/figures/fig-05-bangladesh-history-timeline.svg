@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350">
+  <rect x="8" y="8" width="784" height="334" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="8" y="8" width="784" height="54" rx="16" fill="#991B1B"/>
+  <rect x="8" y="46" width="784" height="16" fill="#991B1B"/>
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Milestones of Bangladesh's Liberation Struggle (1952 – 1971)</text>
+  <text x="400" y="54" font-family="Arial, sans-serif" font-size="11.5" fill="#FECACA" text-anchor="middle">From Language Movement to Sovereign Independence</text>
+
+  <!-- Main Timeline Bar -->
+  <line x1="65" y1="185" x2="735" y2="185" stroke="#0F172A" stroke-width="4"/>
+
+  <!-- Node 1: 1952 -->
+  <circle cx="95" cy="185" r="14" fill="#DC2626" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="35" y="92" width="120" height="72" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text x="95" y="114" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">1952 (Feb 21)</text>
+  <text x="95" y="134" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Language Movement</text>
+  <text x="95" y="150" font-family="Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">State Language Bangla</text>
+
+  <!-- Node 2: 1954 -->
+  <circle cx="235" cy="185" r="14" fill="#D97706" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="175" y="216" width="120" height="72" rx="8" fill="#FFFBEB" stroke="#D97706"/>
+  <text x="235" y="238" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#92400E" text-anchor="middle">1954</text>
+  <text x="235" y="258" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">United Front Victory</text>
+  <text x="235" y="274" font-family="Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">21-Point Program</text>
+
+  <!-- Node 3: 1966 -->
+  <circle cx="385" cy="185" r="14" fill="#2563EB" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="320" y="92" width="130" height="72" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text x="385" y="114" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF" text-anchor="middle">1966 (6-Point)</text>
+  <text x="385" y="134" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Charter of Freedom</text>
+  <text x="385" y="150" font-family="Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">Full Autonomy Demand</text>
+
+  <!-- Node 4: 1969 -->
+  <circle cx="535" cy="185" r="14" fill="#7C3AED" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="470" y="216" width="130" height="72" rx="8" fill="#F3E8FF" stroke="#7C3AED"/>
+  <text x="535" y="238" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">1969</text>
+  <text x="535" y="258" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Mass Uprising</text>
+  <text x="535" y="274" font-family="Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">Fall of Ayub Regime</text>
+
+  <!-- Node 5: 1971 -->
+  <circle cx="690" cy="185" r="16" fill="#059669" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="615" y="92" width="150" height="72" rx="8" fill="#ECFDF5" stroke="#059669"/>
+  <text x="690" y="114" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle">1971 (Mar 26–Dec 16)</text>
+  <text x="690" y="134" font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="middle">Liberation War</text>
+  <text x="690" y="150" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#047857" text-anchor="middle">Independent Bangladesh</text>
+</svg>
