@@ -16,16 +16,16 @@ Master operational roadmap for sequentially authoring, illustrating (SVG), valid
 | :--- | :---: |
 | Total Curriculum Subject Rows (10 Technologies x 8 Semesters) | `513` |
 | **Unique Non-Practical Books to Create (`Theory` / `Theory & Practical`)** | **`204`** |
-| Completed & App-Integrated (`v1.0.0`) | `2` (`25711 Bangla-I`, `25922 Physics-II`) |
-| Remaining Books in Queue | `202` |
+| Completed & App-Integrated (`v1.0.0`) | `3` (`25711 Bangla-I`, `25712 English-I`, `25922 Physics-II`) |
+| Remaining Books in Queue | `201` |
 | Intentionally Skipped Practical-Only Subjects | `43` |
-| **Next Book in Sequence** | **`#002 -- 25712 English-I` (CST 1st Semester)** |
+| **Next Book in Sequence** | **`#003 -- 25911 Mathematics-I` (CST 1st Semester)** |
 
 ### Phase Overview by Technology
 
 | Phase | Technology (First Appearance) | Short | New Unique Books | Completed | Remaining |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 2 | 40 |
+| Phase 1 | Computer Science & Technology (Code: 85) | `CST` | 42 | 3 | 39 |
 | Phase 2 | Electrical Technology (Code: 67) | `ET` | 22 | 0 | 22 |
 | Phase 3 | Electronics Technology (Code: 68) | `ENT` | 13 | 0 | 13 |
 | Phase 4 | Civil Technology (Code: 64) | `CT` | 25 | 0 | 25 |
@@ -83,13 +83,13 @@ Whenever you start a new session to build the next book(s), simply use:
 
 Ordered strictly from [`docs/POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md:L115`](POLYTECHNIC_CURRICULUM_PROBIDHAN_2022.md#51-computer-science--technology-code-85) downward, skipping all practical-only subjects and deduplicating shared codes on their first appearance.
 
-### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 2 done)
+### Phase 1: Computer Science & Technology (Code: 85) (42 books -- 3 done)
 
 #### 1st Semester
 | Status | Seq | Code | Subject Name | Type | Shared Across | Target Folder |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
 | [x] Done | `#001` | `25711` | Bangla-I | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | [`books/25711-bangla-i/`](../books/25711-bangla-i/book.json) |
-| [ ] Pending | `#002` | `25712` | English-I | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/25712-english-i/` |
+| [x] Done | `#002` | `25712` | English-I | Theory | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | [`books/25712-english-i/`](../books/25712-english-i/book.json) |
 | [ ] Pending | `#003` | `25911` | Mathematics-I | Theory & Practical | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/25911-mathematics-i/` |
 | [ ] Pending | `#004` | `25912` | Physics-I | Theory & Practical | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/25912-physics-i/` |
 | [ ] Pending | `#005` | `26711` | Basic Electricity | Theory & Practical | CST, ET, ENT, CT, MT, PT, AT, RAC, AMT, TXT | `books/26711-basic-electricity/` |
