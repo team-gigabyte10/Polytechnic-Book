@@ -4,6 +4,7 @@ sealed interface MarkdownBlock {
     data class Heading(val level: Int, val text: String) : MarkdownBlock
     data class Paragraph(val text: String) : MarkdownBlock
     data class BulletItem(val text: String) : MarkdownBlock
+    data class OrderedItem(val number: String, val text: String) : MarkdownBlock
     data class Quote(val text: String) : MarkdownBlock
     data class CodeBlock(val language: String, val code: String) : MarkdownBlock
     data class DiagramBlock(val title: String, val diagram: String) : MarkdownBlock
@@ -14,6 +15,8 @@ sealed interface MarkdownBlock {
 }
 
 object MarkdownParser {
+
+    private val orderedListRegex = Regex("""^([0-9০-৯]+[.)])\s+(.+)$""")
 
     fun parse(markdown: String): List<MarkdownBlock> {
         val lines = markdown.replace("\r\n", "\n").split("\n")
@@ -86,9 +89,9 @@ object MarkdownParser {
                 continue
             }
 
-            // Headings #, ##, ###
+            // Headings #, ##, ###, ####
             if (trimmed.startsWith("#")) {
-                val level = trimmed.takeWhile { it == '#' }.length.coerceIn(1, 3)
+                val level = trimmed.takeWhile { it == '#' }.length.coerceIn(1, 4)
                 val text = trimmed.drop(level).trim()
                 if (text.isNotEmpty()) {
                     blocks.add(MarkdownBlock.Heading(level, text))
@@ -128,6 +131,19 @@ object MarkdownParser {
                 continue
             }
 
+            // Ordered list (1. / ১.)
+            val orderedMatch = orderedListRegex.matchEntire(trimmed)
+            if (orderedMatch != null) {
+                blocks.add(
+                    MarkdownBlock.OrderedItem(
+                        number = orderedMatch.groupValues[1],
+                        text = orderedMatch.groupValues[2].trim()
+                    )
+                )
+                i++
+                continue
+            }
+
             // Standard paragraph (join consecutive plain lines)
             val paraLines = mutableListOf<String>()
             while (
@@ -140,6 +156,7 @@ object MarkdownParser {
                 !lines[i].trim().startsWith("|") &&
                 !lines[i].trim().startsWith("- ") &&
                 !lines[i].trim().startsWith("* ") &&
+                !orderedListRegex.matches(lines[i].trim()) &&
                 !lines[i].trim().startsWith("![") &&
                 lines[i].trim() != "---"
             ) {
@@ -167,7 +184,7 @@ object MarkdownParser {
                 "(${m.groupValues[1]}) / (${m.groupValues[2]})"
             }
         }
-        val textRegex = Regex("""\\text\{([^{}]+)\}""")
+        val textRegex = Regex("""\\(?:text|mathrm|mathbf)\{([^{}]+)\}""")
         result = textRegex.replace(result) { it.groupValues[1] }
 
         val overlineRegex = Regex("""\\overline\{([^{}]+)\}""")
@@ -177,34 +194,69 @@ object MarkdownParser {
         result = sqrtRegex.replace(result) { "√(${it.groupValues[1]})" }
 
         val replacements = listOf(
+            "^{\\circ}" to "°",
+            "^\\circ" to "°",
+            "\\circ" to "°",
+            "\\degree" to "°",
             "\\Rightarrow" to "⇒",
+            "\\leftrightarrow" to "↔",
             "\\rightarrow" to "→",
+            "\\leftarrow" to "←",
+            "\\to" to "→",
+            "\\approx" to "≈",
+            "\\propto" to "∝",
+            "\\infty" to "∞",
+            "\\equiv" to "≡",
             "\\times" to "×",
+            "\\div" to "÷",
             "\\cdot" to "·",
+            "\\leq" to "≤",
+            "\\geq" to "≥",
             "\\le" to "≤",
             "\\ge" to "≥",
             "\\neq" to "≠",
             "\\pm" to "±",
+            "\\mp" to "∓",
             "\\sum" to "∑",
             "\\int" to "∫",
-            "\\pi" to "π",
+            "\\alpha" to "α",
+            "\\beta" to "β",
+            "\\gamma" to "γ",
+            "\\Delta" to "Δ",
+            "\\delta" to "δ",
+            "\\varepsilon" to "ε",
+            "\\epsilon" to "ε",
+            "\\eta" to "η",
             "\\theta" to "θ",
             "\\Theta" to "Θ",
-            "\\Omega" to "Ω",
-            "\\sigma" to "σ",
-            "\\Delta" to "Δ",
-            "\\eta" to "η",
-            "\\gamma" to "γ",
+            "\\kappa" to "κ",
+            "\\lambda" to "λ",
+            "\\mu" to "μ",
+            "\\nu" to "ν",
+            "\\pi" to "π",
             "\\rho" to "ρ",
+            "\\Sigma" to "Σ",
+            "\\sigma" to "σ",
+            "\\tau" to "τ",
+            "\\Phi" to "Φ",
             "\\phi" to "φ",
-            "\\epsilon" to "ε",
+            "\\omega" to "ω",
+            "\\Omega" to "Ω",
             "\\cos" to "cos",
             "\\sin" to "sin",
+            "\\tan" to "tan",
             "\\log" to "log",
+            "\\ln" to "ln",
             "\\quad" to "   ",
             "\\;" to " ",
+            "\\," to " ",
+            "\\!" to "",
             "\\left(" to "(",
             "\\right)" to ")",
+            "\\left[" to "[",
+            "\\right]" to "]",
+            "\\left|" to "|",
+            "\\right|" to "|",
             "\\{" to "{",
             "\\}" to "}"
         )

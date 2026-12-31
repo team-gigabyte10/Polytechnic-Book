@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -57,6 +58,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.AnnotatedString
@@ -65,12 +67,16 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import coil.compose.AsyncImage
+import coil.decode.SvgDecoder
+import coil.request.ImageRequest
+import coil.size.Size
 import com.example.R
 import com.example.domain.model.ReaderTheme
 import com.example.ui.theme.DisplayFontFamily
@@ -99,7 +105,8 @@ fun MarkdownBlockItem(
             val size = when (block.level) {
                 1 -> (fontSizeSp + 7).sp
                 2 -> (fontSizeSp + 4).sp
-                else -> (fontSizeSp + 2).sp
+                3 -> (fontSizeSp + 2).sp
+                else -> (fontSizeSp + 1).sp
             }
             Column(modifier = Modifier.padding(top = 14.dp, bottom = 6.dp)) {
                 Text(
@@ -152,6 +159,33 @@ fun MarkdownBlockItem(
                     fontWeight = FontWeight.Bold,
                     color = accentBlue,
                     modifier = Modifier.padding(end = 10.dp)
+                )
+                Text(
+                    text = formatted,
+                    fontSize = fontSizeSp.sp,
+                    lineHeight = (fontSizeSp * 1.56f).sp,
+                    color = textColor,
+                    modifier = Modifier.weight(1f)
+                )
+            }
+        }
+
+        is MarkdownBlock.OrderedItem -> {
+            val formatted = remember(block.text, accentBlue, subtleSurface) {
+                parseInlineMarkdown(block.text, accentBlue, subtleSurface)
+            }
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(vertical = 3.dp, horizontal = 4.dp),
+                verticalAlignment = Alignment.Top
+            ) {
+                Text(
+                    text = block.number,
+                    fontSize = fontSizeSp.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = accentBlue,
+                    modifier = Modifier.padding(end = 8.dp)
                 )
                 Text(
                     text = formatted,
@@ -461,8 +495,11 @@ fun MarkdownBlockItem(
                         modifier = Modifier.background(if (isNight) Color(0xFF1A365D) else PolyBluePrimary)
                     ) {
                         block.headers.forEach { header ->
+                            val headerFormatted = remember(header) {
+                                parseInlineMarkdown(header, Color(0xFFBAE6FD), Color.White.copy(alpha = 0.14f))
+                            }
                             Text(
-                                text = header,
+                                text = headerFormatted,
                                 fontFamily = DisplayFontFamily,
                                 fontWeight = FontWeight.Bold,
                                 fontSize = (fontSizeSp - 2).coerceAtLeast(12).sp,
@@ -478,8 +515,11 @@ fun MarkdownBlockItem(
                         val rowBg = if (idx % 2 == 1) subtleSurface.copy(alpha = 0.65f) else Color.Transparent
                         Row(modifier = Modifier.background(rowBg)) {
                             row.forEach { cell ->
+                                val cellFormatted = remember(cell, accentBlue, subtleSurface) {
+                                    parseInlineMarkdown(cell, accentBlue, subtleSurface)
+                                }
                                 Text(
-                                    text = cell,
+                                    text = cellFormatted,
                                     fontSize = (fontSizeSp - 2).coerceAtLeast(12).sp,
                                     color = textColor,
                                     modifier = Modifier
@@ -497,6 +537,7 @@ fun MarkdownBlockItem(
         }
 
         is MarkdownBlock.ImageBlock -> {
+            val context = LocalContext.current
             var showZoomDialog by remember { mutableStateOf(false) }
             val drawableId = when (block.source) {
                 "drawable:img_cover_computer" -> R.drawable.img_cover_computer_1796293467761
@@ -505,9 +546,28 @@ fun MarkdownBlockItem(
                 "drawable:img_hero_bookstore" -> R.drawable.img_hero_bookstore_1796293469718
                 else -> null
             }
-            val isRemote = block.source.startsWith("http://") ||
+            val isUriSource = block.source.startsWith("http://") ||
                 block.source.startsWith("https://") ||
-                block.source.startsWith("content://")
+                block.source.startsWith("content://") ||
+                block.source.startsWith("file://")
+            val isSvg = block.source.substringBefore("?").endsWith(".svg", ignoreCase = true)
+
+            val imageRequest = remember(block.source, context) {
+                if (isUriSource) {
+                    ImageRequest.Builder(context)
+                        .data(block.source)
+                        .apply {
+                            if (isSvg) {
+                                decoderFactory(SvgDecoder.Factory())
+                                size(Size.ORIGINAL)
+                            }
+                        }
+                        .crossfade(true)
+                        .build()
+                } else {
+                    null
+                }
+            }
 
             Column(
                 modifier = Modifier
@@ -515,52 +575,67 @@ fun MarkdownBlockItem(
                     .padding(vertical = 10.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                if (drawableId != null || isRemote) {
-                    Box(
+                if (drawableId != null || imageRequest != null) {
+                    Surface(
+                        shape = RoundedCornerShape(14.dp),
+                        color = if (isSvg) Color.White else Color.Transparent,
+                        border = if (isSvg) BorderStroke(1.dp, accentBlue.copy(alpha = 0.28f)) else null,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(194.dp)
-                            .clip(RoundedCornerShape(14.dp))
                             .clickable { showZoomDialog = true }
                     ) {
-                        if (drawableId != null) {
-                            Image(
-                                painter = painterResource(id = drawableId),
-                                contentDescription = block.alt.ifBlank { "Book figure" },
-                                contentScale = ContentScale.Crop,
-                                modifier = Modifier.fillMaxSize()
-                            )
-                        } else {
-                            AsyncImage(
-                                model = block.source,
-                                contentDescription = block.alt.ifBlank { "Book figure" },
-                                contentScale = ContentScale.Crop,
-                                modifier = Modifier.fillMaxSize()
-                            )
-                        }
-                        Surface(
-                            color = Color.Black.copy(alpha = 0.56f),
-                            shape = RoundedCornerShape(999.dp),
-                            modifier = Modifier
-                                .align(Alignment.BottomEnd)
-                                .padding(8.dp)
+                        Box(
+                            modifier = if (isSvg) {
+                                Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(min = 190.dp, max = 300.dp)
+                                    .padding(8.dp)
+                            } else {
+                                Modifier
+                                    .fillMaxWidth()
+                                    .height(194.dp)
+                                    .clip(RoundedCornerShape(14.dp))
+                            }
                         ) {
-                            Row(
-                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-                                verticalAlignment = Alignment.CenterVertically
+                            if (drawableId != null) {
+                                Image(
+                                    painter = painterResource(id = drawableId),
+                                    contentDescription = block.alt.ifBlank { "Book figure" },
+                                    contentScale = ContentScale.Crop,
+                                    modifier = Modifier.fillMaxSize()
+                                )
+                            } else if (imageRequest != null) {
+                                AsyncImage(
+                                    model = imageRequest,
+                                    contentDescription = block.alt.ifBlank { "Book figure" },
+                                    contentScale = if (isSvg) ContentScale.Fit else ContentScale.Crop,
+                                    modifier = Modifier.fillMaxSize()
+                                )
+                            }
+                            Surface(
+                                color = Color.Black.copy(alpha = 0.56f),
+                                shape = RoundedCornerShape(999.dp),
+                                modifier = Modifier
+                                    .align(Alignment.BottomEnd)
+                                    .padding(8.dp)
                             ) {
-                                Icon(
-                                    imageVector = Icons.Filled.ZoomIn,
-                                    contentDescription = "Zoom figure",
-                                    tint = Color.White,
-                                    modifier = Modifier.size(13.dp)
-                                )
-                                Spacer(modifier = Modifier.width(4.dp))
-                                Text(
-                                    text = "Tap to zoom",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = Color.White
-                                )
+                                Row(
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Filled.ZoomIn,
+                                        contentDescription = "Zoom figure",
+                                        tint = Color.White,
+                                        modifier = Modifier.size(13.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(4.dp))
+                                    Text(
+                                        text = if (isSvg) "SVG • Tap to zoom" else "Tap to zoom",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = Color.White
+                                    )
+                                }
                             }
                         }
                     }
@@ -568,15 +643,16 @@ fun MarkdownBlockItem(
                 if (block.alt.isNotBlank()) {
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(
-                        text = "Figure: ${block.alt}",
+                        text = block.alt,
                         style = MaterialTheme.typography.bodySmall,
                         fontStyle = FontStyle.Italic,
-                        color = textColor.copy(alpha = 0.72f)
+                        textAlign = TextAlign.Center,
+                        color = textColor.copy(alpha = 0.78f)
                     )
                 }
             }
 
-            if (showZoomDialog && (drawableId != null || isRemote)) {
+            if (showZoomDialog && (drawableId != null || imageRequest != null)) {
                 ZoomableLightboxDialog(
                     title = block.alt.ifBlank { "Figure Preview" },
                     onDismiss = { showZoomDialog = false }
@@ -590,15 +666,22 @@ fun MarkdownBlockItem(
                                 .fillMaxWidth()
                                 .clip(RoundedCornerShape(14.dp))
                         )
-                    } else {
-                        AsyncImage(
-                            model = block.source,
-                            contentDescription = block.alt.ifBlank { "Book figure" },
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clip(RoundedCornerShape(14.dp))
-                        )
+                    } else if (imageRequest != null) {
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = if (isSvg) Color.White else Color.Transparent,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            AsyncImage(
+                                model = imageRequest,
+                                contentDescription = block.alt.ifBlank { "Book figure" },
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(if (isSvg) 8.dp else 0.dp)
+                                    .clip(RoundedCornerShape(12.dp))
+                            )
+                        }
                     }
                 }
             }
@@ -771,35 +854,58 @@ private fun parseInlineMarkdown(
     accentColor: Color,
     codeBg: Color
 ): AnnotatedString = buildAnnotatedString {
+    val cleanInput = input.replace("\\|", "|")
     var i = 0
-    while (i < input.length) {
+    while (i < cleanInput.length) {
         when {
-            input.startsWith("**", i) -> {
-                val end = input.indexOf("**", i + 2)
+            cleanInput.startsWith("[", i) -> {
+                val closeBracket = cleanInput.indexOf("](", i + 1)
+                val closeParen = if (closeBracket != -1) cleanInput.indexOf(")", closeBracket + 2) else -1
+                if (closeBracket != -1 && closeParen != -1) {
+                    val label = cleanInput.substring(i + 1, closeBracket)
+                    withStyle(
+                        SpanStyle(
+                            color = accentColor,
+                            fontWeight = FontWeight.Medium,
+                            textDecoration = TextDecoration.Underline
+                        )
+                    ) {
+                        append(label)
+                    }
+                    i = closeParen + 1
+                } else {
+                    append(cleanInput[i])
+                    i++
+                }
+            }
+            cleanInput.startsWith("**", i) -> {
+                val end = cleanInput.indexOf("**", i + 2)
                 if (end != -1) {
+                    val inner = cleanInput.substring(i + 2, end)
                     withStyle(SpanStyle(fontWeight = FontWeight.Bold)) {
-                        append(input.substring(i + 2, end))
+                        appendInlineMathAware(inner, accentColor)
                     }
                     i = end + 2
                 } else {
-                    append(input[i])
+                    append(cleanInput[i])
                     i++
                 }
             }
-            input.startsWith("*", i) -> {
-                val end = input.indexOf("*", i + 1)
+            cleanInput.startsWith("*", i) -> {
+                val end = cleanInput.indexOf("*", i + 1)
                 if (end != -1) {
+                    val inner = cleanInput.substring(i + 1, end)
                     withStyle(SpanStyle(fontStyle = FontStyle.Italic)) {
-                        append(input.substring(i + 1, end))
+                        appendInlineMathAware(inner, accentColor)
                     }
                     i = end + 1
                 } else {
-                    append(input[i])
+                    append(cleanInput[i])
                     i++
                 }
             }
-            input.startsWith("`", i) -> {
-                val end = input.indexOf("`", i + 1)
+            cleanInput.startsWith("`", i) -> {
+                val end = cleanInput.indexOf("`", i + 1)
                 if (end != -1) {
                     withStyle(
                         SpanStyle(
@@ -809,18 +915,18 @@ private fun parseInlineMarkdown(
                             background = codeBg
                         )
                     ) {
-                        append(" ${input.substring(i + 1, end)} ")
+                        append(" ${cleanInput.substring(i + 1, end)} ")
                     }
                     i = end + 1
                 } else {
-                    append(input[i])
+                    append(cleanInput[i])
                     i++
                 }
             }
-            input.startsWith("$", i) -> {
-                val end = input.indexOf("$", i + 1)
+            cleanInput.startsWith("$", i) -> {
+                val end = cleanInput.indexOf("$", i + 1)
                 if (end != -1 && end > i + 1) {
-                    val mathText = MarkdownParser.formatLatexToReadable(input.substring(i + 1, end))
+                    val mathText = MarkdownParser.formatLatexToReadable(cleanInput.substring(i + 1, end))
                     withStyle(
                         SpanStyle(
                             fontFamily = MonoFontFamily,
@@ -832,14 +938,41 @@ private fun parseInlineMarkdown(
                     }
                     i = end + 1
                 } else {
-                    append(input[i])
+                    append(cleanInput[i])
                     i++
                 }
             }
             else -> {
-                append(input[i])
+                append(cleanInput[i])
                 i++
             }
         }
+    }
+}
+
+private fun AnnotatedString.Builder.appendInlineMathAware(
+    segment: String,
+    accentColor: Color
+) {
+    var idx = 0
+    while (idx < segment.length) {
+        if (segment[idx] == '$') {
+            val end = segment.indexOf('$', idx + 1)
+            if (end != -1 && end > idx + 1) {
+                val mathText = MarkdownParser.formatLatexToReadable(segment.substring(idx + 1, end))
+                withStyle(
+                    SpanStyle(
+                        fontFamily = MonoFontFamily,
+                        color = accentColor
+                    )
+                ) {
+                    append(mathText)
+                }
+                idx = end + 1
+                continue
+            }
+        }
+        append(segment[idx])
+        idx++
     }
 }

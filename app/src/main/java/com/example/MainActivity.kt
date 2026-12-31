@@ -11,6 +11,9 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import coil.Coil
+import coil.ImageLoader
+import coil.decode.SvgDecoder
 import com.example.data.local.PolyBookDatabase
 import com.example.data.local.UserPreferencesStore
 import com.example.data.remote.PaymentVerificationService
@@ -25,13 +28,23 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
+        Coil.setImageLoader(
+            ImageLoader.Builder(applicationContext)
+                .components {
+                    add(SvgDecoder.Factory())
+                }
+                .crossfade(true)
+                .build()
+        )
+
         val database = PolyBookDatabase.getInstance(applicationContext)
         val preferencesStore = UserPreferencesStore(applicationContext)
         val paymentService = PaymentVerificationService()
         val repository = PolyBookRepository(
             db = database,
             prefs = preferencesStore,
-            paymentService = paymentService
+            paymentService = paymentService,
+            appContext = applicationContext
         )
 
         setContent {
