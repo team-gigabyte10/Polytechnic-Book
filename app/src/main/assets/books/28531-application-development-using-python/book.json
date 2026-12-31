@@ -1,0 +1,91 @@
+{
+  "id": "28531",
+  "code": "28531",
+  "title": "অ্যাপ্লিকেশন ডেভেলপমেন্ট ইউজিং পাইথন (Application Development Using Python)",
+  "englishTitle": "Application Development Using Python",
+  "probidhan": "2022",
+  "tpc": {
+    "theory": 2,
+    "practical": 3,
+    "credit": 3
+  },
+  "marks": {
+    "theoryContinuous": 40,
+    "theoryFinal": 60,
+    "practicalContinuous": 25,
+    "practicalFinal": 25,
+    "total": 150
+  },
+  "departments": [
+    "CST"
+  ],
+  "semester": "3rd Semester (CST)",
+  "language": "bn",
+  "version": "1.0.0",
+  "fullBookFile": "app-dev-python-28531-full.md",
+  "chapters": [
+    {
+      "id": "00",
+      "number": 0,
+      "title": "বই পরিচিতি ও সিলেবাস (Front Matter & Syllabus)",
+      "file": "chapters/00-front-matter.md",
+      "status": "published"
+    },
+    {
+      "id": "01",
+      "number": 1,
+      "title": "অধ্যায় ১: অ্যাডভান্সড ফাংশন ও রিকার্সন (Functions & Recursion)",
+      "file": "chapters/01-advanced-functions-and-recursion.md",
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "number": 2,
+      "title": "অধ্যায় ২: মডিউল, প্যাকেজ ও ফাইল অপারেশন (Modules, Packages & Files)",
+      "file": "chapters/02-modules-packages-and-file-io.md",
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "number": 3,
+      "title": "অধ্যায় ৩: অবজেক্ট-ওরিয়েন্টেড প্রোগ্রামিং - OOP (Classes, Inheritance & Polymorphism)",
+      "file": "chapters/03-object-oriented-programming-oop.md",
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "number": 4,
+      "title": "অধ্যায় ৪: এক্সেপশন হ্যান্ডলিং ও রেগুলার এক্সপ্রেশন (Exceptions & RegEx)",
+      "file": "chapters/04-exception-handling-and-regex.md",
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "number": 5,
+      "title": "অধ্যায় ৫: ইটারেটর, জেনারেটর ও ডেকোরেটর (Iterators, Generators & Decorators)",
+      "file": "chapters/05-iterators-generators-and-decorators.md",
+      "status": "published"
+    },
+    {
+      "id": "06",
+      "number": 6,
+      "title": "অধ্যায় ৬: ডেটাবেজ সংযোগ ও অ্যাপ্লিকেশন ডেভেলপমেন্ট (SQLite & CRUD App)",
+      "file": "chapters/06-sqlite-database-and-app-workflows.md",
+      "status": "published"
+    },
+    {
+      "id": "07",
+      "number": 7,
+      "title": "অধ্যায় ৭: লগিং ও ইউনিট টেস্টিং (Logging & Unit Testing)",
+      "file": "chapters/07-logging-and-unit-testing.md",
+      "status": "published"
+    },
+    {
+      "id": "08",
+      "number": 8,
+      "title": "অধ্যায় ৮: ব্যবহারিক ও বোর্ড মডেল প্রশ্নোত্তর (Practicals & Model Questions)",
+      "file": "chapters/08-practicals-and-model-questions.md",
+      "status": "published"
+    }
+  ]
+}
